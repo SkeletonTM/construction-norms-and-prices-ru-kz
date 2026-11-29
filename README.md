@@ -48,6 +48,8 @@ python3 scripts/check_status.py --id sp-60.13330.2020
 3. Запустите `python3 scripts/validate.py` и `python3 scripts/build_index.py`.
 4. Проверьте, что в `catalog/README.md` появилась верная строка.
 
+Проверку документа по названию и правила работы с PR - в [AGENTS.md](AGENTS.md).
+
 ## Ограничения
 
 - Хранятся только реквизиты и ссылки, не тексты документов.
@@ -109,6 +111,8 @@ See [docs/maintenance.md](docs/maintenance.md) for the maintenance rules and [do
 2. Create a YAML card in the right directory following [_schema.md](_schema.md).
 3. Run `python3 scripts/validate.py` and `python3 scripts/build_index.py`.
 4. Check that the new row in `catalog/README.md` points to the right file.
+
+See [AGENTS.md](AGENTS.md) for name-based status checks and PR rules.
 
 ## Limitations
 
