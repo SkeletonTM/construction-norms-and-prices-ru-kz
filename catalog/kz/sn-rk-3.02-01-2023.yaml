@@ -1,0 +1,18 @@
+id: sn-rk-3.02-01-2023
+kind: СН РК
+number: 3.02-01-2023
+title: Здания жилые многоквартирные
+jurisdiction: kz
+status: действует
+scope: [ar, special]
+introduced: '2023-06-16'
+enacted_by: приказ Председателя КДСиЖКХ МИИР РК от 16.06.2023 № 105-НҚ
+edition: с изменениями по состоянию на 26.05.2026
+notes: "Действующая редакция строительных норм для многоквартирных жилых зданий; статус и дата введения сверены по PRG."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=35983047
+  kind: статус
+- url: https://prg.kz/document/?doc_id=37807474
+  kind: приказ
