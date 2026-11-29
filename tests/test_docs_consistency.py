@@ -45,12 +45,19 @@ class DocsConsistency(unittest.TestCase):
 
     def test_index_builder_statuses_match_validator(self):
         text = (ROOT / "scripts/build_index.py").read_text(encoding="utf-8")
-        order_match = re.search(r"STATUS_ORDER = \\[(.*?)\\]", text, re.S)
-        self.assertIsNotNone(order_match, "STATUS_ORDER not found in build_index.py")
-        order = re.findall(r'"([^"]+)"', order_match.group(1))
-        mark_match = re.search(r"STATUS_MARK = \\{(.*?)\\n\\}", text, re.S)
-        self.assertIsNotNone(mark_match, "STATUS_MARK not found in build_index.py")
-        mark_keys = set(re.findall(r'^\\s*"([^"]+)":', mark_match.group(1), re.M))
+        tree = ast.parse(text)
+        order = None
+        mark_keys = None
+        for node in ast.walk(tree):
+            if not isinstance(node, ast.Assign):
+                continue
+            names = {target.id for target in node.targets if isinstance(target, ast.Name)}
+            if "STATUS_ORDER" in names and isinstance(node.value, ast.List):
+                order = [item.value for item in node.value.elts if isinstance(item, ast.Constant)]
+            if "STATUS_MARK" in names and isinstance(node.value, ast.Dict):
+                mark_keys = {key.value for key in node.value.keys if isinstance(key, ast.Constant)}
+        self.assertIsNotNone(order, "STATUS_ORDER not found in build_index.py")
+        self.assertIsNotNone(mark_keys, "STATUS_MARK not found in build_index.py")
         self.assertEqual(set(order), validate.STATUSES)
         self.assertEqual(len(order), len(set(order)), "STATUS_ORDER contains duplicates")
         self.assertEqual(mark_keys, validate.STATUSES)
