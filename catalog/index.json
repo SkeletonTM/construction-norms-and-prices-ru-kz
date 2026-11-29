@@ -698,6 +698,22 @@
     "path": "catalog/kz/st-rk-3364-2019.yaml"
   },
   {
+    "id": "sn-rk-4.01-04-2010",
+    "kind": "СН РК",
+    "number": "4.01-04-2010",
+    "title": "Инструкция по восстановлению водопроводных и канализационных сетей методом устройства сплошных полимерных рукавов",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "vk",
+      "naruzh"
+    ],
+    "edition": null,
+    "introduced": "2010-12-15",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-4.01-04-2010.yaml"
+  },
+  {
     "id": "sn-rk-4.01-05-2002",
     "kind": "СН РК",
     "number": "4.01-05-2002",
@@ -1087,6 +1103,23 @@
     "path": "catalog/kz/sp-rk-5.01-102-2013.yaml"
   },
   {
+    "id": "sp-rk-4.01-105-2014",
+    "kind": "СП РК",
+    "number": "4.01-105-2014",
+    "title": "Отвод земель для магистральных водоводов и канализационных коллекторов",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "vk",
+      "naruzh",
+      "grafo"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-4.01-105-2014.yaml"
+  },
+  {
     "id": "sp-rk-4.04-114-2014",
     "kind": "СП РК",
     "number": "4.04-114-2014",
@@ -1214,6 +1247,38 @@
     "path": "catalog/kz/sn-rk-1.02-03-2022.yaml"
   },
   {
+    "id": "ntp-rk-4.01-03-2013",
+    "kind": "НТП РК",
+    "number": "4.01-03-2013",
+    "title": "Пособие по проектированию автоматизации систем водоотведения",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "vk",
+      "avtomatika"
+    ],
+    "edition": "карточка PRG обновлена 18.03.2016",
+    "introduced": "2014-05-01",
+    "superseded_by": null,
+    "path": "catalog/kz/ntp-rk-4.01-03-2013.yaml"
+  },
+  {
+    "id": "ntp-rk-4.01-01-2013",
+    "kind": "НТП РК",
+    "number": "4.01-01-2013",
+    "title": "Пособие по проектированию автоматизации систем водоснабжения",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "vk",
+      "avtomatika"
+    ],
+    "edition": null,
+    "introduced": "2014-05-01",
+    "superseded_by": null,
+    "path": "catalog/kz/ntp-rk-4.01-01-2013.yaml"
+  },
+  {
     "id": "sp-rk-1.02-115-2018",
     "kind": "СП РК",
     "number": "1.02-115-2018",
@@ -1228,6 +1293,22 @@
     "introduced": "2018-12-13",
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-1.02-115-2018.yaml"
+  },
+  {
+    "id": "sp-rk-4.01-104-2013",
+    "kind": "СП РК",
+    "number": "4.01-104-2013",
+    "title": "Правила проведения планово-предупредительного ремонта водопроводно-канализационных сетей и сооружений",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "vk",
+      "naruzh"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-4.01-104-2013.yaml"
   },
   {
     "id": "sp-rk-4.04-109-2013",
@@ -1412,6 +1493,22 @@
     "introduced": "2015-07-01",
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-4.04-101-2013.yaml"
+  },
+  {
+    "id": "ntp-rk-4.01-04-2014",
+    "kind": "НТП РК",
+    "number": "4.01-04-2014",
+    "title": "Проектирование диспетчеризации и телемеханизации систем водоснабжения и водоотведения",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "vk",
+      "avtomatika"
+    ],
+    "edition": null,
+    "introduced": "2015-05-01",
+    "superseded_by": null,
+    "path": "catalog/kz/ntp-rk-4.01-04-2014.yaml"
   },
   {
     "id": "sn-rk-3.03-03-2014",
