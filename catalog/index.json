@@ -620,6 +620,86 @@
     "path": "catalog/kz/sp-rk-3.03-114-2014.yaml"
   },
   {
+    "id": "sp-rk-1.02-112-2018",
+    "kind": "СП РК",
+    "number": "1.02-112-2018",
+    "title": "Жизненный цикл строительных объектов. Часть 1. Общие понятия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "ar",
+      "organizaciya"
+    ],
+    "edition": null,
+    "introduced": "2018-12-13",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-1.02-112-2018.yaml"
+  },
+  {
+    "id": "sp-rk-1.02-113-2018",
+    "kind": "СП РК",
+    "number": "1.02-113-2018",
+    "title": "Жизненный цикл строительных объектов. Часть 2. Требования к информационным моделям на стадии предпроектной подготовки строительства",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "ar",
+      "obshchie"
+    ],
+    "edition": null,
+    "introduced": "2018-12-13",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-1.02-113-2018.yaml"
+  },
+  {
+    "id": "sp-rk-1.02-114-2018",
+    "kind": "СП РК",
+    "number": "1.02-114-2018",
+    "title": "Жизненный цикл строительных объектов. Часть 3. Требования к информационным моделям на стадии проектной подготовки строительства",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "ar",
+      "obshchie"
+    ],
+    "edition": null,
+    "introduced": "2018-12-13",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-1.02-114-2018.yaml"
+  },
+  {
+    "id": "sp-rk-1.02-118-2019",
+    "kind": "СП РК",
+    "number": "1.02-118-2019",
+    "title": "Жизненный цикл строительных объектов. Часть 4. Требования к информационным моделям на стадии строительства",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "ar",
+      "organizaciya"
+    ],
+    "edition": null,
+    "introduced": "2019-11-29",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-1.02-118-2019.yaml"
+  },
+  {
+    "id": "sp-rk-1.02-119-2019",
+    "kind": "СП РК",
+    "number": "1.02-119-2019",
+    "title": "Жизненный цикл строительных объектов. Часть 5. Требования к информационным моделям на стадии эксплуатации",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "ar",
+      "organizaciya"
+    ],
+    "edition": null,
+    "introduced": "2019-11-29",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-1.02-119-2019.yaml"
+  },
+  {
     "id": "sn-rk-3.02-18-2013",
     "kind": "СН РК",
     "number": "3.02-18-2013",
@@ -822,6 +902,21 @@
     "introduced": "2015-07-01",
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-2.03-102-2012.yaml"
+  },
+  {
+    "id": "sp-rk-1.02-105-2014",
+    "kind": "СП РК",
+    "number": "1.02-105-2014",
+    "title": "Инженерные изыскания для строительства. Основные положения",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "osnovaniya"
+    ],
+    "edition": "с изменениями и дополнениями от 02.02.2024",
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-1.02-105-2014.yaml"
   },
   {
     "id": "sn-rk-4.01-04-2010",
@@ -1418,6 +1513,22 @@
     "introduced": "2023-03-01",
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-2.02-101-2022.yaml"
+  },
+  {
+    "id": "sp-rk-1.02-117-2018",
+    "kind": "СП РК",
+    "number": "1.02-117-2018",
+    "title": "Порядок проведения экспертизы информационных моделей",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "ar",
+      "obshchie"
+    ],
+    "edition": null,
+    "introduced": "2018-12-13",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-1.02-117-2018.yaml"
   },
   {
     "id": "sn-rk-1.02-03-2022",

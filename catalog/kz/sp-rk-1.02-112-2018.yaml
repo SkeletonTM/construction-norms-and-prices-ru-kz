@@ -1,0 +1,19 @@
+id: sp-rk-1.02-112-2018
+kind: СП РК
+number: 1.02-112-2018
+title: Жизненный цикл строительных объектов. Часть 1. Общие понятия
+jurisdiction: kz
+status: действует
+scope:
+- ar
+- organizaciya
+introduced: '2018-12-13'
+enacted_by: приказ КДСиЖКХ МИР РК от 13.12.2018 № 256-НҚ
+notes: "Первая часть серии СП РК о жизненном цикле строительных объектов; карточка фиксирует назначение и статус документа."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=32643365
+  kind: статус
+- url: https://new-shop.ksm.kz/media/egfntd/ntdgo/SP_RK_1.02-112-2018.pdf
+  kind: текст
