@@ -40,15 +40,15 @@ def matches(card, query, scope, status, jurisdiction, kind):
     return needle in haystack or bool(re.search(re.escape(needle).replace(r"\ ", ""), haystack))
 
 
-def main():
+def main(argv=None):
     parser = argparse.ArgumentParser(description="Поиск по каталогу нормативных документов")
     parser.add_argument("query", nargs="?", default="", help="номер, название или id")
     parser.add_argument("--scope", help="раздел: ov, vk, ss, pozh, obshchie (полный список в _schema.md)")
     parser.add_argument("--status", help="статус: действует, частично_действует, заменён, отменён, не_введён, не_проверено")
     parser.add_argument("--jurisdiction", help="ru, kz или both")
     parser.add_argument("--kind", help="ГОСТ, СП, СН РК, СП РК, НТП РК")
-    parser.add_argument("--all", action="store_true", help="включать заменённые документы")
-    args = parser.parse_args()
+    parser.add_argument("--all", action="store_true", help="включать заменённые и не проверенные документы")
+    args = parser.parse_args(argv)
 
     cards = load()
     hits = [
@@ -57,7 +57,7 @@ def main():
         if matches(c, args.query, args.scope, args.status, args.jurisdiction, args.kind)
     ]
     if not args.all and not args.status:
-        hits = [c for c in hits if c.get("status") != "заменён"]
+        hits = [c for c in hits if c.get("status") not in ("заменён", "не_проверено")]
 
     if not hits:
         print("ничего не найдено")
