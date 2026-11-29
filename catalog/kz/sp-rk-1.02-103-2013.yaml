@@ -1,0 +1,17 @@
+id: sp-rk-1.02-103-2013
+kind: СП РК
+number: 1.02-103-2013
+title: Изыскания грунтовых строительных материалов. Общие правила выполнения работ
+jurisdiction: kz
+status: действует
+scope:
+- osnovaniya
+introduced: '2015-07-01'
+notes: "Свод правил по изысканиям грунтовых строительных материалов; PRG указывает действующий статус и дату введения 01.07.2015."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=39443568
+  kind: статус
+- url: https://new-shop.ksm.kz/media/egfntd/ntdgo/SP_RK_1_02_103_2013.pdf
+  kind: текст

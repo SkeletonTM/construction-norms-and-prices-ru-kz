@@ -872,6 +872,21 @@
     "path": "catalog/kz/st-rk-3364-2019.yaml"
   },
   {
+    "id": "sp-rk-1.02-103-2013",
+    "kind": "СП РК",
+    "number": "1.02-103-2013",
+    "title": "Изыскания грунтовых строительных материалов. Общие правила выполнения работ",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "osnovaniya"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-1.02-103-2013.yaml"
+  },
+  {
     "id": "sn-rk-2.03-02-2012",
     "kind": "СН РК",
     "number": "2.03-02-2012",
@@ -947,6 +962,21 @@
     "introduced": "2015-07-01",
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-1.02-105-2014.yaml"
+  },
+  {
+    "id": "sp-rk-1.02-104-2013",
+    "kind": "СП РК",
+    "number": "1.02-104-2013",
+    "title": "Инженерные изыскания для строительства. Сейсмическое микрозонирование. Общие положения",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "osnovaniya"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-1.02-104-2013.yaml"
   },
   {
     "id": "sn-rk-4.01-04-2010",
@@ -1575,6 +1605,21 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/sn-rk-1.02-03-2022.yaml"
+  },
+  {
+    "id": "sp-rk-1.02-108-2014",
+    "kind": "СП РК",
+    "number": "1.02-108-2014",
+    "title": "Порядок разработки, согласования, утверждения и состав проектной документации на строительство индивидуальных жилых домов",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "ar"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-1.02-108-2014.yaml"
   },
   {
     "id": "ntp-rk-4.01-03-2013",
@@ -3049,6 +3094,22 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/gost-25809-2019.yaml"
+  },
+  {
+    "id": "sp-rk-1.02-110-2013",
+    "kind": "СП РК",
+    "number": "1.02-110-2013",
+    "title": "Продолжительность проектирования",
+    "jurisdiction": "kz",
+    "status": "не_проверено",
+    "scope": [
+      "organizaciya",
+      "ar"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-1.02-110-2013.yaml"
   },
   {
     "id": "sn-rk-1.03-00-2022",
