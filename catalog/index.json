@@ -173,13 +173,13 @@
     "kind": "СП РК",
     "number": "4.02-106-2013",
     "title": "Автономные источники теплоснабжения",
+    "jurisdiction": "kz",
+    "status": "действует",
     "scope": [
       "teplo",
       "ov"
     ],
     "edition": "с изменениями от 01.04.2019",
-    "jurisdiction": "kz",
-    "status": "действует",
     "introduced": "2015-07-01",
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-4.02-106-2013.yaml"
@@ -407,12 +407,12 @@
     "kind": "СН РК",
     "number": "4.02-05-2013",
     "title": "Котельные установки",
+    "jurisdiction": "kz",
+    "status": "действует",
     "scope": [
       "teplo"
     ],
     "edition": null,
-    "jurisdiction": "kz",
-    "status": "действует",
     "introduced": "2015-07-01",
     "superseded_by": null,
     "path": "catalog/kz/sn-rk-4.02-05-2013.yaml"
@@ -422,12 +422,12 @@
     "kind": "СП РК",
     "number": "4.02-105-2013",
     "title": "Котельные установки",
+    "jurisdiction": "kz",
+    "status": "действует",
     "scope": [
       "teplo"
     ],
     "edition": null,
-    "jurisdiction": "kz",
-    "status": "действует",
     "introduced": "2015-07-01",
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-4.02-105-2013.yaml"
@@ -656,13 +656,13 @@
     "kind": "СП РК",
     "number": "4.02-108-2014",
     "title": "Проектирование тепловых пунктов",
+    "jurisdiction": "kz",
+    "status": "действует",
     "scope": [
       "teplo",
       "avtomatika"
     ],
     "edition": null,
-    "jurisdiction": "kz",
-    "status": "действует",
     "introduced": "2015-07-01",
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-4.02-108-2014.yaml"
@@ -824,12 +824,12 @@
     "kind": "СН РК",
     "number": "4.02-04-2013",
     "title": "Тепловые сети",
+    "jurisdiction": "kz",
+    "status": "действует",
     "scope": [
       "teplo"
     ],
     "edition": "с изменениями от 08.09.2015 (приказ № 328-НҚ)",
-    "jurisdiction": "kz",
-    "status": "действует",
     "introduced": "2015-07-01",
     "superseded_by": null,
     "path": "catalog/kz/sn-rk-4.02-04-2013.yaml"
