@@ -1577,6 +1577,23 @@
     "path": "catalog/kz/sn-rk-3.02-22-2011.yaml"
   },
   {
+    "id": "sp-rk-1.04-103-2013",
+    "kind": "СП РК",
+    "number": "1.04-103-2013",
+    "title": "Приборное обеспечение мониторинга за состоянием высотных и уникальных зданий и сооружений",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "inzashchita",
+      "konstrukcii",
+      "avtomatika"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-1.04-103-2013.yaml"
+  },
+  {
     "id": "sp-rk-1.02-111-2017",
     "kind": "СП РК",
     "number": "1.02-111-2017",
@@ -2165,6 +2182,21 @@
     "path": "catalog/kz/sn-rk-5.01-03-2013.yaml"
   },
   {
+    "id": "st-rk-3620-2020",
+    "kind": "СТ РК",
+    "number": "3620-2020",
+    "title": "Система контроля и управления доступом. Устройства преграждающие управляемые. Технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "skud"
+    ],
+    "edition": null,
+    "introduced": "2021-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/st-rk-3620-2020.yaml"
+  },
+  {
     "id": "sn-rk-4.02-03-2012",
     "kind": "СН РК",
     "number": "4.02-03-2012",
@@ -2225,6 +2257,21 @@
     "introduced": "2012-05-01",
     "superseded_by": null,
     "path": "catalog/kz/sn-rk-3.02-20-2011-smart-control.yaml"
+  },
+  {
+    "id": "st-rk-1699-2007",
+    "kind": "СТ РК",
+    "number": "1699-2007",
+    "title": "Системы контроля и управления доступом. Общие технические требования",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "skud"
+    ],
+    "edition": null,
+    "introduced": "2009-01-01",
+    "superseded_by": null,
+    "path": "catalog/kz/st-rk-1699-2007.yaml"
   },
   {
     "id": "st-rk-1236-2004",
