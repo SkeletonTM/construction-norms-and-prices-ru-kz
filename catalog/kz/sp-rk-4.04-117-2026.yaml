@@ -16,6 +16,6 @@ sources:
 - url: https://prg.kz/document/?doc_id=36351952
   kind: приказ
 - url: https://prg.kz/document/?doc_id=39203243
-  kind: расхождение статуса редакции 2022 года
+  kind: статус
 - url: https://prg.kz/document/?doc_id=39783173
-  kind: отмена приостановления
+  kind: приказ
