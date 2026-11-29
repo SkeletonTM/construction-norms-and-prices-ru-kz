@@ -988,6 +988,23 @@
     "path": "catalog/kz/st-rk-2176-1-2011.yaml"
   },
   {
+    "id": "sn-rk-1.04-26-2022",
+    "kind": "СН РК",
+    "number": "1.04-26-2022",
+    "title": "Реконструкция, капитальный и текущий ремонт гражданских, производственных зданий и сооружений",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "ar",
+      "konstrukcii",
+      "organizaciya"
+    ],
+    "edition": "с изменениями от 05.10.2022",
+    "introduced": "2022-06-21",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-1.04-26-2022.yaml"
+  },
+  {
     "id": "sn-rk-4.02-03-2012",
     "kind": "СН РК",
     "number": "4.02-03-2012",
@@ -1401,6 +1418,22 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/gost-25809-2019.yaml"
+  },
+  {
+    "id": "sn-rk-1.03-00-2022",
+    "kind": "СН РК",
+    "number": "1.03-00-2022",
+    "title": "Строительное производство. Организация строительства предприятий, зданий и сооружений",
+    "jurisdiction": "kz",
+    "status": "не_проверено",
+    "scope": [
+      "organizaciya",
+      "obshchie"
+    ],
+    "edition": "с изменениями и дополнениями по состоянию на 10.04.2024",
+    "introduced": "2022-06-21",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-1.03-00-2022.yaml"
   },
   {
     "id": "gost-r-70384-2022",
