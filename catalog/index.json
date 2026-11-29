@@ -278,6 +278,22 @@
     "path": "catalog/kz/sn-rk-4.01-03-2011.yaml"
   },
   {
+    "id": "snip-rk-4.01-02-2009",
+    "kind": "СНиП РК",
+    "number": "4.01-02-2009",
+    "title": "Водоснабжение. Наружные сети и сооружения",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "vk",
+      "naruzh"
+    ],
+    "edition": "с изменениями по состоянию на 27.07.2026 (приказ № 80-НҚ)",
+    "introduced": "2010-04-01",
+    "superseded_by": null,
+    "path": "catalog/kz/snip-rk-4.01-02-2009.yaml"
+  },
+  {
     "id": "sn-rk-4.03-01-2011",
     "kind": "СН РК",
     "number": "4.03-01-2011",
