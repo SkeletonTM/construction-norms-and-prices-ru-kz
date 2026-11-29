@@ -651,6 +651,22 @@
     "path": "catalog/kz/gost-21345-2005.yaml"
   },
   {
+    "id": "sp-rk-3.02-120-2012",
+    "kind": "СП РК",
+    "number": "3.02-120-2012",
+    "title": "Культурно-зрелищные учреждения",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "ar",
+      "special"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-3.02-120-2012.yaml"
+  },
+  {
     "id": "sn-rk-3.02-13-2014",
     "kind": "СН РК",
     "number": "3.02-13-2014",
