@@ -43,6 +43,18 @@ class DocsConsistency(unittest.TestCase):
             f"таблица scope не совпадает с SCOPES: {sorted(codes ^ validate.SCOPES)}",
         )
 
+    def test_index_builder_statuses_match_validator(self):
+        text = (ROOT / "scripts/build_index.py").read_text(encoding="utf-8")
+        order_match = re.search(r"STATUS_ORDER = \\[(.*?)\\]", text, re.S)
+        self.assertIsNotNone(order_match, "STATUS_ORDER not found in build_index.py")
+        order = re.findall(r'"([^"]+)"', order_match.group(1))
+        mark_match = re.search(r"STATUS_MARK = \\{(.*?)\\n\\}", text, re.S)
+        self.assertIsNotNone(mark_match, "STATUS_MARK not found in build_index.py")
+        mark_keys = set(re.findall(r'^\\s*"([^"]+)":', mark_match.group(1), re.M))
+        self.assertEqual(set(order), validate.STATUSES)
+        self.assertEqual(len(order), len(set(order)), "STATUS_ORDER contains duplicates")
+        self.assertEqual(mark_keys, validate.STATUSES)
+
     def test_schema_status_table_matches_validator(self):
         text = (ROOT / "_schema.md").read_text(encoding="utf-8")
         section = text.split("## Статусы", 1)[1].split("\n## ", 1)[0]
