@@ -78,6 +78,24 @@ class DocsConsistency(unittest.TestCase):
         self.assertIn("_schema.md", help_text)
         self.assertTrue(tokens & validate.SCOPES, f"в --scope help нет примеров кодов: {help_text}")
 
+    def test_known_duplicate_kz_number_keeps_distinct_cards(self):
+        cards, errors = validate.load_cards()
+        self.assertEqual(errors, [], f"ошибки загрузки карточек: {errors}")
+        matches = [
+            card for card in cards.values()
+            if card.get("jurisdiction") == "kz"
+            and card.get("kind") == "СН РК"
+            and card.get("number") == "3.02-20-2011"
+        ]
+        self.assertEqual(
+            {card["id"] for card in matches},
+            {"sn-rk-3.02-20-2011-smart-control", "sn-rk-3.02-20-2011-cultural-venues"},
+        )
+        self.assertEqual(
+            {card["title"] for card in matches},
+            {"Системы интеллектуального управления зданиями. Нормы проектирования", "Культурно-зрелищные учреждения"},
+        )
+
     def test_kinds_literal_has_no_duplicates(self):
         values = kinds_literal_values()
         self.assertEqual(len(values), len(set(values)), f"KINDS содержит дубликаты: {values}")
