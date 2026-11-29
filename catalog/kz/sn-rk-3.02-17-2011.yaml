@@ -1,0 +1,19 @@
+id: sn-rk-3.02-17-2011
+kind: СН РК
+number: 3.02-17-2011
+title: Структурированные кабельные сети. Нормы проектирования
+jurisdiction: kz
+status: действует
+scope:
+- ss
+- avtomatika
+introduced: '2012-05-01'
+enacted_by: приказ Председателя Агентства РК по делам строительства и ЖКХ от 29.12.2011 № 536
+notes: "Нормы проектирования структурированных кабельных сетей; статус и дата введения подтверждаются PRG и официальным перечнем нормативов."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=31155745
+  kind: статус
+- url: https://www.gov.kz/uploads/2021/8/26/dd1a96476421c1d8e2dd4e25e6f5236b_original.7031381.pdf
+  kind: текст

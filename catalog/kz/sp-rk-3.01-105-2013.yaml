@@ -1,0 +1,19 @@
+id: sp-rk-3.01-105-2013
+kind: СП РК
+number: 3.01-105-2013
+title: Благоустройство территорий населенных пунктов
+jurisdiction: kz
+status: действует
+scope:
+- grafo
+- naruzh
+introduced: '2015-07-01'
+edition: с изменениями и дополнениями по состоянию на 10.01.2020
+notes: "Свод правил по приемлемым решениям для благоустройства территорий населённых пунктов; редакция PRG учитывает изменения по 10.01.2020."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=35427791
+  kind: статус
+- url: https://arai.build/ru/norms/kz/sp-rk-3.01-105-2013
+  kind: текст
