@@ -1963,6 +1963,23 @@
     "path": "catalog/kz/ntp-rk-4.01-02-2013.yaml"
   },
   {
+    "id": "sp-rk-4.01-106-2018",
+    "kind": "СП РК",
+    "number": "4.01-106-2018",
+    "title": "Проектирование сооружений для очистки поверхностных сточных вод",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "vk",
+      "naruzh",
+      "avtomatika"
+    ],
+    "edition": null,
+    "introduced": "2018-12-13",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-4.01-106-2018.yaml"
+  },
+  {
     "id": "ntp-rk-03-01-2.1-2012",
     "kind": "НТП РК",
     "number": "03-01-2.1-2012",
