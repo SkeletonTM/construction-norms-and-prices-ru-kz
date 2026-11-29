@@ -2321,6 +2321,22 @@
     "path": "catalog/kz/gost-25809-96.yaml"
   },
   {
+    "id": "sp-rk-1.02-109-2014",
+    "kind": "СП РК",
+    "number": "1.02-109-2014",
+    "title": "Состав и оформление рабочих чертежей металлических конструкций",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii",
+      "ar"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-1.02-109-2014.yaml"
+  },
+  {
     "id": "st-rk-1696-2007",
     "kind": "СТ РК",
     "number": "1696-2007",
