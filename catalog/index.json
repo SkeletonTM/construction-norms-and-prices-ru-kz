@@ -512,6 +512,36 @@
     "path": "catalog/kz/sp-rk-2.04-104-2012.yaml"
   },
   {
+    "id": "sn-rk-3.03-14-2014",
+    "kind": "СН РК",
+    "number": "3.03-14-2014",
+    "title": "Железные дороги",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "grafo"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-3.03-14-2014.yaml"
+  },
+  {
+    "id": "sp-rk-3.03-114-2014",
+    "kind": "СП РК",
+    "number": "3.03-114-2014",
+    "title": "Железные дороги",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "grafo"
+    ],
+    "edition": "с изменениями от 25.09.2026 (приказ № 117-НҚ)",
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-3.03-114-2014.yaml"
+  },
+  {
     "id": "sn-rk-2.04-02-2011",
     "kind": "СН РК",
     "number": "2.04-02-2011",
@@ -790,6 +820,22 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-3.02-109-2012.yaml"
+  },
+  {
+    "id": "sn-rk-3.03-12-2013",
+    "kind": "СН РК",
+    "number": "3.03-12-2013",
+    "title": "Мосты и трубы",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii",
+      "grafo"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-3.03-12-2013.yaml"
   },
   {
     "id": "sn-rk-4.04-04-2023",
@@ -1322,6 +1368,36 @@
     "path": "catalog/kz/sp-rk-4.04-101-2013.yaml"
   },
   {
+    "id": "sn-rk-3.03-03-2014",
+    "kind": "СН РК",
+    "number": "3.03-03-2014",
+    "title": "Проектирование жестких дорожных одежд",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "grafo"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-3.03-03-2014.yaml"
+  },
+  {
+    "id": "sp-rk-3.03-103-2014",
+    "kind": "СП РК",
+    "number": "3.03-103-2014",
+    "title": "Проектирование жестких дорожных одежд",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "grafo"
+    ],
+    "edition": "с изменениями от 14.06.2019",
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-3.03-103-2014.yaml"
+  },
+  {
     "id": "sp-rk-3.06-101-2012",
     "kind": "СП РК",
     "number": "3.06-101-2012",
@@ -1753,6 +1829,36 @@
     "introduced": "2015-07-01",
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-4.04-111-2014.yaml"
+  },
+  {
+    "id": "sn-rk-3.03-11-2013",
+    "kind": "СН РК",
+    "number": "3.03-11-2013",
+    "title": "Тоннели железнодорожные и автодорожные",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "grafo"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-3.03-11-2013.yaml"
+  },
+  {
+    "id": "sp-rk-3.03-111-2013",
+    "kind": "СП РК",
+    "number": "3.03-111-2013",
+    "title": "Тоннели железнодорожные и автодорожные",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "grafo"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-3.03-111-2013.yaml"
   },
   {
     "id": "sp-rk-1.02-116-2018",
