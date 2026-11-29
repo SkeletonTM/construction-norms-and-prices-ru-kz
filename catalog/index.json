@@ -169,6 +169,36 @@
     "path": "catalog/both/gost-1811-97.yaml"
   },
   {
+    "id": "sn-rk-3.03-01-2013",
+    "kind": "СН РК",
+    "number": "3.03-01-2013",
+    "title": "Автомобильные дороги",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "grafo"
+    ],
+    "edition": "с изменениями по состоянию на 25.09.2026",
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-3.03-01-2013.yaml"
+  },
+  {
+    "id": "sp-rk-3.03-101-2013",
+    "kind": "СП РК",
+    "number": "3.03-101-2013",
+    "title": "Автомобильные дороги",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "grafo"
+    ],
+    "edition": "с изменениями и дополнениями по состоянию на 27.07.2026",
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-3.03-101-2013.yaml"
+  },
+  {
     "id": "sp-rk-4.02-106-2013",
     "kind": "СП РК",
     "number": "4.02-106-2013",
