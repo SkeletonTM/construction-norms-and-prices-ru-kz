@@ -420,6 +420,22 @@
     "path": "catalog/kz/sn-rk-3.06-01-2011.yaml"
   },
   {
+    "id": "sp-rk-3.02-110-2012",
+    "kind": "СП РК",
+    "number": "3.02-110-2012",
+    "title": "Дошкольные объекты образования",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "ar",
+      "special"
+    ],
+    "edition": "с изменениями и дополнениями по состоянию на 29.05.2025",
+    "introduced": null,
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-3.02-110-2012.yaml"
+  },
+  {
     "id": "sn-rk-2.04-01-2011",
     "kind": "СН РК",
     "number": "2.04-01-2011",
@@ -806,6 +822,22 @@
     "introduced": "2017-12-20",
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-1.04-110-2017.yaml"
+  },
+  {
+    "id": "sp-rk-3.02-111-2012",
+    "kind": "СП РК",
+    "number": "3.02-111-2012",
+    "title": "Общеобразовательные организации",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "ar",
+      "special"
+    ],
+    "edition": "с изменениями и дополнениями по состоянию на 10.12.2025",
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-3.02-111-2012.yaml"
   },
   {
     "id": "sn-rk-3.02-07-2014",
