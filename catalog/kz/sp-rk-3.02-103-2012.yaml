@@ -1,0 +1,15 @@
+id: sp-rk-3.02-103-2012
+kind: СП РК
+number: 3.02-103-2012
+title: Государственное социальное жилище
+jurisdiction: kz
+status: действует
+scope: [ar, special]
+introduced: '2015-07-01'
+edition: с изменениями от 08.06.2022
+notes: "Свод правил с приемлемыми решениями в развитие СН РК 3.02-03-2012 «Государственное социальное жилище»."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/Document/?doc_id=33518729
+  kind: статус
