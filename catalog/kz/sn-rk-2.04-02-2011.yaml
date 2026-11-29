@@ -1,0 +1,16 @@
+id: sn-rk-2.04-02-2011
+kind: СН РК
+number: 2.04-02-2011
+title: Защита от шума
+jurisdiction: kz
+status: действует
+scope:
+- konstrukcii
+- ov
+introduced: '2015-07-01'
+notes: "Строительные нормы по защите от шума в жилых, общественных и производственных зданиях и на прилегающих территориях; PRG указывает действующий статус."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=36832805
+  kind: статус
