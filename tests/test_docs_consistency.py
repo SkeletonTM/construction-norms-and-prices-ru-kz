@@ -43,6 +43,15 @@ class DocsConsistency(unittest.TestCase):
             f"таблица scope не совпадает с SCOPES: {sorted(codes ^ validate.SCOPES)}",
         )
 
+    def test_schema_status_table_matches_validator(self):
+        text = (ROOT / "_schema.md").read_text(encoding="utf-8")
+        section = text.split("## Статусы", 1)[1].split("\n## ", 1)[0]
+        statuses = set(re.findall(r"^\| `([^`]+)` \|", section, re.M))
+        self.assertEqual(
+            statuses, validate.STATUSES,
+            f"таблица статусов не совпадает с STATUSES: {sorted(statuses ^ validate.STATUSES)}",
+        )
+
     def test_find_scope_help_has_no_unknown_code(self):
         help_text = scope_help_string()
         tokens = set(re.findall(r"\b[a-z][a-z0-9]*\b", help_text))

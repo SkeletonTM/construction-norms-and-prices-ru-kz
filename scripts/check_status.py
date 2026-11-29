@@ -36,6 +36,9 @@ STATUS_WORDS = {
     "заменён": "заменён",
     "утратил силу": "отменён",
     "не действует": "отменён",
+    "не введен": "не_введён",
+    "не введён": "не_введён",
+    "принят в мгс (не введен)": "не_введён",
     "отменен в рф": "отменён",
     "отменен": "отменён",
     "отменён": "отменён",
@@ -175,10 +178,18 @@ def main():
                     if info["since"] and card.get("introduced") and info["since"] != str(card["introduced"]):
                         print(f"    РАСХОЖДЕНИЕ: реестр ввёл с {info['since']}, в карточке {card['introduced']}")
                         problems += 1
-                    if info["status"].lower().startswith("действ") and card["status"] != "действует":
+                    registry_status = info["status"].lower().replace("ё", "е")
+                    not_introduced = "не введен" in registry_status
+                    if not_introduced and card["status"] != "не_введён":
+                        print("    РАСХОЖДЕНИЕ: реестр указывает, что документ не введён в действие")
+                        problems += 1
+                    elif card["status"] == "не_введён" and not not_introduced:
+                        print("    РАСХОЖДЕНИЕ: карточка помечена «не введён», но реестр этого не подтверждает")
+                        problems += 1
+                    elif registry_status.startswith("действ") and card["status"] != "действует":
                         print("    РАСХОЖДЕНИЕ: реестр считает документ действующим")
                         problems += 1
-                    if info["status"].lower().startswith(("утрат", "отмен", "не действ")) and card["status"] == "действует":
+                    if registry_status.startswith(("утрат", "отмен", "не действ")) and card["status"] == "действует":
                         print("    РАСХОЖДЕНИЕ: реестр считает документ недействующим")
                         problems += 1
                 else:

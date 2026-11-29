@@ -387,6 +387,21 @@
     "path": "catalog/kz/sn-rk-2.04-01-2011.yaml"
   },
   {
+    "id": "sn-rk-2.01-01-2013",
+    "kind": "СН РК",
+    "number": "2.01-01-2013",
+    "title": "Защита строительных конструкций от коррозии",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-2.01-01-2013.yaml"
+  },
+  {
     "id": "sp-rk-3.02-101-2012",
     "kind": "СП РК",
     "number": "3.02-101-2012",
@@ -619,6 +634,21 @@
     "path": "catalog/kz/sp-rk-4.01-103-2013.yaml"
   },
   {
+    "id": "sn-rk-5.03-07-2013",
+    "kind": "СН РК",
+    "number": "5.03-07-2013",
+    "title": "Несущие и ограждающие конструкции",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-5.03-07-2013.yaml"
+  },
+  {
     "id": "sp-rk-1.04-111-2021",
     "kind": "СП РК",
     "number": "1.04-111-2021",
@@ -665,6 +695,22 @@
     "introduced": "2017-12-20",
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-1.04-110-2017.yaml"
+  },
+  {
+    "id": "sn-rk-3.02-07-2014",
+    "kind": "СН РК",
+    "number": "3.02-07-2014",
+    "title": "Общественные здания и сооружения",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "ar",
+      "special"
+    ],
+    "edition": "с изменениями и дополнениями по состоянию на 27.07.2026",
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-3.02-07-2014.yaml"
   },
   {
     "id": "sp-rk-3.02-107-2014",
@@ -948,6 +994,21 @@
     "introduced": "2019-11-29",
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-1.02-120-2019.yaml"
+  },
+  {
+    "id": "sn-rk-1.03-01-2023",
+    "kind": "СН РК",
+    "number": "1.03-01-2023",
+    "title": "Продолжительность строительства и задел в строительстве предприятий, зданий и сооружений. Часть I",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "organizaciya"
+    ],
+    "edition": null,
+    "introduced": "2023-11-06",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-1.03-01-2023.yaml"
   },
   {
     "id": "sp-rk-4.04-112-2014",
@@ -1680,7 +1741,7 @@
     "number": "25809-2019",
     "title": "Смесители и краны водоразборные. Типы и основные размеры",
     "jurisdiction": "kz",
-    "status": "не_проверено",
+    "status": "не_введён",
     "scope": [
       "vk"
     ],

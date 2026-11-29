@@ -1,0 +1,14 @@
+id: sn-rk-2.01-01-2013
+kind: СН РК
+number: 2.01-01-2013
+title: Защита строительных конструкций от коррозии
+jurisdiction: kz
+status: действует
+scope: [konstrukcii]
+introduced: '2015-07-01'
+notes: "Строительные нормы по защите строительных конструкций от коррозии; PRG указывает действующий статус и дату введения 01.07.2015."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=35036808
+  kind: статус
