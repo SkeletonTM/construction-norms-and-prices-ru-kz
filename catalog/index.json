@@ -372,6 +372,36 @@
     "path": "catalog/kz/snip-rk-4.01-02-2009.yaml"
   },
   {
+    "id": "ntp-rk-01-01-7.1-2013",
+    "kind": "НТП РК",
+    "number": "01-01-7.1-2013",
+    "title": "Воздействие на несущие конструкции. Часть 1-7. Общие воздействия. Аварийные воздействия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/ntp-rk-01-01-7.1-2013.yaml"
+  },
+  {
+    "id": "ntp-rk-01-01-5.1-2013",
+    "kind": "НТП РК",
+    "number": "01-01-5.1-2013",
+    "title": "Воздействия на несущие конструкции. Часть 1-5. Общие воздействия. Температурные воздействия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/ntp-rk-01-01-5.1-2013.yaml"
+  },
+  {
     "id": "sn-rk-4.03-01-2011",
     "kind": "СН РК",
     "number": "4.03-01-2011",
@@ -996,6 +1026,22 @@
     "path": "catalog/kz/sn-rk-3.03-12-2013.yaml"
   },
   {
+    "id": "ntp-rk-01-01.2.1-2012",
+    "kind": "НТП РК",
+    "number": "01-01.2.1-2012",
+    "title": "Нагрузки и воздействия. Воздействия на конструкции при пожаре",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "pozh",
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/ntp-rk-01-01.2.1-2012.yaml"
+  },
+  {
     "id": "sn-rk-4.04-04-2023",
     "kind": "СН РК",
     "number": "4.04-04-2023",
@@ -1579,6 +1625,36 @@
     "path": "catalog/kz/sn-rk-1.03-01-2023.yaml"
   },
   {
+    "id": "ntp-rk-02-01-1.1-2011",
+    "kind": "НТП РК",
+    "number": "02-01-1.1-2011",
+    "title": "Проектирование бетонных и железобетонных конструкций из тяжелых бетонов без предварительного напряжения арматуры",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/ntp-rk-02-01-1.1-2011.yaml"
+  },
+  {
+    "id": "ntp-rk-02-01-1.2-2011",
+    "kind": "НТП РК",
+    "number": "02-01-1.2-2011",
+    "title": "Проектирование бетонных и железобетонных конструкций из тяжелых бетонов с предварительным напряжением арматуры",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/ntp-rk-02-01-1.2-2011.yaml"
+  },
+  {
     "id": "sp-rk-4.04-112-2014",
     "kind": "СП РК",
     "number": "4.04-112-2014",
@@ -1668,6 +1744,37 @@
     "introduced": "2015-05-01",
     "superseded_by": null,
     "path": "catalog/kz/ntp-rk-4.01-04-2014.yaml"
+  },
+  {
+    "id": "ntp-rk-02-01-1.3-2011",
+    "kind": "НТП РК",
+    "number": "02-01-1.3-2011",
+    "title": "Проектирование железобетонных конструкций из легких бетонов",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/ntp-rk-02-01-1.3-2011.yaml"
+  },
+  {
+    "id": "ntp-rk-02-01.2-2012",
+    "kind": "НТП РК",
+    "number": "02-01.2-2012",
+    "title": "Проектирование железобетонных конструкций с учетом огнестойкости",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "pozh",
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/ntp-rk-02-01.2-2012.yaml"
   },
   {
     "id": "sn-rk-3.03-03-2014",
@@ -1763,6 +1870,21 @@
     "path": "catalog/kz/sn-rk-3.02-19-2014.yaml"
   },
   {
+    "id": "ntp-rk-02-01-1.4-2011",
+    "kind": "НТП РК",
+    "number": "02-01-1.4-2011",
+    "title": "Проектирование сборных, сборно-монолитных и монолитных железобетонных конструкций",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/ntp-rk-02-01-1.4-2011.yaml"
+  },
+  {
     "id": "ntp-rk-08-01.3-2021",
     "kind": "НТП РК",
     "number": "08-01.3-2021",
@@ -1822,6 +1944,37 @@
     "introduced": "2014-05-01",
     "superseded_by": null,
     "path": "catalog/kz/ntp-rk-4.01-02-2013.yaml"
+  },
+  {
+    "id": "ntp-rk-03-01-2.1-2012",
+    "kind": "НТП РК",
+    "number": "03-01-2.1-2012",
+    "title": "Проектирование стальных конструкций с учетом воздействия пожара",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "pozh",
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/ntp-rk-03-01-2.1-2012.yaml"
+  },
+  {
+    "id": "ntp-rk-03-01-1.1-2011",
+    "kind": "НТП РК",
+    "number": "03-01-1.1-2011",
+    "title": "Проектирование стальных конструкций. Часть 1-1. Общие правила для зданий",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/ntp-rk-03-01-1.1-2011.yaml"
   },
   {
     "id": "sp-rk-4.02-102-2012",
@@ -2583,6 +2736,21 @@
     "introduced": "2012-06-01",
     "superseded_by": null,
     "path": "catalog/kz/sn-rk-2.04-03-2011.yaml"
+  },
+  {
+    "id": "ntp-rk-01-01-3.1-4.1-2012",
+    "kind": "НТП РК",
+    "number": "01-01-3.1(4.1)-2012",
+    "title": "Нагрузки и воздействия на здания. Снеговые нагрузки. Ветровые воздействия",
+    "jurisdiction": "kz",
+    "status": "отменён",
+    "scope": [
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": null,
+    "superseded_by": null,
+    "path": "catalog/kz/ntp-rk-01-01-3.1-4.1-2012.yaml"
   },
   {
     "id": "sn-rk-5.03-02-2019",

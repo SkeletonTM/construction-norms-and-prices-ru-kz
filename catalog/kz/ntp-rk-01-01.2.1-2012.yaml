@@ -1,0 +1,16 @@
+id: ntp-rk-01-01.2.1-2012
+kind: НТП РК
+number: 01-01.2.1-2012
+title: Нагрузки и воздействия. Воздействия на конструкции при пожаре
+jurisdiction: kz
+status: действует
+scope: [pozh, konstrukcii]
+introduced: '2015-07-01'
+notes: "PRG указывает действующий статус и введение с 01.07.2015. НТП относится к СН РК EN 1991-1-2:2002/2011; карточка содержит только библиографические сведения."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=36150385
+  kind: статус
+- url: https://new-shop.ksm.kz/media/egfntd/ntdgo/01_01_2_1_2012.pdf
+  kind: текст
