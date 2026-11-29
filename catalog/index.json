@@ -904,6 +904,36 @@
     "path": "catalog/kz/sp-rk-2.03-102-2012.yaml"
   },
   {
+    "id": "sp-rk-1.02-101-2014",
+    "kind": "СП РК",
+    "number": "1.02-101-2014",
+    "title": "Инженерно-геодезические изыскания для строительства. Основные положения",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "osnovaniya"
+    ],
+    "edition": "с изменениями и дополнениями от 02.02.2024",
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-1.02-101-2014.yaml"
+  },
+  {
+    "id": "sp-rk-1.02-102-2014",
+    "kind": "СП РК",
+    "number": "1.02-102-2014",
+    "title": "Инженерно-геологические изыскания для строительства",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "osnovaniya"
+    ],
+    "edition": "с изменениями от 07.09.2017",
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-1.02-102-2014.yaml"
+  },
+  {
     "id": "sp-rk-1.02-105-2014",
     "kind": "СП РК",
     "number": "1.02-105-2014",
@@ -1655,6 +1685,22 @@
     "introduced": "2015-07-01",
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-4.04-103-2013.yaml"
+  },
+  {
+    "id": "sp-rk-1.02-107-2013",
+    "kind": "СП РК",
+    "number": "1.02-107-2013",
+    "title": "Правила типовой проектной документации",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "ar",
+      "obshchie"
+    ],
+    "edition": "с изменениями от 11.08.2015",
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-1.02-107-2013.yaml"
   },
   {
     "id": "sp-rk-4.04-102-2013",
@@ -2601,6 +2647,22 @@
     "introduced": "2015-07-01",
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-4.04-111-2014.yaml"
+  },
+  {
+    "id": "sp-rk-1.02-106-2013",
+    "kind": "СП РК",
+    "number": "1.02-106-2013",
+    "title": "Типовое проектирование",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "ar",
+      "obshchie"
+    ],
+    "edition": "с изменениями и дополнениями по состоянию на 06.11.2019",
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-1.02-106-2013.yaml"
   },
   {
     "id": "sn-rk-3.03-11-2013",

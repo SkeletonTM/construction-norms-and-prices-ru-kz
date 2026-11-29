@@ -1,0 +1,19 @@
+id: sp-rk-1.02-106-2013
+kind: СП РК
+number: 1.02-106-2013
+title: Типовое проектирование
+jurisdiction: kz
+status: действует
+scope:
+- ar
+- obshchie
+introduced: '2015-07-01'
+edition: с изменениями и дополнениями по состоянию на 06.11.2019
+notes: "Действующий свод правил по типовому проектированию; редакция учитывает изменения от 06.11.2019."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/Document/?doc_id=33728375
+  kind: статус
+- url: https://new-shop.ksm.kz/media/egfntd/ntdgo/SP_RK_1.02-106-2013.pdf
+  kind: текст
