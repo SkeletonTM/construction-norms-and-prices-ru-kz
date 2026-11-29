@@ -1,0 +1,18 @@
+id: ntp-rk-4.01-02-2013
+kind: НТП РК
+number: 4.01-02-2013
+title: Проектирование сооружений для очистки и подготовки воды
+jurisdiction: kz
+status: действует
+scope:
+- vk
+introduced: '2014-05-01'
+enacted_by: приказ Председателя КДСЖКХ МРР РК от 27.12.2013 № 394-НҚ
+notes: "Нормативно-техническое пособие к СНиП РК 4.01-02-2009; PRG указывает действующий статус и введение с 01.05.2014."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/Document/?doc_id=34799909
+  kind: статус
+- url: https://prg.kz/document/?doc_id=31545404
+  kind: приказ

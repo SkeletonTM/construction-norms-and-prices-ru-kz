@@ -1,0 +1,17 @@
+id: sn-rk-5.01-02-2013
+kind: СН РК
+number: 5.01-02-2013
+title: Основания зданий и сооружений
+jurisdiction: kz
+status: действует
+scope: [osnovaniya, konstrukcii]
+introduced: '2015-07-01'
+enacted_by: приказ КДС ЖКХиУЗР МНЭ РК от 29.12.2014 № 156-НҚ
+notes: "Строительные нормы по основаниям зданий и сооружений; PRG указывает действующий статус и дату введения 01.07.2015."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=37929998
+  kind: статус
+- url: https://new-shop.ksm.kz/egfntd/ntdgo/kds/
+  kind: магазин

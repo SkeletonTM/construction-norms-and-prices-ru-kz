@@ -1,0 +1,19 @@
+id: sp-rk-4.02-106-2013
+kind: СП РК
+number: 4.02-106-2013
+title: Автономные источники теплоснабжения
+jurisdiction: kz
+status: действует
+scope:
+- teplo
+- ov
+edition: "с изменениями от 01.04.2019"
+introduced: '2015-07-01'
+notes: "Нормативные решения по проектированию автономных источников теплоснабжения; не заменяет требования к централизованным тепловым сетям."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/Document/?doc_id=34965974
+  kind: статус
+- url: https://new-shop.ksm.kz/egfntd/ntdgo/kds/
+  kind: статус

@@ -1,0 +1,19 @@
+id: sp-rk-1.04-103-2013
+kind: СП РК
+number: 1.04-103-2013
+title: Приборное обеспечение мониторинга за состоянием высотных и уникальных зданий и сооружений
+jurisdiction: kz
+status: действует
+scope:
+- inzashchita
+- konstrukcii
+- avtomatika
+introduced: '2015-07-01'
+notes: "Свод правил по мониторингу состояния высотных и уникальных зданий и сооружений; карточка содержит библиографические сведения и статус без процедур мониторинга или технических инструкций."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=35080397
+  kind: статус
+- url: https://new-shop.ksm.kz/media/egfntd/ntdgo/SP_RK_1.04-103-2013.pdf
+  kind: текст

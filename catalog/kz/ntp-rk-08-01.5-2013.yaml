@@ -1,0 +1,18 @@
+id: ntp-rk-08-01.5-2013
+kind: НТП РК
+number: 08-01.5-2013
+title: Проектирование сейсмостойких зданий. Проектирование зданий из стальных конструкций
+jurisdiction: kz
+status: действует
+scope: [konstrukcii, special]
+introduced: '2015-07-01'
+enacted_by: приказ КДСЖКХиУЗР МНЭ РК от 29.12.2014 № 156-НҚ
+edition: с изменениями от 31.07.2024
+notes: "Действующая редакция НТП по зданиям из стальных конструкций; учтены изменения от 31.07.2024."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=35281228
+  kind: статус
+- url: https://new-shop.ksm.kz/media/egfntd/ntdgo/62_08-01.5-2013.pdf
+  kind: текст

@@ -1,0 +1,16 @@
+id: sp-rk-3.02-120-2012
+kind: СП РК
+number: 3.02-120-2012
+title: Культурно-зрелищные учреждения
+jurisdiction: kz
+status: действует
+scope:
+- ar
+- special
+introduced: '2015-07-01'
+notes: "Свод правил по культурно-зрелищным учреждениям; PRG указывает действующий статус и дату введения 01.07.2015."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=33206789
+  kind: статус

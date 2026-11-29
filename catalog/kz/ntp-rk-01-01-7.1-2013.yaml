@@ -1,0 +1,16 @@
+id: ntp-rk-01-01-7.1-2013
+kind: НТП РК
+number: 01-01-7.1-2013
+title: Воздействие на несущие конструкции. Часть 1-7. Общие воздействия. Аварийные воздействия
+jurisdiction: kz
+status: действует
+scope: [konstrukcii]
+introduced: '2015-07-01'
+notes: "PRG указывает действующий статус и введение с 01.07.2015. НТП включено в официальный перечень КазСтандарта; карточка содержит только библиографические сведения."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=33080966
+  kind: статус
+- url: https://new-shop.ksm.kz/egfntd/ntdgo/kds/
+  kind: магазин

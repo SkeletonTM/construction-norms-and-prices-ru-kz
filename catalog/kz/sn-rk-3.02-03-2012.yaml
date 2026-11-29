@@ -1,0 +1,14 @@
+id: sn-rk-3.02-03-2012
+kind: СН РК
+number: 3.02-03-2012
+title: Государственное социальное жилище
+jurisdiction: kz
+status: действует
+scope: [ar, special]
+introduced: '2015-07-01'
+notes: "Строительные нормы для жилых зданий государственного жилищного фонда, включая социальное жильё; PRG указывает действующий статус."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=35039415
+  kind: статус

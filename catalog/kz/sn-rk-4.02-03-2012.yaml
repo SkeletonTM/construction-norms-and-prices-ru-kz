@@ -1,0 +1,20 @@
+id: sn-rk-4.02-03-2012
+kind: СН РК
+number: 4.02-03-2012
+title: Системы автоматизации
+jurisdiction: kz
+status: действует
+scope:
+- avtomatika
+introduced: '2015-07-01'
+enacted_by: приказ КДС ЖКХиУЗР МНЭ РК от 29.12.2014 № 156-НҚ
+notes: Нормы проектирования систем автоматизации зданий и сооружений и подготовки проектно-сметной документации. Не распространяются на пожарную автоматику, системы связи и сигнализации — для них применяются профильные документы.
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=34377663
+  kind: статус
+- url: https://new-shop.ksm.kz/media/egfntd/ntdgo/4_02_03_2012.pdf
+  kind: текст
+- url: https://prg.kz/document/?doc_id=31682327
+  kind: приказ

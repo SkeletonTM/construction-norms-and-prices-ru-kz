@@ -1,0 +1,18 @@
+id: sp-rk-1.02-109-2014
+kind: СП РК
+number: 1.02-109-2014
+title: Состав и оформление рабочих чертежей металлических конструкций
+jurisdiction: kz
+status: действует
+scope:
+- konstrukcii
+- ar
+introduced: '2015-07-01'
+notes: "Свод правил по составу и оформлению рабочей документации металлических конструкций; PRG указывает действующий статус и дату введения 01.07.2015."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=38962544
+  kind: статус
+- url: https://new-shop.ksm.kz/egfntd/ntdgo/kds/
+  kind: магазин

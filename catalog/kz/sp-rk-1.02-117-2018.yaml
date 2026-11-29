@@ -1,0 +1,19 @@
+id: sp-rk-1.02-117-2018
+kind: СП РК
+number: 1.02-117-2018
+title: Порядок проведения экспертизы информационных моделей
+jurisdiction: kz
+status: действует
+scope:
+- ar
+- obshchie
+introduced: '2018-12-13'
+enacted_by: приказ КДСиЖКХ МИР РК от 13.12.2018 № 256-НҚ
+notes: "Свод правил по экспертизе информационных моделей строительных объектов; карточка содержит только библиографические сведения и статус, без экспертных процедур."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=36360957
+  kind: статус
+- url: https://new-shop.ksm.kz/egfntd/ntdgo/kds/
+  kind: магазин

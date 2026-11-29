@@ -1,8 +1,8 @@
 # Каталог нормативных документов для проектирования инженерных систем зданий
 
-Справочник по действующим нормам России и Казахстана: ГОСТ, ГОСТ Р, СП, СНиП, СНиП РК, СН РК, СП РК, НТП РК, СТ РК, СТО НОСТРОЙ, Приказ. Один документ - одна YAML-карточка со статусом, редакцией и ссылками на официальный реестр.
+Справочник по действующим нормам России и Казахстана: ГОСТ, ГОСТ Р, СП, СНиП, СНиП РК, СН РК, СП РК, НТП РК, РДС РК, СТ РК, СТО НОСТРОЙ, Приказ. Один документ - одна YAML-карточка со статусом, редакцией и ссылками на официальный реестр.
 
-Каталог отвечает на вопросы "что действует" и "чем заменено". Тексты норм здесь не хранятся: открывайте первоисточник по ссылке из карточки. Статус ставится только по официальному источнику; сомнительный статус помечается как не проверенный, а не как действующий.
+Каталог отвечает на вопросы "что действует" и "чем заменено". Тексты норм здесь не хранятся: открывайте первоисточник по ссылке из карточки. Статус ставится только по официальному источнику; сомнительный статус помечается как не проверенный, а не как действующий. Отдельный статус `не_введён` используется, когда реестр подтверждает, что документ принят, но не введён в действие в Казахстане.
 
 ## Структура
 
@@ -28,7 +28,7 @@ python3 scripts/validate.py
 python3 scripts/build_index.py
 ```
 
-По умолчанию поиск скрывает заменённые и не проверенные документы. Флаг `--all` показывает все; `--status не_проверено` — только карточки с неподтверждённым статусом.
+По умолчанию поиск скрывает заменённые документы. Флаг `--all` показывает все.
 
 Проверка доступности ссылок: `python3 scripts/validate.py --links`. Ссылки на `docs.cntd.ru` не опрашиваются автоматически: сайт блокирует запросы из CI, поэтому они показываются как непроверенные, а не как мёртвые.
 
@@ -64,7 +64,7 @@ python3 scripts/check_status.py --id sp-60.13330.2020
 
 A reference for current construction and engineering norms in Russia and Kazakhstan: GOST, SP, SNiP, SN RK, SP RK, NTP RK, ST RK. One document is one YAML card with its status, edition and a link to an official registry.
 
-The catalog answers "what is in force" and "what replaced it". It does not store the texts of the norms: open the source linked from the card. A status is set only from an official source; an unconfirmed status is marked as unchecked rather than as active.
+The catalog answers "what is in force" and "what replaced it". It does not store the texts of the norms: open the source linked from the card. A status is set only from an official source; an unconfirmed status is marked as unchecked rather than as active. The separate `не_введён` status is used when the registry confirms that a standard was adopted but not brought into force in Kazakhstan.
 
 ## Layout
 
@@ -90,7 +90,7 @@ python3 scripts/validate.py
 python3 scripts/build_index.py
 ```
 
-Search hides superseded and unchecked documents by default. Add `--all` to include them, or `--status не_проверено` to list only unchecked cards.
+Search hides superseded documents by default. Add `--all` to include them.
 
 Link check: `python3 scripts/validate.py --links`. Links to `docs.cntd.ru` are not probed: the site blocks CI requests, so they are reported as unchecked, not dead.
 

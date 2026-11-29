@@ -1,0 +1,19 @@
+id: sp-rk-1.02-107-2013
+kind: СП РК
+number: 1.02-107-2013
+title: Правила типовой проектной документации
+jurisdiction: kz
+status: действует
+scope:
+- ar
+- obshchie
+introduced: '2015-07-01'
+edition: с изменениями от 11.08.2015
+notes: "Действующий свод правил о регистрации, формировании и ведении перечня типовой проектной документации в АГСК; карточка содержит библиографические сведения и статус."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/Document/?doc_id=33985510
+  kind: статус
+- url: https://new-shop.ksm.kz/media/egfntd/ntdgo/SP_RK_1.02-107-2013.pdf
+  kind: текст
