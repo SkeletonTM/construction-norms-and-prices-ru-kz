@@ -43,12 +43,58 @@ class DocsConsistency(unittest.TestCase):
             f"таблица scope не совпадает с SCOPES: {sorted(codes ^ validate.SCOPES)}",
         )
 
+    def test_index_builder_statuses_match_validator(self):
+        text = (ROOT / "scripts/build_index.py").read_text(encoding="utf-8")
+        tree = ast.parse(text)
+        order = None
+        mark_keys = None
+        for node in ast.walk(tree):
+            if not isinstance(node, ast.Assign):
+                continue
+            names = {target.id for target in node.targets if isinstance(target, ast.Name)}
+            if "STATUS_ORDER" in names and isinstance(node.value, ast.List):
+                order = [item.value for item in node.value.elts if isinstance(item, ast.Constant)]
+            if "STATUS_MARK" in names and isinstance(node.value, ast.Dict):
+                mark_keys = {key.value for key in node.value.keys if isinstance(key, ast.Constant)}
+        self.assertIsNotNone(order, "STATUS_ORDER not found in build_index.py")
+        self.assertIsNotNone(mark_keys, "STATUS_MARK not found in build_index.py")
+        self.assertEqual(set(order), validate.STATUSES)
+        self.assertEqual(len(order), len(set(order)), "STATUS_ORDER contains duplicates")
+        self.assertEqual(mark_keys, validate.STATUSES)
+
+    def test_schema_status_table_matches_validator(self):
+        text = (ROOT / "_schema.md").read_text(encoding="utf-8")
+        section = text.split("## Статусы", 1)[1].split("\n## ", 1)[0]
+        statuses = set(re.findall(r"^\| `([^`]+)` \|", section, re.M))
+        self.assertEqual(
+            statuses, validate.STATUSES,
+            f"таблица статусов не совпадает с STATUSES: {sorted(statuses ^ validate.STATUSES)}",
+        )
+
     def test_find_scope_help_has_no_unknown_code(self):
         help_text = scope_help_string()
         tokens = set(re.findall(r"\b[a-z][a-z0-9]*\b", help_text))
         self.assertNotIn("tz", tokens, f"в --scope help есть неизвестный код: {help_text}")
         self.assertIn("_schema.md", help_text)
         self.assertTrue(tokens & validate.SCOPES, f"в --scope help нет примеров кодов: {help_text}")
+
+    def test_known_duplicate_kz_number_keeps_distinct_cards(self):
+        cards, errors = validate.load_cards()
+        self.assertEqual(errors, [], f"ошибки загрузки карточек: {errors}")
+        matches = [
+            card for card in cards.values()
+            if card.get("jurisdiction") == "kz"
+            and card.get("kind") == "СН РК"
+            and card.get("number") == "3.02-20-2011"
+        ]
+        self.assertEqual(
+            {card["id"] for card in matches},
+            {"sn-rk-3.02-20-2011-smart-control", "sn-rk-3.02-20-2011-cultural-venues"},
+        )
+        self.assertEqual(
+            {card["title"] for card in matches},
+            {"Системы интеллектуального управления зданиями. Нормы проектирования", "Культурно-зрелищные учреждения"},
+        )
 
     def test_kinds_literal_has_no_duplicates(self):
         values = kinds_literal_values()

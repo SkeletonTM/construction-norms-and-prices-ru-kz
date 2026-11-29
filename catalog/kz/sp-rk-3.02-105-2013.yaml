@@ -1,0 +1,15 @@
+id: sp-rk-3.02-105-2013
+kind: СП РК
+number: 3.02-105-2013
+title: Дома-интернаты для инвалидов и престарелых
+jurisdiction: kz
+status: действует
+scope: [ar, special]
+introduced: '2015-07-01'
+edition: с изменениями по состоянию на 27.11.2019
+notes: "Свод правил по проектированию домов-интернатов для людей с инвалидностью и пожилых."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=38194297
+  kind: статус

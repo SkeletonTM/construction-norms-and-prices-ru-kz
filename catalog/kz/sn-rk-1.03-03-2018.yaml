@@ -1,0 +1,18 @@
+id: sn-rk-1.03-03-2018
+kind: СН РК
+number: 1.03-03-2018
+title: Геодезические работы в строительстве
+jurisdiction: kz
+status: заменён
+scope: [osnovaniya]
+superseded_by: sn-rk-1.03-03-2023
+introduced: '2018-06-08'
+enacted_by: приказ Председателя КДСиЖКХ МИИР РК от 20.04.2018 № 88-НҚ
+notes: "Утратил силу с 12.11.2023; заменён СН РК 1.03-03-2023. Историческая карточка сохранена для отслеживания редакций."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=35464258
+  kind: статус
+- url: https://prg.kz/document/?doc_id=35922550
+  kind: приказ

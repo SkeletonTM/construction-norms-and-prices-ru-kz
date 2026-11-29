@@ -1,0 +1,18 @@
+id: ntp-rk-08-01.1-2012
+kind: НТП РК
+number: 08-01.1-2012
+title: Проектирование сейсмостойких зданий и сооружений. Общие положения. Сейсмические воздействия
+jurisdiction: kz
+status: заменён
+scope: [konstrukcii, special]
+introduced: '2015-07-01'
+superseded_by: ntp-rk-08-01.1-2017
+enacted_by: приказ КДСЖКХиУЗР МНЭ РК от 29.12.2014 № 156-НҚ
+notes: "Историческая редакция НТП. PRG указывает, что документ утратил силу с 20.12.2017; вместо него введён НТП РК 08-01.1-2017 по приказу № 312-НҚ."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=34563117
+  kind: статус
+- url: https://prg.kz/document/?doc_id=37321048
+  kind: статус

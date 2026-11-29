@@ -1,0 +1,18 @@
+id: sn-rk-3.03-03-2014
+kind: СН РК
+number: 3.03-03-2014
+title: Проектирование жестких дорожных одежд
+jurisdiction: kz
+status: действует
+scope:
+- grafo
+introduced: '2015-07-01'
+enacted_by: приказ КДСЖКХиУЗР МНЭ РК от 29.12.2014 № 156-НҚ
+notes: "Строительные нормы Республики Казахстан по проектированию жёстких дорожных одежд; PRG и ИПС Әділет указывают введение 01.07.2015."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/Document/?doc_id=39977032
+  kind: статус
+- url: https://old.adilet.zan.kz/rus/docs/W14156123AD
+  kind: приказ

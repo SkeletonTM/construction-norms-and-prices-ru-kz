@@ -1,0 +1,18 @@
+id: sp-rk-1.03-103-2013
+kind: СП РК
+number: 1.03-103-2013
+title: Геодезические работы в строительстве
+jurisdiction: kz
+status: действует
+scope: [osnovaniya]
+introduced: '2015-07-01'
+enacted_by: приказ КДС ЖКХиУЗР МНЭ РК от 29.12.2014 № 156-НҚ
+edition: с изменениями и дополнениями от 06.11.2019
+notes: "Свод правил по геодезическим работам в строительстве; PRG указывает действующий статус и редакцию с изменениями от 06.11.2019."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/Document/?doc_id=37708317
+  kind: статус
+- url: https://www.gov.kz/uploads/2024/8/23/00595e03ca85e284666394f5ac6dfb20_original.3177484.pdf
+  kind: текст

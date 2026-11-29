@@ -1,0 +1,19 @@
+id: sn-rk-5.03-02-2013
+kind: СН РК
+number: 5.03-02-2013
+title: Производство сборных железобетонных конструкций и изделий
+jurisdiction: kz
+status: заменён
+scope:
+- konstrukcii
+superseded_by: sn-rk-5.03-02-2019
+introduced: '2015-07-01'
+enacted_by: приказ КДСЖКХиУЗР МНЭ РК от 29.12.2014 № 156-НҚ
+notes: "Историческая редакция строительных норм по производству сборных железобетонных конструкций; заменена СН РК 5.03-02-2019."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=36960911
+  kind: статус
+- url: https://prg.kz/document/?doc_id=32509560
+  kind: статус

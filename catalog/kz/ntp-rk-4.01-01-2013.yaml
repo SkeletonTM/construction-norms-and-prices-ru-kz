@@ -1,0 +1,19 @@
+id: ntp-rk-4.01-01-2013
+kind: НТП РК
+number: 4.01-01-2013
+title: Пособие по проектированию автоматизации систем водоснабжения
+jurisdiction: kz
+status: действует
+scope:
+- vk
+- avtomatika
+introduced: '2014-05-01'
+enacted_by: приказ КДСЖКХ МРР РК от 27.12.2013 № 394-НҚ
+notes: "Нормативно-техническое пособие к СНиП РК 4.01-02-2009; PRG указывает действующий статус."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=33835648
+  kind: статус
+- url: https://prg.kz/document/?doc_id=31545404
+  kind: приказ

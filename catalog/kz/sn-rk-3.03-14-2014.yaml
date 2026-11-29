@@ -1,0 +1,16 @@
+id: sn-rk-3.03-14-2014
+kind: СН РК
+number: 3.03-14-2014
+title: Железные дороги
+jurisdiction: kz
+status: действует
+scope:
+- grafo
+introduced: '2015-07-01'
+enacted_by: приказ КДСЖКХиУЗР МНЭ РК от 29.12.2014 № 156-НҚ
+notes: "Строительные нормы Республики Казахстан по железным дорогам; PRG указывает действующий статус и дату введения 01.07.2015."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=31989472
+  kind: статус

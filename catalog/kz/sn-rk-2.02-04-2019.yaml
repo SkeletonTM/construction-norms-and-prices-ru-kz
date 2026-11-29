@@ -1,0 +1,20 @@
+id: sn-rk-2.02-04-2019
+kind: СН РК
+number: 2.02-04-2019
+title: Проектирование объектов органов противопожарной службы
+jurisdiction: kz
+status: заменён
+scope:
+- pozh
+- ar
+introduced: '2019-12-11'
+superseded_by: sn-rk-2.02-04-2023
+enacted_by: приказ КДСЖКХ МИИР РК от 11.12.2019 № 209-НҚ
+notes: "Историческая редакция строительных норм по объектам органов противопожарной службы; утратила силу с 16.06.2023 и заменена СН РК 2.02-04-2023."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/Document/?doc_id=37266390
+  kind: статус
+- url: https://prg.kz/Document/?doc_id=32826486
+  kind: статус

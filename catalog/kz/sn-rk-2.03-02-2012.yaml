@@ -1,0 +1,16 @@
+id: sn-rk-2.03-02-2012
+kind: СН РК
+number: 2.03-02-2012
+title: Инженерная защита в зонах затопления и подтопления
+jurisdiction: kz
+status: действует
+scope:
+- inzashchita
+- osnovaniya
+introduced: '2015-07-01'
+notes: "Строительные нормы по инженерной защите территорий и объектов в зонах затопления и подтопления; PRG указывает действующий статус и введение с 01.07.2015."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=39399589
+  kind: статус

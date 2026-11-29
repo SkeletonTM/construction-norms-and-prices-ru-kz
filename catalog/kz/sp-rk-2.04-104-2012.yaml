@@ -1,0 +1,18 @@
+id: sp-rk-2.04-104-2012
+kind: СП РК
+number: 2.04-104-2012
+title: Естественное и искусственное освещение
+jurisdiction: kz
+status: действует
+scope:
+- obshchie
+introduced: '2015-07-01'
+edition: с изменениями и дополнениями по состоянию на 08.10.2024
+notes: "Свод правил, разработанный в развитие СН РК 2.04-01-2011; PRG указывает действующий статус и редакцию с изменениями по 08.10.2024."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=38304152
+  kind: статус
+- url: https://prg.kz/m/amp/document/38304152/
+  kind: текст

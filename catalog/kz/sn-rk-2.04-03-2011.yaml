@@ -1,0 +1,18 @@
+id: sn-rk-2.04-03-2011
+kind: СН РК
+number: 2.04-03-2011
+title: Защита от шума
+jurisdiction: kz
+status: отменён
+scope:
+- konstrukcii
+- ov
+introduced: '2012-06-01'
+notes: "Историческая редакция СН РК по защите от шума. Утратила силу с 29.12.2014 по приказу КДСЖКХиУЗР МНЭ РК № 156-НҚ. Связь замены с другой карточкой не проставлена без прямого подтверждения."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=31216850
+  kind: статус
+- url: https://prg.kz/m/amp/document/31216857/
+  kind: текст

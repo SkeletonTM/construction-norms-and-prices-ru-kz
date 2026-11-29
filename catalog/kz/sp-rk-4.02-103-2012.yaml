@@ -1,0 +1,21 @@
+id: sp-rk-4.02-103-2012
+kind: СП РК
+number: 4.02-103-2012
+title: Системы автоматизации
+jurisdiction: kz
+status: действует
+scope:
+- avtomatika
+edition: "с поправкой: приложение Б.5, факсограмма от 12.10.2016 № 38-5-843"
+introduced: '2015-07-01'
+enacted_by: приказ КДС ЖКХиУЗР МНЭ РК от 29.12.2014 № 156-НҚ
+notes: "Практическое дополнение к СН РК 4.02-03-2012: подготовка к монтажу, монтаж, индивидуальные испытания, пусконаладка и сдача систем автоматизации."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/Document/?doc_id=38054482
+  kind: статус
+- url: https://new-shop.ksm.kz/media/egfntd/ntdgo/SP_RK_4.02-103-2012.pdf
+  kind: текст
+- url: https://prg.kz/document/?doc_id=31682327
+  kind: приказ

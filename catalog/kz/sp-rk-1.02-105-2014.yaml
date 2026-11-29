@@ -1,0 +1,19 @@
+id: sp-rk-1.02-105-2014
+kind: СП РК
+number: 1.02-105-2014
+title: Инженерные изыскания для строительства. Основные положения
+jurisdiction: kz
+status: действует
+scope:
+- osnovaniya
+introduced: '2015-07-01'
+edition: с изменениями и дополнениями от 02.02.2024
+enacted_by: приказ КДС ЖКХиУЗР МНЭ РК от 29.12.2014 № 156-НҚ; изменения приказом от 02.02.2024 № 24-НҚ
+notes: "Действующий свод правил по инженерным изысканиям для строительства; учтены изменения от 02.02.2024."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=31848779
+  kind: статус
+- url: https://new-shop.ksm.kz/media/egfntd/ntdgo/SP_RK_1.02-105-2014.pdf
+  kind: текст
