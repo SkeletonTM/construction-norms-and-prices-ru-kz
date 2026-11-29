@@ -1166,6 +1166,21 @@
     "path": "catalog/kz/sp-rk-4.02-101-2012.yaml"
   },
   {
+    "id": "rds-rk-4.01-02-2014",
+    "kind": "РДС РК",
+    "number": "4.01-02-2014",
+    "title": "Подготовка и работа систем водоснабжения и водоотведения в чрезвычайных ситуациях",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "vk"
+    ],
+    "edition": null,
+    "introduced": "2015-05-01",
+    "superseded_by": null,
+    "path": "catalog/kz/rds-rk-4.01-02-2014.yaml"
+  },
+  {
     "id": "sn-rk-2.02-02-2023",
     "kind": "СН РК",
     "number": "2.02-02-2023",
@@ -1634,6 +1649,21 @@
     "path": "catalog/kz/sp-rk-4.04-113-2014.yaml"
   },
   {
+    "id": "ntp-rk-4.01-02-2013",
+    "kind": "НТП РК",
+    "number": "4.01-02-2013",
+    "title": "Проектирование сооружений для очистки и подготовки воды",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "vk"
+    ],
+    "edition": null,
+    "introduced": "2014-05-01",
+    "superseded_by": null,
+    "path": "catalog/kz/ntp-rk-4.01-02-2013.yaml"
+  },
+  {
     "id": "sp-rk-4.02-102-2012",
     "kind": "СП РК",
     "number": "4.02-102-2012",
@@ -1757,6 +1787,21 @@
     "introduced": "2011-07-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-gost-r-50553-2010.yaml"
+  },
+  {
+    "id": "rds-rk-4.01-01-2014",
+    "kind": "РДС РК",
+    "number": "4.01-01-2014",
+    "title": "Пусконаладочные работы систем водоснабжения и водоотведения",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "vk"
+    ],
+    "edition": null,
+    "introduced": "2015-05-01",
+    "superseded_by": null,
+    "path": "catalog/kz/rds-rk-4.01-01-2014.yaml"
   },
   {
     "id": "st-rk-2176-1-2011",
