@@ -169,6 +169,22 @@
     "path": "catalog/both/gost-1811-97.yaml"
   },
   {
+    "id": "sp-rk-4.02-106-2013",
+    "kind": "СП РК",
+    "number": "4.02-106-2013",
+    "title": "Автономные источники теплоснабжения",
+    "scope": [
+      "teplo",
+      "ov"
+    ],
+    "edition": "с изменениями от 01.04.2019",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-4.02-106-2013.yaml"
+  },
+  {
     "id": "gost-33423-2015",
     "kind": "ГОСТ",
     "number": "33423-2015",
@@ -385,6 +401,36 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/gost-27477-87.yaml"
+  },
+  {
+    "id": "sn-rk-4.02-05-2013",
+    "kind": "СН РК",
+    "number": "4.02-05-2013",
+    "title": "Котельные установки",
+    "scope": [
+      "teplo"
+    ],
+    "edition": null,
+    "jurisdiction": "kz",
+    "status": "действует",
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-4.02-05-2013.yaml"
+  },
+  {
+    "id": "sp-rk-4.02-105-2013",
+    "kind": "СП РК",
+    "number": "4.02-105-2013",
+    "title": "Котельные установки",
+    "scope": [
+      "teplo"
+    ],
+    "edition": null,
+    "jurisdiction": "kz",
+    "status": "действует",
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-4.02-105-2013.yaml"
   },
   {
     "id": "gost-21345-2005",
@@ -606,6 +652,22 @@
     "path": "catalog/kz/sp-rk-4.02-102-2012.yaml"
   },
   {
+    "id": "sp-rk-4.02-108-2014",
+    "kind": "СП РК",
+    "number": "4.02-108-2014",
+    "title": "Проектирование тепловых пунктов",
+    "scope": [
+      "teplo",
+      "avtomatika"
+    ],
+    "edition": null,
+    "jurisdiction": "kz",
+    "status": "действует",
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-4.02-108-2014.yaml"
+  },
+  {
     "id": "sp-rk-3.02-127-2013",
     "kind": "СП РК",
     "number": "3.02-127-2013",
@@ -756,6 +818,21 @@
     "introduced": "2015-07-01",
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-4.02-104-2013.yaml"
+  },
+  {
+    "id": "sn-rk-4.02-04-2013",
+    "kind": "СН РК",
+    "number": "4.02-04-2013",
+    "title": "Тепловые сети",
+    "scope": [
+      "teplo"
+    ],
+    "edition": "с изменениями от 08.09.2015 (приказ № 328-НҚ)",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-4.02-04-2013.yaml"
   },
   {
     "id": "gost-32414-2013",
