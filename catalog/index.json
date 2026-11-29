@@ -556,22 +556,6 @@
     "path": "catalog/kz/sp-rk-4.02-101-2012.yaml"
   },
   {
-    "id": "sp-rk-2.02-102-2022",
-    "kind": "СП РК",
-    "number": "2.02-102-2022",
-    "title": "Пожарная автоматика зданий и сооружений",
-    "jurisdiction": "kz",
-    "status": "действует",
-    "scope": [
-      "ps",
-      "pozh"
-    ],
-    "edition": "с изменениями по состоянию на 08.10.2024",
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/sp-rk-2.02-102-2022.yaml"
-  },
-  {
     "id": "sn-rk-2.02-02-2023",
     "kind": "СН РК",
     "number": "2.02-02-2023",
@@ -586,6 +570,22 @@
     "introduced": "2023-06-16",
     "superseded_by": null,
     "path": "catalog/kz/sn-rk-2.02-02-2023.yaml"
+  },
+  {
+    "id": "sp-rk-2.02-102-2022",
+    "kind": "СП РК",
+    "number": "2.02-102-2022",
+    "title": "Пожарная автоматика зданий и сооружений",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "ps",
+      "pozh"
+    ],
+    "edition": "с изменениями по состоянию на 08.10.2024",
+    "introduced": null,
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-2.02-102-2022.yaml"
   },
   {
     "id": "sn-rk-2.02-01-2023",
@@ -619,6 +619,21 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/sn-rk-1.02-03-2022.yaml"
+  },
+  {
+    "id": "sp-rk-4.04-109-2013",
+    "kind": "СП РК",
+    "number": "4.04-109-2013",
+    "title": "Правила проектирования силового и осветительного оборудования промышленных предприятий",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "elektro"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-4.04-109-2013.yaml"
   },
   {
     "id": "ntp-rk-4.01-05-2014",
@@ -666,6 +681,37 @@
     "introduced": "2015-07-01",
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-4.02-108-2014.yaml"
+  },
+  {
+    "id": "sn-rk-4.04-08-2023",
+    "kind": "СН РК",
+    "number": "4.04-08-2023",
+    "title": "Проектирование электроснабжения промышленных предприятий",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "elektro",
+      "avtomatika"
+    ],
+    "edition": null,
+    "introduced": "2023-11-06",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-4.04-08-2023.yaml"
+  },
+  {
+    "id": "sp-rk-4.04-108-2014",
+    "kind": "СП РК",
+    "number": "4.04-108-2014",
+    "title": "Проектирование электроснабжения промышленных предприятий",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "elektro"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-4.04-108-2014.yaml"
   },
   {
     "id": "sp-rk-3.02-127-2013",
@@ -805,21 +851,6 @@
     "path": "catalog/kz/sn-rk-4.02-02-2011.yaml"
   },
   {
-    "id": "sp-rk-4.02-104-2013",
-    "kind": "СП РК",
-    "number": "4.02-104-2013",
-    "title": "Тепловые сети",
-    "jurisdiction": "kz",
-    "status": "действует",
-    "scope": [
-      "teplo"
-    ],
-    "edition": "с изменениями и дополнениями по состоянию на 01.04.2019",
-    "introduced": "2015-07-01",
-    "superseded_by": null,
-    "path": "catalog/kz/sp-rk-4.02-104-2013.yaml"
-  },
-  {
     "id": "sn-rk-4.02-04-2013",
     "kind": "СН РК",
     "number": "4.02-04-2013",
@@ -833,6 +864,21 @@
     "introduced": "2015-07-01",
     "superseded_by": null,
     "path": "catalog/kz/sn-rk-4.02-04-2013.yaml"
+  },
+  {
+    "id": "sp-rk-4.02-104-2013",
+    "kind": "СП РК",
+    "number": "4.02-104-2013",
+    "title": "Тепловые сети",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "teplo"
+    ],
+    "edition": "с изменениями и дополнениями по состоянию на 01.04.2019",
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-4.02-104-2013.yaml"
   },
   {
     "id": "gost-32414-2013",
@@ -912,6 +958,70 @@
     "path": "catalog/kz/sp-rk-4.04-106-2013.yaml"
   },
   {
+    "id": "sn-rk-4.04-10-2013",
+    "kind": "СН РК",
+    "number": "4.04-10-2013",
+    "title": "Электростанции тепловые",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "teplo",
+      "elektro",
+      "avtomatika"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-4.04-10-2013.yaml"
+  },
+  {
+    "id": "sp-rk-4.04-110-2013",
+    "kind": "СП РК",
+    "number": "4.04-110-2013",
+    "title": "Электростанции тепловые",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "teplo",
+      "elektro",
+      "avtomatika"
+    ],
+    "edition": "с изменениями от 01.04.2019 (приказ № 46-НҚ)",
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-4.04-110-2013.yaml"
+  },
+  {
+    "id": "sn-rk-4.04-07-2023",
+    "kind": "СН РК",
+    "number": "4.04-07-2023",
+    "title": "Электротехнические устройства",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "elektro"
+    ],
+    "edition": null,
+    "introduced": "2023-11-06",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-4.04-07-2023.yaml"
+  },
+  {
+    "id": "sp-rk-4.04-107-2013",
+    "kind": "СП РК",
+    "number": "4.04-107-2013",
+    "title": "Электротехнические устройства",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "elektro"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-4.04-107-2013.yaml"
+  },
+  {
     "id": "sp-rk-2.02-102-2012",
     "kind": "СП РК",
     "number": "2.02-102-2012",
@@ -926,6 +1036,36 @@
     "introduced": "2015-07-01",
     "superseded_by": "sp-rk-2.02-102-2022",
     "path": "catalog/kz/sp-rk-2.02-102-2012.yaml"
+  },
+  {
+    "id": "sn-rk-4.04-08-2019",
+    "kind": "СН РК",
+    "number": "4.04-08-2019",
+    "title": "Проектирование электроснабжения промышленных предприятий",
+    "jurisdiction": "kz",
+    "status": "заменён",
+    "scope": [
+      "elektro"
+    ],
+    "edition": null,
+    "introduced": null,
+    "superseded_by": "sn-rk-4.04-08-2023",
+    "path": "catalog/kz/sn-rk-4.04-08-2019.yaml"
+  },
+  {
+    "id": "sn-rk-4.04-07-2019",
+    "kind": "СН РК",
+    "number": "4.04-07-2019",
+    "title": "Электротехнические устройства",
+    "jurisdiction": "kz",
+    "status": "заменён",
+    "scope": [
+      "elektro"
+    ],
+    "edition": null,
+    "introduced": null,
+    "superseded_by": "sn-rk-4.04-07-2023",
+    "path": "catalog/kz/sn-rk-4.04-07-2019.yaml"
   },
   {
     "id": "gost-25809-2019",

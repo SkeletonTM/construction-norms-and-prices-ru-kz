@@ -1,0 +1,18 @@
+id: sp-rk-4.04-108-2014
+kind: СП РК
+number: 4.04-108-2014
+title: Проектирование электроснабжения промышленных предприятий
+jurisdiction: kz
+status: действует
+scope:
+- elektro
+introduced: '2015-07-01'
+enacted_by: приказ КДС ЖКХиУЗР МНЭ РК от 29.12.2014 № 156-НҚ
+notes: "Свод правил с приемлемыми проектными решениями по проектированию электроснабжения вновь строящихся, расширяемых и реконструируемых промышленных предприятий."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=35776703
+  kind: статус
+- url: https://new-shop.ksm.kz/media/egfntd/ntdgo/SP_RK_4.04-108-2014.pdf
+  kind: текст
