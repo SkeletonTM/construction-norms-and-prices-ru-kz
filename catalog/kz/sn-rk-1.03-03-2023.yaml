@@ -1,0 +1,19 @@
+id: sn-rk-1.03-03-2023
+kind: СН РК
+number: 1.03-03-2023
+title: Геодезические работы в строительстве
+jurisdiction: kz
+status: действует
+scope: [osnovaniya]
+supersedes: [sn-rk-1.03-03-2018]
+introduced: '2023-11-06'
+notes: "Действующая редакция строительных норм по геодезическим работам при новом строительстве и реконструкции; введена взамен СН РК 1.03-03-2018."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/Document/?doc_id=35922550
+  kind: статус
+- url: https://new-shop.ksm.kz/media/egfntd/ntdgo/1_03_03_2023.pdf
+  kind: текст
+- url: https://prg.kz/document/?doc_id=35464258
+  kind: статус

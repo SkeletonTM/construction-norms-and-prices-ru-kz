@@ -310,6 +310,52 @@
     "path": "catalog/kz/sp-rk-4.03-101-2013.yaml"
   },
   {
+    "id": "sn-rk-1.03-03-2023",
+    "kind": "СН РК",
+    "number": "1.03-03-2023",
+    "title": "Геодезические работы в строительстве",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "osnovaniya"
+    ],
+    "edition": null,
+    "introduced": "2023-11-06",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-1.03-03-2023.yaml"
+  },
+  {
+    "id": "sp-rk-1.03-103-2013",
+    "kind": "СП РК",
+    "number": "1.03-103-2013",
+    "title": "Геодезические работы в строительстве",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "osnovaniya"
+    ],
+    "edition": "с изменениями и дополнениями от 06.11.2019",
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-1.03-103-2013.yaml"
+  },
+  {
+    "id": "sn-rk-3.01-01-2013",
+    "kind": "СН РК",
+    "number": "3.01-01-2013",
+    "title": "Градостроительство. Планировка и застройка городских и сельских населенных пунктов",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "grafo",
+      "ar"
+    ],
+    "edition": "с изменениями и дополнениями по состоянию на 30.04.2025",
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-3.01-01-2013.yaml"
+  },
+  {
     "id": "sn-rk-3.06-01-2011",
     "kind": "СН РК",
     "number": "3.06-01-2011",
@@ -355,6 +401,22 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-3.02-101-2012.yaml"
+  },
+  {
+    "id": "sn-rk-5.01-01-2013",
+    "kind": "СН РК",
+    "number": "5.01-01-2013",
+    "title": "Земляные сооружения, основания и фундаменты",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "osnovaniya",
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-5.01-01-2013.yaml"
   },
   {
     "id": "sp-rk-5.01-101-2013",
@@ -586,6 +648,22 @@
     "introduced": "2023-12-01",
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-3.02-145-2023.yaml"
+  },
+  {
+    "id": "sn-rk-5.01-02-2013",
+    "kind": "СН РК",
+    "number": "5.01-02-2013",
+    "title": "Основания зданий и сооружений",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "osnovaniya",
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-5.01-02-2013.yaml"
   },
   {
     "id": "sp-rk-5.01-102-2013",
@@ -1037,6 +1115,22 @@
     "path": "catalog/kz/sn-rk-1.04-26-2022.yaml"
   },
   {
+    "id": "sn-rk-5.01-03-2013",
+    "kind": "СН РК",
+    "number": "5.01-03-2013",
+    "title": "Свайные фундаменты",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "osnovaniya",
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-5.01-03-2013.yaml"
+  },
+  {
     "id": "sn-rk-4.02-03-2012",
     "kind": "СН РК",
     "number": "4.02-03-2012",
@@ -1282,6 +1376,22 @@
     "path": "catalog/kz/snip-rk-3.02-10-2010.yaml"
   },
   {
+    "id": "sp-rk-1.02-123-2025",
+    "kind": "СП РК",
+    "number": "1.02-123-2025",
+    "title": "Электронно-цифровая форма технико-экономических обоснований и проектно-сметной документации на строительство",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "ar",
+      "obshchie"
+    ],
+    "edition": "с изменениями и дополнениями от 01.06.2026",
+    "introduced": "2026-02-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-1.02-123-2025.yaml"
+  },
+  {
     "id": "sp-rk-4.04-106-2013",
     "kind": "СП РК",
     "number": "4.04-106-2013",
@@ -1359,6 +1469,21 @@
     "introduced": "2015-07-01",
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-4.04-107-2013.yaml"
+  },
+  {
+    "id": "sn-rk-1.03-03-2018",
+    "kind": "СН РК",
+    "number": "1.03-03-2018",
+    "title": "Геодезические работы в строительстве",
+    "jurisdiction": "kz",
+    "status": "заменён",
+    "scope": [
+      "osnovaniya"
+    ],
+    "edition": null,
+    "introduced": "2018-06-08",
+    "superseded_by": "sn-rk-1.03-03-2023",
+    "path": "catalog/kz/sn-rk-1.03-03-2018.yaml"
   },
   {
     "id": "sn-rk-4.04-04-2019",
