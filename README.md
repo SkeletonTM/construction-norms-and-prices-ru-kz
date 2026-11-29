@@ -28,7 +28,7 @@ python3 scripts/validate.py
 python3 scripts/build_index.py
 ```
 
-По умолчанию поиск скрывает заменённые документы. Флаг `--all` показывает все.
+По умолчанию поиск скрывает заменённые и не проверенные документы. Флаг `--all` показывает все; `--status не_проверено` — только карточки с неподтверждённым статусом.
 
 Проверка доступности ссылок: `python3 scripts/validate.py --links`. Ссылки на `docs.cntd.ru` не опрашиваются автоматически: сайт блокирует запросы из CI, поэтому они показываются как непроверенные, а не как мёртвые.
 
@@ -90,7 +90,7 @@ python3 scripts/validate.py
 python3 scripts/build_index.py
 ```
 
-Search hides superseded documents by default. Add `--all` to include them.
+Search hides superseded and unchecked documents by default. Add `--all` to include them, or `--status не_проверено` to list only unchecked cards.
 
 Link check: `python3 scripts/validate.py --links`. Links to `docs.cntd.ru` are not probed: the site blocks CI requests, so they are reported as unchecked, not dead.
 
