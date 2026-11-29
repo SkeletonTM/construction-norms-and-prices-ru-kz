@@ -450,6 +450,21 @@
     "path": "catalog/kz/sp-rk-3.02-107-2014.yaml"
   },
   {
+    "id": "sp-rk-3.02-145-2023",
+    "kind": "СП РК",
+    "number": "3.02-145-2023",
+    "title": "Общие требования к зданиям с домашней автоматизацией «Умный дом»",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "avtomatika"
+    ],
+    "edition": null,
+    "introduced": "2023-12-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-3.02-145-2023.yaml"
+  },
+  {
     "id": "sp-rk-5.01-102-2013",
     "kind": "СП РК",
     "number": "5.01-102-2013",
@@ -509,6 +524,22 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-2.02-102-2022.yaml"
+  },
+  {
+    "id": "sn-rk-2.02-02-2023",
+    "kind": "СН РК",
+    "number": "2.02-02-2023",
+    "title": "Пожарная автоматика зданий и сооружений",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "pozh",
+      "ps"
+    ],
+    "edition": "с изменениями по состоянию на 11.08.2026 (приказ № 90-НҚ)",
+    "introduced": "2023-06-16",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-2.02-02-2023.yaml"
   },
   {
     "id": "sn-rk-2.02-01-2023",
@@ -619,6 +650,36 @@
     "introduced": "2013-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-2176-1-2011.yaml"
+  },
+  {
+    "id": "sn-rk-4.02-03-2012",
+    "kind": "СН РК",
+    "number": "4.02-03-2012",
+    "title": "Системы автоматизации",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "avtomatika"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-4.02-03-2012.yaml"
+  },
+  {
+    "id": "sp-rk-4.02-103-2012",
+    "kind": "СП РК",
+    "number": "4.02-103-2012",
+    "title": "Системы автоматизации",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "avtomatika"
+    ],
+    "edition": "с поправкой: приложение Б.5, факсограмма от 12.10.2016 № 38-5-843",
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-4.02-103-2012.yaml"
   },
   {
     "id": "st-rk-4044-2026",
