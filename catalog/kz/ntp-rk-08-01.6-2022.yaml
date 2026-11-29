@@ -1,0 +1,20 @@
+id: ntp-rk-08-01.6-2022
+kind: НТП РК
+number: 08-01.6-2022
+title: Проектирование сейсмостойких зданий. Проектирование гражданских зданий. Сейсмоизолирующие фундаменты. Общие положения
+jurisdiction: kz
+status: действует
+scope: [konstrukcii, osnovaniya, special]
+introduced: '2022-12-09'
+enacted_by: приказ КДСиЖКХ МИИР РК от 09.12.2022 № 229-НҚ
+edition: с изменениями от 31.07.2024
+notes: "Действующее нормативно-техническое пособие; в карточке сохранены библиографические сведения и даты утверждения/изменения."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/Document/?doc_id=38081963
+  kind: статус
+- url: https://prg.kz/Document/?doc_id=39793763
+  kind: приказ
+- url: https://new-shop.ksm.kz/media/egfntd/ntdgo/ntp_08_01_6.pdf
+  kind: текст

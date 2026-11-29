@@ -1,0 +1,17 @@
+id: ntp-rk-08-05.1-2022
+kind: НТП РК
+number: 08-05.1-2022
+title: Проектирование оснований и фундаментов зданий и сооружений в сейсмических районах
+jurisdiction: kz
+status: действует
+scope: [osnovaniya, konstrukcii]
+introduced: '2022-12-09'
+enacted_by: приказ КДСиЖКХ МИИР РК от 09.12.2022 № 229-НҚ
+notes: "Нормативно-техническое пособие включено в приказ № 229-НҚ от 09.12.2022; официальное обозначение присутствует в перечне КазСтандарт."
+updated: '2026-11-29'
+source_checked: '2026-11-29'
+sources:
+- url: https://prg.kz/document/?doc_id=39793763
+  kind: приказ
+- url: https://new-shop.ksm.kz/egfntd/ntdgo/kds/
+  kind: магазин

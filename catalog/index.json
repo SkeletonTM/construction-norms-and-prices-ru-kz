@@ -2073,6 +2073,22 @@
     "path": "catalog/kz/sn-rk-2.02-04-2023.yaml"
   },
   {
+    "id": "ntp-rk-08-05.1-2022",
+    "kind": "НТП РК",
+    "number": "08-05.1-2022",
+    "title": "Проектирование оснований и фундаментов зданий и сооружений в сейсмических районах",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "osnovaniya",
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "2022-12-09",
+    "superseded_by": null,
+    "path": "catalog/kz/ntp-rk-08-05.1-2022.yaml"
+  },
+  {
     "id": "sn-rk-3.02-19-2014",
     "kind": "СН РК",
     "number": "3.02-19-2014",
@@ -2102,6 +2118,103 @@
     "introduced": "2015-07-01",
     "superseded_by": null,
     "path": "catalog/kz/ntp-rk-02-01-1.4-2011.yaml"
+  },
+  {
+    "id": "ntp-rk-08-01.1-2017",
+    "kind": "НТП РК",
+    "number": "08-01.1-2017",
+    "title": "Проектирование сейсмостойких зданий и сооружений. Общие положения. Сейсмические воздействия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii",
+      "special"
+    ],
+    "edition": null,
+    "introduced": "2017-12-20",
+    "superseded_by": null,
+    "path": "catalog/kz/ntp-rk-08-01.1-2017.yaml"
+  },
+  {
+    "id": "ntp-rk-08-01.7-2021",
+    "kind": "НТП РК",
+    "number": "08-01.7-2021",
+    "title": "Проектирование сейсмостойких зданий. Высотные здания",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii",
+      "special"
+    ],
+    "edition": null,
+    "introduced": "2022-01-01",
+    "superseded_by": null,
+    "path": "catalog/kz/ntp-rk-08-01.7-2021.yaml"
+  },
+  {
+    "id": "ntp-rk-08-01.4-2012",
+    "kind": "НТП РК",
+    "number": "08-01.4-2012",
+    "title": "Проектирование сейсмостойких зданий. Каменные здания",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii",
+      "special"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/ntp-rk-08-01.4-2012.yaml"
+  },
+  {
+    "id": "ntp-rk-08-01.2-2021",
+    "kind": "НТП РК",
+    "number": "08-01.2-2021",
+    "title": "Проектирование сейсмостойких зданий. Проектирование гражданских зданий. Общие требования",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii",
+      "special"
+    ],
+    "edition": "с изменениями от 31.07.2024",
+    "introduced": "2022-01-01",
+    "superseded_by": null,
+    "path": "catalog/kz/ntp-rk-08-01.2-2021.yaml"
+  },
+  {
+    "id": "ntp-rk-08-01.6-2022",
+    "kind": "НТП РК",
+    "number": "08-01.6-2022",
+    "title": "Проектирование сейсмостойких зданий. Проектирование гражданских зданий. Сейсмоизолирующие фундаменты. Общие положения",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii",
+      "osnovaniya",
+      "special"
+    ],
+    "edition": "с изменениями от 31.07.2024",
+    "introduced": "2022-12-09",
+    "superseded_by": null,
+    "path": "catalog/kz/ntp-rk-08-01.6-2022.yaml"
+  },
+  {
+    "id": "ntp-rk-08-01.5-2013",
+    "kind": "НТП РК",
+    "number": "08-01.5-2013",
+    "title": "Проектирование сейсмостойких зданий. Проектирование зданий из стальных конструкций",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii",
+      "special"
+    ],
+    "edition": "с изменениями от 31.07.2024",
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/ntp-rk-08-01.5-2013.yaml"
   },
   {
     "id": "ntp-rk-08-01.3-2021",
@@ -2988,6 +3101,22 @@
     "introduced": "2019-12-11",
     "superseded_by": "sn-rk-2.02-04-2023",
     "path": "catalog/kz/sn-rk-2.02-04-2019.yaml"
+  },
+  {
+    "id": "ntp-rk-08-01.1-2012",
+    "kind": "НТП РК",
+    "number": "08-01.1-2012",
+    "title": "Проектирование сейсмостойких зданий и сооружений. Общие положения. Сейсмические воздействия",
+    "jurisdiction": "kz",
+    "status": "заменён",
+    "scope": [
+      "konstrukcii",
+      "special"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": "ntp-rk-08-01.1-2017",
+    "path": "catalog/kz/ntp-rk-08-01.1-2012.yaml"
   },
   {
     "id": "sn-rk-4.04-08-2019",
