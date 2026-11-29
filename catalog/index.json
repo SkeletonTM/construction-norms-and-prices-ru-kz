@@ -3225,6 +3225,21 @@
     "path": "catalog/kz/gost-25809-2019.yaml"
   },
   {
+    "id": "gost-r-52084-2003",
+    "kind": "ГОСТ Р",
+    "number": "52084-2003",
+    "title": "Приборы электрические бытовые. Общие технические условия",
+    "jurisdiction": "kz",
+    "status": "не_проверено",
+    "scope": [
+      "elektro"
+    ],
+    "edition": null,
+    "introduced": null,
+    "superseded_by": null,
+    "path": "catalog/kz/gost-r-52084-2003.yaml"
+  },
+  {
     "id": "sp-rk-1.02-110-2013",
     "kind": "СП РК",
     "number": "1.02-110-2013",
