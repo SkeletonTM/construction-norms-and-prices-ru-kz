@@ -3770,6 +3770,36 @@
     "path": "catalog/ru/gost-r-53246-2025.yaml"
   },
   {
+    "id": "gost-1508-78",
+    "kind": "ГОСТ",
+    "number": "1508-78",
+    "title": "Кабели контрольные с резиновой и пластмассовой изоляцией. Технические условия",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "elektro"
+    ],
+    "edition": null,
+    "introduced": "1980-01-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-1508-78.yaml"
+  },
+  {
+    "id": "gost-26411-85",
+    "kind": "ГОСТ",
+    "number": "26411-85",
+    "title": "Кабели контрольные. Общие технические условия",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "elektro"
+    ],
+    "edition": null,
+    "introduced": "1987-01-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-26411-85.yaml"
+  },
+  {
     "id": "gost-r-52266-2020",
     "kind": "ГОСТ Р",
     "number": "52266-2020",
@@ -3783,6 +3813,52 @@
     "introduced": "2020-09-01",
     "superseded_by": null,
     "path": "catalog/ru/gost-r-52266-2020.yaml"
+  },
+  {
+    "id": "gost-31996-2012",
+    "kind": "ГОСТ",
+    "number": "31996-2012",
+    "title": "Кабели силовые с пластмассовой изоляцией на номинальное напряжение 0,66; 1 и 3 кВ. Общие технические условия",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "elektro"
+    ],
+    "edition": "с Изменением № 1 и поправками",
+    "introduced": "2014-01-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-31996-2012.yaml"
+  },
+  {
+    "id": "gost-11326-8-79",
+    "kind": "ГОСТ",
+    "number": "11326.8-79",
+    "title": "Кабель радиочастотный марки РК 75-4-11. Технические условия",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "ss"
+    ],
+    "edition": null,
+    "introduced": "1981-01-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-11326-8-79.yaml"
+  },
+  {
+    "id": "gost-31565-2012",
+    "kind": "ГОСТ",
+    "number": "31565-2012",
+    "title": "Кабельные изделия. Требования пожарной безопасности",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "pozh",
+      "elektro"
+    ],
+    "edition": null,
+    "introduced": "2014-01-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-31565-2012.yaml"
   },
   {
     "id": "sp-15.13330.2020",
@@ -4883,6 +4959,22 @@
     "introduced": "2012-07-01",
     "superseded_by": "gost-35237-2024",
     "path": "catalog/ru/gost-r-54429-2011.yaml"
+  },
+  {
+    "id": "gost-r-53315-2009",
+    "kind": "ГОСТ Р",
+    "number": "53315-2009",
+    "title": "Кабельные изделия. Требования пожарной безопасности",
+    "jurisdiction": "ru",
+    "status": "заменён",
+    "scope": [
+      "pozh",
+      "elektro"
+    ],
+    "edition": null,
+    "introduced": "2009-05-01",
+    "superseded_by": "gost-31565-2012",
+    "path": "catalog/ru/gost-r-53315-2009.yaml"
   },
   {
     "id": "sp-32.13330.2012",
