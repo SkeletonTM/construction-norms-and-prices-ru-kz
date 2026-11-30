@@ -1,0 +1,17 @@
+id: sp-rk-3.03-122-2013
+kind: СП РК
+number: 3.03-122-2013
+title: Промышленный транспорт
+jurisdiction: kz
+status: действует
+scope:
+- naruzh
+- grafo
+introduced: '2015-01-07'
+edition: с дополнениями от 01.12.2023
+notes: Приемлемые решения проектирования промышленного транспорта; применяется совместно с СН РК 3.03-22-2013.
+updated: '2026-11-30'
+source_checked: '2026-11-30'
+sources:
+- url: https://prg.kz/document/?doc_id=32321557
+  kind: статус

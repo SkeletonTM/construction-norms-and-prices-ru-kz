@@ -8,6 +8,7 @@ scope:
 - obshchie
 - ar
 introduced: '2019-06-01'
+supersedes: [gost-21.501-2011]
 notes: Правила выполнения архитектурных и конструктивных чертежей, планов и разрезов.
 updated: '2026-11-25'
 sources:

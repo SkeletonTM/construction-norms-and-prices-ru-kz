@@ -1,0 +1,18 @@
+id: gost-1508-78
+kind: ГОСТ
+number: 1508-78
+title: Кабели контрольные с резиновой и пластмассовой изоляцией. Технические условия
+jurisdiction: ru
+status: действует
+scope:
+- elektro
+introduced: '1980-01-01'
+notes: 'Марки КВВГ, КВВГЭ и др.: число и сечение жил, конструкция, напряжения до 660 В переменного и 1000 В постоянного. Частично действует через перечни технических регламентов.'
+updated: '2026-11-30'
+sources:
+- url: https://protect.gost.ru/gost/details/d9b6ee51-a85c-42c0-b05b-93bea7d664e3
+  kind: статус
+- url: https://files.stroyinf.ru/Index2/1/4294849/4294849263.htm
+  kind: текст
+checked_by: OpenHands
+source_checked: '2026-11-30'

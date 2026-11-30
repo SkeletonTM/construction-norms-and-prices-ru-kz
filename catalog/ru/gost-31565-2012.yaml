@@ -1,0 +1,22 @@
+id: gost-31565-2012
+kind: ГОСТ
+number: 31565-2012
+title: Кабельные изделия. Требования пожарной безопасности
+jurisdiction: ru
+status: действует
+scope:
+- pozh
+- elektro
+introduced: '2014-01-01'
+enacted_by: приказ Росстандарта от 22.11.2012 № 1097-ст
+supersedes:
+- gost-r-53315-2009
+notes: 'Классификация кабелей по горению, дыму, токсичности и коррозионной активности; обозначения исполнений нг(А)-LS, FRLS и др.; преимущественные области применения. Заменяет ГОСТ Р 53315-2009.'
+updated: '2026-11-30'
+sources:
+- url: https://protect.gost.ru/gost/details/1ec12685-51c3-482f-aa46-84d87e03a378
+  kind: статус
+- url: https://docs.cntd.ru/document/1200101754
+  kind: текст
+checked_by: OpenHands
+source_checked: '2026-11-30'
