@@ -1,0 +1,20 @@
+id: gost-r-52266-2020
+kind: ГОСТ Р
+number: 52266-2020
+title: Кабели оптические. Общие технические условия
+jurisdiction: ru
+status: действует
+scope:
+- ss
+introduced: '2020-09-01'
+enacted_by: приказ Росстандарта от 26.03.2020 № 154-ст
+edition: с Поправкой ИУС № 12, 2021
+notes: 'Базовый стандарт на оптические кабели; полезен при выборе магистрали для камер на линиях длиннее 100 м. Статус и дата введения подтверждены Росстандартом.'
+updated: '2026-11-30'
+sources:
+- url: https://protect.gost.ru/gost/details/54e25a3d-88db-434b-915d-aa4582e7fe5f
+  kind: статус
+- url: https://docs.cntd.ru/document/1200172218
+  kind: текст
+checked_by: OpenHands
+source_checked: '2026-11-30'

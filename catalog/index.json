@@ -169,6 +169,21 @@
     "path": "catalog/both/gost-1811-97.yaml"
   },
   {
+    "id": "gost-35237-2024",
+    "kind": "ГОСТ",
+    "number": "35237-2024",
+    "title": "Кабели связи симметричные для цифровых систем передачи. Общие технические условия",
+    "jurisdiction": "both",
+    "status": "отменён",
+    "scope": [
+      "ss"
+    ],
+    "edition": null,
+    "introduced": "2026-01-01",
+    "superseded_by": null,
+    "path": "catalog/both/gost-35237-2024.yaml"
+  },
+  {
     "id": "sn-rk-3.03-01-2013",
     "kind": "СН РК",
     "number": "3.03-01-2013",
@@ -3755,6 +3770,21 @@
     "path": "catalog/ru/gost-r-53246-2025.yaml"
   },
   {
+    "id": "gost-r-52266-2020",
+    "kind": "ГОСТ Р",
+    "number": "52266-2020",
+    "title": "Кабели оптические. Общие технические условия",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "ss"
+    ],
+    "edition": "с Поправкой ИУС № 12, 2021",
+    "introduced": "2020-09-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-r-52266-2020.yaml"
+  },
+  {
     "id": "sp-15.13330.2020",
     "kind": "СП",
     "number": "15.13330.2020",
@@ -4579,6 +4609,21 @@
     "path": "catalog/ru/gost-r-58239-2018.yaml"
   },
   {
+    "id": "gost-r-58749-2019",
+    "kind": "ГОСТ Р",
+    "number": "58749-2019",
+    "title": "Слаботочные системы. Кабельные системы. Тестирование кабельной системы. Основные положения",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "ss"
+    ],
+    "edition": null,
+    "introduced": "2020-03-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-r-58749-2019.yaml"
+  },
+  {
     "id": "gost-r-51241-2008",
     "kind": "ГОСТ Р",
     "number": "51241-2008",
@@ -4823,6 +4868,21 @@
     "introduced": "2010-01-01",
     "superseded_by": "gost-r-53246-2025",
     "path": "catalog/ru/gost-r-53246-2008.yaml"
+  },
+  {
+    "id": "gost-r-54429-2011",
+    "kind": "ГОСТ Р",
+    "number": "54429-2011",
+    "title": "Кабели связи симметричные для цифровых систем передачи. Общие технические условия",
+    "jurisdiction": "ru",
+    "status": "заменён",
+    "scope": [
+      "ss"
+    ],
+    "edition": "с Поправкой ИУС № 12, 2014",
+    "introduced": "2012-07-01",
+    "superseded_by": "gost-35237-2024",
+    "path": "catalog/ru/gost-r-54429-2011.yaml"
   },
   {
     "id": "sp-32.13330.2012",
