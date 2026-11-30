@@ -15,6 +15,22 @@
     "path": "catalog/both/gost-23289-2016.yaml"
   },
   {
+    "id": "gost-30674-2023",
+    "kind": "ГОСТ",
+    "number": "30674-2023",
+    "title": "Блоки оконные и балконные из поливинилхлоридных профилей. Технические условия",
+    "jurisdiction": "both",
+    "status": "действует",
+    "scope": [
+      "teplo",
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "2024-08-01",
+    "superseded_by": null,
+    "path": "catalog/both/gost-30674-2023.yaml"
+  },
+  {
     "id": "gost-30494-2011",
     "kind": "ГОСТ",
     "number": "30494-2011",
@@ -137,6 +153,38 @@
     "introduced": null,
     "superseded_by": "gost-23289-2016",
     "path": "catalog/both/gost-23289-94.yaml"
+  },
+  {
+    "id": "gost-30674-99",
+    "kind": "ГОСТ",
+    "number": "30674-99",
+    "title": "Блоки оконные из поливинилхлоридных профилей. Технические условия",
+    "jurisdiction": "both",
+    "status": "заменён",
+    "scope": [
+      "teplo",
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": null,
+    "superseded_by": "gost-30674-2023",
+    "path": "catalog/both/gost-30674-99.yaml"
+  },
+  {
+    "id": "gost-21.501-2011",
+    "kind": "ГОСТ",
+    "number": "21.501-2011",
+    "title": "Система проектной документации для строительства. Правила выполнения рабочей документации архитектурных и конструктивных решений",
+    "jurisdiction": "both",
+    "status": "заменён",
+    "scope": [
+      "obshchie",
+      "ar"
+    ],
+    "edition": null,
+    "introduced": "2011-12-08",
+    "superseded_by": "gost-21.501-2018",
+    "path": "catalog/both/gost-21.501-2011.yaml"
   },
   {
     "id": "gost-14918-80",
@@ -447,6 +495,22 @@
     "introduced": "2015-07-01",
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-4.03-101-2013.yaml"
+  },
+  {
+    "id": "sp-rk-3.01-103-2012",
+    "kind": "СП РК",
+    "number": "3.01-103-2012",
+    "title": "Генеральные планы промышленных предприятий",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "grafo",
+      "naruzh"
+    ],
+    "edition": "с изменениями по состоянию на 25.09.2026",
+    "introduced": null,
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-3.01-103-2012.yaml"
   },
   {
     "id": "sn-rk-1.03-03-2023",
@@ -1025,6 +1089,22 @@
     "path": "catalog/kz/sn-rk-4.01-05-2002.yaml"
   },
   {
+    "id": "sn-rk-1.03-16-2013",
+    "kind": "СН РК",
+    "number": "1.03-16-2013",
+    "title": "Инструкция по разработке проектов организации и проектов производства работ по капитальному ремонту жилых зданий",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "organizaciya",
+      "ar"
+    ],
+    "edition": null,
+    "introduced": "2014-05-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-1.03-16-2013.yaml"
+  },
+  {
     "id": "gost-27477-87",
     "kind": "ГОСТ",
     "number": "27477-87",
@@ -1303,6 +1383,22 @@
     "introduced": "2022-01-01",
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-1.04-111-2021.yaml"
+  },
+  {
+    "id": "prikaz-mps-rk-240-2026",
+    "kind": "Приказ",
+    "number": 240,
+    "title": "Об утверждении Правил проведения комплексной вневедомственной экспертизы проектов строительства, предназначенных для строительства новых, а также изменения (реконструкции, расширения, технического перевооружения, модернизации и капитального ремонта) существующих зданий и сооружений, их комплексов, инженерных и транспортных коммуникаций",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "ar",
+      "organizaciya"
+    ],
+    "edition": "с изменениями и дополнениями по состоянию на 12.10.2026",
+    "introduced": "2026-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/prikaz-mps-rk-240-2026.yaml"
   },
   {
     "id": "sp-rk-1.04-101-2012",
@@ -1588,6 +1684,21 @@
     "introduced": "2023-03-01",
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-2.02-101-2022.yaml"
+  },
+  {
+    "id": "ndcs-rk-8.01-08-2022",
+    "kind": "НДЦС РК",
+    "number": "8.01-08-2022",
+    "title": "Порядок определения сметной стоимости строительства в Республике Казахстан",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "organizaciya"
+    ],
+    "edition": "с изменениями и дополнениями по состоянию на 01.12.2025",
+    "introduced": "2023-01-01",
+    "superseded_by": null,
+    "path": "catalog/kz/ndcs-rk-8.01-08-2022.yaml"
   },
   {
     "id": "sp-rk-1.02-117-2018",
@@ -2341,6 +2452,21 @@
     "path": "catalog/kz/ntp-rk-03-01-1.1-2011.yaml"
   },
   {
+    "id": "sp-rk-en-1993-1-3-2006-2011",
+    "kind": "СП РК",
+    "number": "EN 1993-1-3:2006/2011",
+    "title": "Проектирование стальных конструкций. Часть 1-3. Общие правила. Дополнительные правила для холодноформованных элементов и профилированных листов",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii"
+    ],
+    "edition": "с изменениями от 12.02.2020",
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-en-1993-1-3-2006-2011.yaml"
+  },
+  {
     "id": "sp-rk-4.02-102-2012",
     "kind": "СП РК",
     "number": "4.02-102-2012",
@@ -2466,6 +2592,22 @@
     "path": "catalog/kz/st-rk-gost-r-50553-2010.yaml"
   },
   {
+    "id": "sp-rk-3.03-122-2013",
+    "kind": "СП РК",
+    "number": "3.03-122-2013",
+    "title": "Промышленный транспорт",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "naruzh",
+      "grafo"
+    ],
+    "edition": "с дополнениями от 01.12.2023",
+    "introduced": "2015-01-07",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-3.03-122-2013.yaml"
+  },
+  {
     "id": "rds-rk-4.01-01-2014",
     "kind": "РДС РК",
     "number": "4.01-01-2014",
@@ -2511,6 +2653,38 @@
     "introduced": "2022-06-21",
     "superseded_by": null,
     "path": "catalog/kz/sn-rk-1.04-26-2022.yaml"
+  },
+  {
+    "id": "prikaz-mz-rk-dsm-114-2021",
+    "kind": "Приказ",
+    "number": "ҚР ДСМ-114",
+    "title": "Санитарные правила «Санитарно-эпидемиологические требования к организации и проведению санитарно-противоэпидемических, санитарно-профилактических мероприятий по предупреждению особо опасных инфекционных заболеваний»",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "obshchie",
+      "ar"
+    ],
+    "edition": "с изменениями по состоянию на 01.09.2025",
+    "introduced": "2021-11-30",
+    "superseded_by": null,
+    "path": "catalog/kz/prikaz-mz-rk-dsm-114-2021.yaml"
+  },
+  {
+    "id": "prikaz-mz-rk-dsm-2-2022",
+    "kind": "Приказ",
+    "number": "ҚР ДСМ-2",
+    "title": "Санитарные правила «Санитарно-эпидемиологические требования к санитарно-защитным зонам объектов, являющихся объектами воздействия на среду обитания и здоровье человека»",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "grafo",
+      "obshchie"
+    ],
+    "edition": "с изменениями и дополнениями по состоянию на 01.11.2026",
+    "introduced": "2022-01-24",
+    "superseded_by": null,
+    "path": "catalog/kz/prikaz-mz-rk-dsm-2-2022.yaml"
   },
   {
     "id": "sn-rk-5.01-03-2013",
@@ -2682,6 +2856,38 @@
     "path": "catalog/kz/st-rk-1696-2007.yaml"
   },
   {
+    "id": "sp-rk-3.03-105-2014",
+    "kind": "СП РК",
+    "number": "3.03-105-2014",
+    "title": "Стоянки автомобилей",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "grafo",
+      "special"
+    ],
+    "edition": "с изменениями и дополнениями по состоянию на 19.04.2024",
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-3.03-105-2014.yaml"
+  },
+  {
+    "id": "sp-rk-2.03-30-2017",
+    "kind": "СП РК",
+    "number": "2.03-30-2017",
+    "title": "Строительство в сейсмических зонах",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "inzashchita",
+      "konstrukcii"
+    ],
+    "edition": "с изменениями и дополнениями по состоянию на 12.08.2025",
+    "introduced": "2017-12-20",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-2.03-30-2017.yaml"
+  },
+  {
     "id": "sn-rk-3.02-18-2011",
     "kind": "СН РК",
     "number": "3.02-18-2011",
@@ -2805,6 +3011,22 @@
     "introduced": "2015-07-01",
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-4.02-110-2014.yaml"
+  },
+  {
+    "id": "prikaz-mchs-rk-405-2021",
+    "kind": "Приказ",
+    "number": 405,
+    "title": "Технический регламент «Общие требования к пожарной безопасности»",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "pozh",
+      "ps"
+    ],
+    "edition": "с изменениями по состоянию на 04.10.2025",
+    "introduced": "2021-09-03",
+    "superseded_by": null,
+    "path": "catalog/kz/prikaz-mchs-rk-405-2021.yaml"
   },
   {
     "id": "sp-rk-4.04-111-2014",
@@ -2946,6 +3168,21 @@
     "path": "catalog/kz/snip-rk-3.02-10-2010.yaml"
   },
   {
+    "id": "scprk-8.03-01-2025",
+    "kind": "СЦП РК",
+    "number": "8.03-01-2025",
+    "title": "Цены на проектные работы для строительства. Раздел 1. Предприятия по добыче, транспорту и переработке нефти и газа",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "organizaciya"
+    ],
+    "edition": null,
+    "introduced": "2026-01-01",
+    "superseded_by": null,
+    "path": "catalog/kz/scprk-8.03-01-2025.yaml"
+  },
+  {
     "id": "sp-rk-1.02-123-2025",
     "kind": "СП РК",
     "number": "1.02-123-2025",
@@ -3085,6 +3322,22 @@
     "introduced": "2015-07-01",
     "superseded_by": "sp-rk-2.02-102-2022",
     "path": "catalog/kz/sp-rk-2.02-102-2012.yaml"
+  },
+  {
+    "id": "sn-rk-1.02-03-2011-old-edition",
+    "kind": "СН РК",
+    "number": "1.02-03-2011",
+    "title": "Порядок разработки, согласования, утверждения и состав проектной документации на строительство",
+    "jurisdiction": "kz",
+    "status": "заменён",
+    "scope": [
+      "ar",
+      "organizaciya"
+    ],
+    "edition": "с изменениями и дополнениями по состоянию на 04.03.2022",
+    "introduced": null,
+    "superseded_by": "sn-rk-1.02-03-2022",
+    "path": "catalog/kz/sn-rk-1.02-03-2011-old-edition.yaml"
   },
   {
     "id": "sp-rk-4.04-116-2020",
