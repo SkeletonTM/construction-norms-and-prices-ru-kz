@@ -110,5 +110,13 @@ class DocsConsistency(unittest.TestCase):
         )
 
 
+    def test_every_card_has_summary_file(self):
+        cards, errors = validate.load_cards()
+        self.assertEqual(errors, [], f"ошибки загрузки карточек: {errors}")
+        broken = [cid for cid, card in cards.items()
+                  if not card.get('summary') or not (ROOT / card['summary']).is_file()]
+        self.assertFalse(broken, f"нет краткого содержания для карточек: {broken[:10]}")
+
+
 if __name__ == "__main__":
     unittest.main()
