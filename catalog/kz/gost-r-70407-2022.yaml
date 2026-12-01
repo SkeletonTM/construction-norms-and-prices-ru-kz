@@ -1,0 +1,17 @@
+id: gost-r-70407-2022
+summary: docs/summaries/gost-r-70407-2022.md
+kind: ГОСТ Р
+number: "70407-2022"
+title: Подводка гибкая для воды санитарно-техническая. Технические условия
+jurisdiction: kz
+status: не_проверено
+scope:
+- vk
+todo: true
+notes: 'В РФ действует с 01.06.2023 по files.stroyinf.ru. Карточки в реестрах РК
+  (КазСтандарт, PRG) не найдено, национальное введение и применение в РК не подтверждены.
+  До проверки не использовать как норму РК.'
+updated: '2026-12-01'
+sources:
+- url: https://files.stroyinf.ru/Index/78/78983.htm
+  kind: статус

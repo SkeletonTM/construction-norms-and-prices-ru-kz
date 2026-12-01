@@ -1,0 +1,23 @@
+id: gost-r-54475-2011
+summary: docs/summaries/gost-r-54475-2011.md
+kind: ГОСТ Р
+number: "54475-2011"
+title: Трубы полимерные со структурированной стенкой и фасонные части к ним для
+  систем наружной канализации. Технические условия
+jurisdiction: both
+status: действует
+scope:
+- vk
+- naruzh
+introduced: '2012-05-01'
+notes: 'В РФ и РК действует с 01.05.2012. Стандарт распространяется на безнапорные
+  подземные наружные сети; для внутренней канализации ближе ГОСТ 32414-2013. Применимость
+  к конкретным гофрированным трубам Ø110/Ø50 проверять по спецификации.'
+updated: '2026-12-01'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/51934/
+  kind: статус
+- url: https://files.stroyinf.ru/Index/51/51332.htm
+  kind: статус
+source_checked: '2026-12-01'
+checked_by: OpenHands automation

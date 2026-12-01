@@ -1,0 +1,25 @@
+id: gost-33259-2015
+summary: docs/summaries/gost-33259-2015.md
+kind: ГОСТ
+number: "33259-2015"
+title: Фланцы арматуры, соединительных частей и трубопроводов на номинальное давление
+  до PN 250. Конструкция, размеры и общие технические требования
+jurisdiction: both
+status: действует
+scope:
+- vk
+edition: с Поправкой
+enacted_by: приказ КТРМ МТИ РК от 15.12.2017 № 369-од
+notes: 'В РФ действует с 01.04.2016, в РК - с 01.01.2018 (приказ 369-од). Заменяет
+  ГОСТ 12815-80 - ГОСТ 12822-80. Изменение № 1 в РК не введено. EN 1092-1 - европейский
+  стандарт на фланцы, а не ГОСТ: использовать как справочный аналог, а не как замену.'
+updated: '2026-12-01'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/62395/
+  kind: статус
+- url: https://files.stroyinf.ru/Index/60/60429.htm
+  kind: статус
+- url: https://prg.kz/Document/?doc_id=38955838
+  kind: текст
+source_checked: '2026-12-01'
+checked_by: OpenHands automation

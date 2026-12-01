@@ -1,0 +1,20 @@
+id: gost-21485-2016
+summary: docs/summaries/gost-21485-2016.md
+kind: ГОСТ
+number: "21485-2016"
+title: Бачки смывные и арматура к ним. Общие технические условия
+jurisdiction: kz
+status: не_введён
+scope:
+- vk
+notes: 'КазСтандарт показывает «Принят в МГС (не введен)»: в РК стандарт не введён
+  в действие, продолжает действовать ГОСТ 21485-94. В РФ ГОСТ 21485-2016 действует
+  с 01.07.2017. Стандарт принят взамен ГОСТ 21485-94.'
+updated: '2026-12-01'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/66997/
+  kind: статус
+- url: https://files.stroyinf.ru/Index/63/63970.htm
+  kind: статус
+source_checked: '2026-12-01'
+checked_by: OpenHands automation

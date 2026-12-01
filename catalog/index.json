@@ -46,6 +46,37 @@
     "path": "catalog/both/gost-30494-2011.yaml"
   },
   {
+    "id": "gost-2405-88",
+    "kind": "ГОСТ",
+    "number": "2405-88",
+    "title": "Манометры, вакуумметры, мановакуумметры, напоромеры, тягомеры и тягонапоромеры. Общие технические условия",
+    "jurisdiction": "both",
+    "status": "действует",
+    "scope": [
+      "vk"
+    ],
+    "edition": null,
+    "introduced": "1989-07-01",
+    "superseded_by": null,
+    "path": "catalog/both/gost-2405-88.yaml"
+  },
+  {
+    "id": "gost-16381-2022",
+    "kind": "ГОСТ",
+    "number": "16381-2022",
+    "title": "Материалы и изделия строительные теплоизоляционные. Классификация и общие технические требования",
+    "jurisdiction": "both",
+    "status": "действует",
+    "scope": [
+      "teplo",
+      "vk"
+    ],
+    "edition": null,
+    "introduced": null,
+    "superseded_by": null,
+    "path": "catalog/both/gost-16381-2022.yaml"
+  },
+  {
     "id": "gost-21.602-2016",
     "kind": "ГОСТ",
     "number": "21.602-2016",
@@ -108,6 +139,22 @@
     "path": "catalog/both/gost-1811-2019.yaml"
   },
   {
+    "id": "gost-r-54475-2011",
+    "kind": "ГОСТ Р",
+    "number": "54475-2011",
+    "title": "Трубы полимерные со структурированной стенкой и фасонные части к ним для систем наружной канализации. Технические условия",
+    "jurisdiction": "both",
+    "status": "действует",
+    "scope": [
+      "vk",
+      "naruzh"
+    ],
+    "edition": null,
+    "introduced": "2012-05-01",
+    "superseded_by": null,
+    "path": "catalog/both/gost-r-54475-2011.yaml"
+  },
+  {
     "id": "gost-3262-75",
     "kind": "ГОСТ",
     "number": "3262-75",
@@ -138,6 +185,21 @@
     "introduced": "1993-01-01",
     "superseded_by": null,
     "path": "catalog/both/gost-10704-91.yaml"
+  },
+  {
+    "id": "gost-33259-2015",
+    "kind": "ГОСТ",
+    "number": "33259-2015",
+    "title": "Фланцы арматуры, соединительных частей и трубопроводов на номинальное давление до PN 250. Конструкция, размеры и общие технические требования",
+    "jurisdiction": "both",
+    "status": "действует",
+    "scope": [
+      "vk"
+    ],
+    "edition": "с Поправкой",
+    "introduced": null,
+    "superseded_by": null,
+    "path": "catalog/both/gost-33259-2015.yaml"
   },
   {
     "id": "gost-23289-94",
@@ -2920,6 +2982,21 @@
     "path": "catalog/kz/sn-rk-3.02-17-2011.yaml"
   },
   {
+    "id": "gost-iso-4064-1-2017",
+    "kind": "ГОСТ",
+    "number": "ISO 4064-1-2017",
+    "title": "Счетчики воды для холодной питьевой воды и горячей воды. Часть 1. Метрологические и технические требования",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "vk"
+    ],
+    "edition": null,
+    "introduced": "2022-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-iso-4064-1-2017.yaml"
+  },
+  {
     "id": "sn-rk-2.04-07-2022",
     "kind": "СН РК",
     "number": "2.04-07-2022",
@@ -3417,6 +3494,21 @@
     "path": "catalog/kz/sn-rk-5.03-02-2013.yaml"
   },
   {
+    "id": "gost-6019-83",
+    "kind": "ГОСТ",
+    "number": "6019-83",
+    "title": "Счетчики холодной воды крыльчатые. Общие технические условия",
+    "jurisdiction": "kz",
+    "status": "заменён",
+    "scope": [
+      "vk"
+    ],
+    "edition": null,
+    "introduced": null,
+    "superseded_by": "gost-iso-4064-1-2017",
+    "path": "catalog/kz/gost-6019-83.yaml"
+  },
+  {
     "id": "sn-rk-4.04-07-2019",
     "kind": "СН РК",
     "number": "4.04-07-2019",
@@ -3478,6 +3570,36 @@
     "path": "catalog/kz/sn-rk-5.03-02-2019.yaml"
   },
   {
+    "id": "gost-21485-2016",
+    "kind": "ГОСТ",
+    "number": "21485-2016",
+    "title": "Бачки смывные и арматура к ним. Общие технические условия",
+    "jurisdiction": "kz",
+    "status": "не_введён",
+    "scope": [
+      "vk"
+    ],
+    "edition": null,
+    "introduced": null,
+    "superseded_by": null,
+    "path": "catalog/kz/gost-21485-2016.yaml"
+  },
+  {
+    "id": "gost-30493-2025",
+    "kind": "ГОСТ",
+    "number": "30493-2025",
+    "title": "Изделия санитарные керамические. Классификация и основные размеры",
+    "jurisdiction": "kz",
+    "status": "не_введён",
+    "scope": [
+      "vk"
+    ],
+    "edition": null,
+    "introduced": null,
+    "superseded_by": null,
+    "path": "catalog/kz/gost-30493-2025.yaml"
+  },
+  {
     "id": "gost-25809-2019",
     "kind": "ГОСТ",
     "number": "25809-2019",
@@ -3491,6 +3613,21 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/gost-25809-2019.yaml"
+  },
+  {
+    "id": "gost-r-70407-2022",
+    "kind": "ГОСТ Р",
+    "number": "70407-2022",
+    "title": "Подводка гибкая для воды санитарно-техническая. Технические условия",
+    "jurisdiction": "kz",
+    "status": "не_проверено",
+    "scope": [
+      "vk"
+    ],
+    "edition": null,
+    "introduced": null,
+    "superseded_by": null,
+    "path": "catalog/kz/gost-r-70407-2022.yaml"
   },
   {
     "id": "gost-r-52084-2003",

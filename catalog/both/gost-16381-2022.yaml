@@ -1,0 +1,25 @@
+id: gost-16381-2022
+summary: docs/summaries/gost-16381-2022.md
+kind: ГОСТ
+number: "16381-2022"
+title: Материалы и изделия строительные теплоизоляционные. Классификация и общие
+  технические требования
+jurisdiction: both
+status: действует
+scope:
+- teplo
+- vk
+enacted_by: приказ КТРМ МТИ РК от 20.06.2024 № 241-НҚ
+notes: 'В РФ действует с 01.07.2023, в РК - с 20.06.2024 (приказ 241-НҚ). Заменяет
+  ГОСТ 16381-77. Название по реестру РК: «Классификация и общие технические требования»;
+  files.stroyinf.ru даёт вариант «Классификация. Общие технические требования».'
+updated: '2026-12-01'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/74013/
+  kind: статус
+- url: https://files.stroyinf.ru/Index/79/79062.htm
+  kind: статус
+- url: https://prg.kz/Document/?doc_id=38136204
+  kind: текст
+source_checked: '2026-12-01'
+checked_by: OpenHands automation
