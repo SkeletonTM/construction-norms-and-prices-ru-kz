@@ -1,0 +1,21 @@
+id: gost-6019-83
+summary: docs/summaries/gost-6019-83.md
+kind: ГОСТ
+number: "6019-83"
+title: Счетчики холодной воды крыльчатые. Общие технические условия
+jurisdiction: kz
+status: заменён
+scope:
+- vk
+superseded_by: gost-iso-4064-1-2017
+notes: 'КазСтандарт показывает «Заменён» на комплект ГОСТ ISO 4064-1-2017 - ГОСТ
+  ISO 4064-5-2017; ГОСТ ISO 4064-1-2017 введён в РК с 01.07.2022 с переходным периодом
+  до 01.07.2023. В РФ по files.stroyinf.ru стандарт действует с 01.07.1984.'
+updated: '2026-12-01'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/18204/
+  kind: статус
+- url: https://files.stroyinf.ru/Index/13/13184.htm
+  kind: статус
+source_checked: '2026-12-01'
+checked_by: OpenHands automation

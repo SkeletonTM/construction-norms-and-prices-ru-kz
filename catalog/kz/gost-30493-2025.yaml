@@ -1,0 +1,24 @@
+id: gost-30493-2025
+summary: docs/summaries/gost-30493-2025.md
+kind: ГОСТ
+number: "30493-2025"
+title: Изделия санитарные керамические. Классификация и основные размеры
+jurisdiction: kz
+status: не_введён
+scope:
+- vk
+notes: 'КазСтандарт показывает «Принят в МГС (не введен)»: в РК стандарт не введён
+  в действие. В РФ он действует с 01.06.2026 по files.stroyinf.ru. Реестры РК расходятся:
+  КазСтандарт показывает действующим ГОСТ 30493-96, PRG - ГОСТ 30493-2017; ГОСТ
+  30493-2025 принят взамен ГОСТ 30493-2017. До введения в РК применять действующую
+  редакцию по указанию проектной спецификации.'
+updated: '2026-12-01'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/77008/
+  kind: статус
+- url: https://files.stroyinf.ru/Index/85/85576.htm
+  kind: статус
+- url: https://prg.kz/Document/?doc_id=38218209
+  kind: статус
+source_checked: '2026-12-01'
+checked_by: OpenHands automation
