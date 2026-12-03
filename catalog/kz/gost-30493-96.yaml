@@ -1,0 +1,17 @@
+id: gost-30493-96
+summary: docs/summaries/gost-30493-96.md
+kind: ГОСТ
+number: 30493-96
+title: Изделия санитарные керамические. Типы и основные размеры
+jurisdiction: kz
+status: действует
+scope:
+- obshchie
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/35464/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

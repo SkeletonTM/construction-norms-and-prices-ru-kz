@@ -1,0 +1,21 @@
+id: st-rk-615-2001
+summary: docs/summaries/st-rk-615-2001.md
+kind: СТ РК
+number: 615-2001
+title: Составы огнезащитные по древесине и металлу для окраски и нанесения покрытий.Технические
+  условия
+jurisdiction: kz
+status: не_проверено
+scope:
+- teplo
+- pozh
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось. КазСтандарт показывает
+  «Заменён»; заменяющий документ в каталог не заведён.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/945/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)
+todo: true

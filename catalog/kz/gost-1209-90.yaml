@@ -1,0 +1,17 @@
+id: gost-1209-90
+summary: docs/summaries/gost-1209-90.md
+kind: ГОСТ
+number: 1209-90
+title: Баббиты кальциевые в чушках. Технические условия
+jurisdiction: kz
+status: действует
+scope:
+- obshchie
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/31881/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

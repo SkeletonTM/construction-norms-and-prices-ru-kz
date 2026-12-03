@@ -1,0 +1,18 @@
+id: gost-31938-2012
+summary: docs/summaries/gost-31938-2012.md
+kind: ГОСТ
+number: 31938-2012
+title: Арматура композитная полимерная для армирования бетонных конструкций. Общие
+  технические условия
+jurisdiction: kz
+status: действует
+scope:
+- konstrukcii
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/55008/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

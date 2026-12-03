@@ -1,0 +1,18 @@
+id: gost-25621-2023
+summary: docs/summaries/gost-25621-2023.md
+kind: ГОСТ
+number: 25621-2023
+title: Материалы и изделия строительные полимерные герметизирующие и уплотняющие.
+  Классификация и общие технические требования
+jurisdiction: kz
+status: действует
+scope:
+- teplo
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/74538/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

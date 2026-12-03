@@ -1,0 +1,18 @@
+id: gost-iso-2531-2022
+summary: docs/summaries/gost-iso-2531-2022.md
+kind: ГОСТ
+number: ISO 2531-2022
+title: Трубы, фитинги, арматура и их соединения из чугуна с шаровидным графитом  для
+  водо- и газоснабжения. Технические условия
+jurisdiction: kz
+status: действует
+scope:
+- konstrukcii
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/74041/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

@@ -1,0 +1,20 @@
+id: gost-3634-99
+summary: docs/summaries/gost-3634-99.md
+kind: ГОСТ
+number: 3634-99
+title: Люки смотровых колодцев и дождеприемники ливнесточных колодцев. Технические
+  условия
+jurisdiction: kz
+status: не_проверено
+scope:
+- obshchie
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось. КазСтандарт показывает
+  «Заменён»; заменяющий документ в каталог не заведён.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/35066/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)
+todo: true

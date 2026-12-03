@@ -1,0 +1,18 @@
+id: gost-31174-2003
+summary: docs/summaries/gost-31174-2003.md
+kind: ГОСТ
+number: 31174-2003
+title: Ворота металлические. Общие технические условия
+jurisdiction: kz
+status: не_проверено
+scope:
+- konstrukcii
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/35486/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)
+todo: true

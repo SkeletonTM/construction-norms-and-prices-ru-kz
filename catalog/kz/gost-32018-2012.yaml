@@ -1,0 +1,18 @@
+id: gost-32018-2012
+summary: docs/summaries/gost-32018-2012.md
+kind: ГОСТ
+number: 32018-2012
+title: Изделия строительно-дорожные из природного камня. Технические условия
+jurisdiction: kz
+status: не_проверено
+scope:
+- obshchie
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/55429/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)
+todo: true

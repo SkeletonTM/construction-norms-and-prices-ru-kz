@@ -1,0 +1,18 @@
+id: gost-16130-90
+summary: docs/summaries/gost-16130-90.md
+kind: ГОСТ
+number: 16130-90
+title: Проволока и прутки из меди и сплавов на медной основе сварочные. Технические
+  условия
+jurisdiction: kz
+status: действует
+scope:
+- elektro
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/22262/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

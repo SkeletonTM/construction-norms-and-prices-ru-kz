@@ -1,0 +1,17 @@
+id: st-rk-gost-r-51263-2008
+summary: docs/summaries/st-rk-gost-r-51263-2008.md
+kind: СТ РК
+number: ГОСТ Р 51263-2008
+title: Полистиролбетон. Технические условия
+jurisdiction: kz
+status: действует
+scope:
+- teplo
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/40273/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

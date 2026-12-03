@@ -1,0 +1,20 @@
+id: st-rk-615-2-2011
+summary: docs/summaries/st-rk-615-2-2011.md
+kind: СТ РК
+number: 615-2-2011
+title: Составы и вещества огнезащитные. Часть 2. Средства огнезащитные для стальных
+  конструкций. Общие технические условия
+jurisdiction: kz
+status: действует
+scope:
+- teplo
+- pozh
+- konstrukcii
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/48170/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

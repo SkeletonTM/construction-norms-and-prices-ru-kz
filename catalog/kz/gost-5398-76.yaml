@@ -1,0 +1,18 @@
+id: gost-5398-76
+summary: docs/summaries/gost-5398-76.md
+kind: ГОСТ
+number: 5398-76
+title: Рукава резиновые напорно-всасывающие с текстильным каркасом неармированные.
+  Технические условия
+jurisdiction: kz
+status: действует
+scope:
+- konstrukcii
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/33967/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

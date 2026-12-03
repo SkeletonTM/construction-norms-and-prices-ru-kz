@@ -1,0 +1,19 @@
+id: gost-31357-2007
+summary: docs/summaries/gost-31357-2007.md
+kind: ГОСТ
+number: 31357-2007
+title: Смеси сухие строительные на цементном вяжущем. Общие технические условия
+jurisdiction: kz
+status: не_проверено
+scope:
+- teplo
+- konstrukcii
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/58792/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)
+todo: true

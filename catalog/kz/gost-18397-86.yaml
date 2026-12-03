@@ -1,0 +1,18 @@
+id: gost-18397-86
+summary: docs/summaries/gost-18397-86.md
+kind: ГОСТ
+number: 18397-86
+title: Выключатели переменного тока на номинальные напряжения 6-220 кВ для частых
+  коммутационных операций. Общие технические условия
+jurisdiction: kz
+status: действует
+scope:
+- obshchie
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/23437/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

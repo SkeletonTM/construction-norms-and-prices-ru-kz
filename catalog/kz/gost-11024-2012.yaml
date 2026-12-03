@@ -1,0 +1,18 @@
+id: gost-11024-2012
+summary: docs/summaries/gost-11024-2012.md
+kind: ГОСТ
+number: 11024-2012
+title: Панели стеновые наружные бетонные и железобетонные для жилых и общественных
+  зданий. Общие технические условия
+jurisdiction: kz
+status: действует
+scope:
+- konstrukcii
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/55373/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

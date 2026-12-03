@@ -1,0 +1,18 @@
+id: gost-28535-90
+summary: docs/summaries/gost-28535-90.md
+kind: ГОСТ
+number: 28535-90
+title: Оборудование для автоматической химической мойки машин для молочной промышленности
+  и молочных систем. Основные параметры и общие технические требования
+jurisdiction: kz
+status: действует
+scope:
+- obshchie
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/29076/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

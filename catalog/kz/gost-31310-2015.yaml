@@ -1,0 +1,19 @@
+id: gost-31310-2015
+summary: docs/summaries/gost-31310-2015.md
+kind: ГОСТ
+number: 31310-2015
+title: Панели стеновые трехслойные железобетонные с эффективным утеплителем. Общие
+  технические условия
+jurisdiction: kz
+status: действует
+scope:
+- konstrukcii
+- ss
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/63782/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

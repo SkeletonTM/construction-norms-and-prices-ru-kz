@@ -1,0 +1,19 @@
+id: gost-34290-2017
+summary: docs/summaries/gost-34290-2017.md
+kind: ГОСТ
+number: 34290-2017
+title: Арматура трубопроводная. Клапаны мембранные из термопластичных материалов.
+  Общие технические условия
+jurisdiction: kz
+status: действует
+scope:
+- vk
+- konstrukcii
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/71629/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

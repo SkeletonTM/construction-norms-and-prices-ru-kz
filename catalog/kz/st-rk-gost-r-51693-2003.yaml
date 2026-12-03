@@ -1,0 +1,18 @@
+id: st-rk-gost-r-51693-2003
+summary: docs/summaries/st-rk-gost-r-51693-2003.md
+kind: СТ РК
+number: ГОСТ Р 51693-2003
+title: Грунтовки антикоррозионные. Общие технические условия
+jurisdiction: kz
+status: действует
+scope:
+- teplo
+- konstrukcii
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/1395/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

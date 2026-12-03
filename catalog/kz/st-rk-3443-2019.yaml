@@ -1,0 +1,20 @@
+id: st-rk-3443-2019
+summary: docs/summaries/st-rk-3443-2019.md
+kind: СТ РК
+number: 3443-2019
+title: Покрытия для защиты от коррозии и огня металлических, бетонных и железобетонных
+  конструкций и оборудования Системы покрытий и технология нанесения
+jurisdiction: kz
+status: действует
+scope:
+- teplo
+- osnovaniya
+- konstrukcii
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/72409/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

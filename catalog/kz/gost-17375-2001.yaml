@@ -1,0 +1,18 @@
+id: gost-17375-2001
+summary: docs/summaries/gost-17375-2001.md
+kind: ГОСТ
+number: 17375-2001
+title: Детали трубопроводов бесшовные приварные из углеродистой и низколегированной
+  стали. Отводы крутоизогнутые типа 3D (R=1,5 DN). Конструкция
+jurisdiction: kz
+status: действует
+scope:
+- obshchie
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/20021/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

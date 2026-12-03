@@ -1,0 +1,19 @@
+id: gost-34278-2024
+summary: docs/summaries/gost-34278-2024.md
+kind: ГОСТ
+number: 34278-2024
+title: Соединения арматуры механические для железобетонных конструкций. Технические
+  условия
+jurisdiction: kz
+status: не_проверено
+scope:
+- konstrukcii
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/76376/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)
+todo: true

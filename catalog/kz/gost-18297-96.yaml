@@ -1,0 +1,17 @@
+id: gost-18297-96
+summary: docs/summaries/gost-18297-96.md
+kind: ГОСТ
+number: 18297-96
+title: Приборы санитарно-технические чугунные эмалированные. Технические условия
+jurisdiction: kz
+status: действует
+scope:
+- obshchie
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/35205/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

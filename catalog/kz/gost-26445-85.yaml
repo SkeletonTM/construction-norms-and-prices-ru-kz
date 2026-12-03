@@ -1,0 +1,18 @@
+id: gost-26445-85
+summary: docs/summaries/gost-26445-85.md
+kind: ГОСТ
+number: 26445-85
+title: Провода силовые изолированные. Общие технические условия
+jurisdiction: kz
+status: действует
+scope:
+- teplo
+- elektro
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/23917/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

@@ -1,0 +1,18 @@
+id: gost-618-2014
+summary: docs/summaries/gost-618-2014.md
+kind: ГОСТ
+number: 618-2014
+title: Фольга алюминиевая для технических целей. Технические условия
+jurisdiction: kz
+status: не_проверено
+scope:
+- obshchie
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/60690/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)
+todo: true

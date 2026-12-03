@@ -1,0 +1,18 @@
+id: gost-1232-93
+summary: docs/summaries/gost-1232-93.md
+kind: ГОСТ
+number: 1232-93
+title: Изоляторы линейные штыревые фарфоровые и стеклянные на напряжение 1-35 кВ.
+  Общие технические условия
+jurisdiction: kz
+status: действует
+scope:
+- obshchie
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/38099/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

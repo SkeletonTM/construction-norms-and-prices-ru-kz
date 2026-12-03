@@ -1,0 +1,19 @@
+id: gost-32397-2013
+summary: docs/summaries/gost-32397-2013.md
+kind: ГОСТ
+number: 32397-2013
+title: Щитки распределительные для производственных и общественных зданий. Общие технические
+  условия
+jurisdiction: kz
+status: не_проверено
+scope:
+- obshchie
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/56529/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)
+todo: true

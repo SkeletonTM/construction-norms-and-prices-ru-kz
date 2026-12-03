@@ -1,0 +1,18 @@
+id: gost-7827-74
+summary: docs/summaries/gost-7827-74.md
+kind: ГОСТ
+number: 7827-74
+title: Растворители марок Р-4, Р-4А, Р-5, Р-5А, Р-12 для лакокрасочных материалов.
+  Технические условия
+jurisdiction: kz
+status: действует
+scope:
+- teplo
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/34809/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

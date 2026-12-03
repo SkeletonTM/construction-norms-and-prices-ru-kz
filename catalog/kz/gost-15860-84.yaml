@@ -1,0 +1,18 @@
+id: gost-15860-84
+summary: docs/summaries/gost-15860-84.md
+kind: ГОСТ
+number: 15860-84
+title: Баллоны стальные сварные для сжиженных углеводородных газов на давление до
+  1,6 МПа. Технические условия
+jurisdiction: kz
+status: действует
+scope:
+- gaz
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/19966/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

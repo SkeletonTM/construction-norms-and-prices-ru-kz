@@ -1,0 +1,19 @@
+id: gost-r-53961-2010
+summary: docs/summaries/gost-r-53961-2010.md
+kind: ГОСТ Р
+number: 53961-2010
+title: Техника пожарная Гидранты пожарные подземные Общие технические требования Методы
+  испытаний
+jurisdiction: kz
+status: действует
+scope:
+- pozh
+- konstrukcii
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/45088/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

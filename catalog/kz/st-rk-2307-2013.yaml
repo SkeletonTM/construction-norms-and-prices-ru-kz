@@ -1,0 +1,17 @@
+id: st-rk-2307-2013
+summary: docs/summaries/st-rk-2307-2013.md
+kind: СТ РК
+number: 2307-2013
+title: Трубы стеклопластиковые и фитинги Технические условия
+jurisdiction: kz
+status: действует
+scope:
+- obshchie
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/57700/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

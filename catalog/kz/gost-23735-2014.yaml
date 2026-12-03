@@ -1,0 +1,17 @@
+id: gost-23735-2014
+summary: docs/summaries/gost-23735-2014.md
+kind: ГОСТ
+number: 23735-2014
+title: Смеси песчано-гравийные для строительных работ. Технические условия
+jurisdiction: kz
+status: действует
+scope:
+- obshchie
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/59863/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

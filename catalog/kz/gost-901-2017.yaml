@@ -1,0 +1,18 @@
+id: gost-901-2017
+summary: docs/summaries/gost-901-2017.md
+kind: ГОСТ
+number: 901-2017
+title: Лаки бакелитовые. Технические условия
+jurisdiction: kz
+status: не_проверено
+scope:
+- teplo
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/68514/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)
+todo: true

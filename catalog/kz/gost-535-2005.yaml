@@ -1,0 +1,18 @@
+id: gost-535-2005
+summary: docs/summaries/gost-535-2005.md
+kind: ГОСТ
+number: 535-2005
+title: Прокат сортовой и фасонный из стали углеродистой обыкновенного качества. Общие
+  технические условия
+jurisdiction: kz
+status: действует
+scope:
+- obshchie
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/31843/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

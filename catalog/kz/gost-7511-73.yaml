@@ -1,0 +1,18 @@
+id: gost-7511-73
+summary: docs/summaries/gost-7511-73.md
+kind: ГОСТ
+number: 7511-73
+title: Профили стальные для оконных и фонарных переплетов и оконных панелей промышленных
+  зданий. Технические условия
+jurisdiction: kz
+status: действует
+scope:
+- konstrukcii
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/32198/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

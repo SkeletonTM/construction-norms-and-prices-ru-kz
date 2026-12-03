@@ -1,0 +1,19 @@
+id: st-rk-2338-2013
+summary: docs/summaries/st-rk-2338-2013.md
+kind: СТ РК
+number: 2338-2013
+title: Кабели гибкие с поливинилхлоридной изоляцией и оболочкой Общие технические
+  условия
+jurisdiction: kz
+status: действует
+scope:
+- teplo
+- elektro
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/58575/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)

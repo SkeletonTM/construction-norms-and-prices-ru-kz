@@ -1,0 +1,19 @@
+id: gost-31309-2005
+summary: docs/summaries/gost-31309-2005.md
+kind: ГОСТ
+number: 31309-2005
+title: Материалы строительные теплоизоляционные на основе минеральных волокон. Общие
+  технические условия
+jurisdiction: kz
+status: действует
+scope:
+- teplo
+- konstrukcii
+notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
+  по карточке КазСтандарта. Применение в РФ не проверялось.
+updated: '2026-12-03'
+sources:
+- url: https://new-shop.ksm.kz/catalog/document/35489/
+  kind: статус
+source_checked: '2026-12-03'
+checked_by: Kurumi (AGSK import)
