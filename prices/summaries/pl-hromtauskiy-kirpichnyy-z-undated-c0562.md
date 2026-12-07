@@ -3,7 +3,7 @@
 - Поставщик: Хромтауский кирпичный завод
 - Категория: Кирпич и стеновые
 - Дата: не указана
-- Формат: PDF, страниц: 1
+- Формат: PDF
 - Источник: [https://storage.kz.prom.st/346111_prajs_list_g.karaganda.pdf](https://storage.kz.prom.st/346111_prajs_list_g.karaganda.pdf)
 - Проверено: 2026-12-07
 - Карточка: [pl-hromtauskiy-kirpichnyy-z-undated-c0562](../kz/pl-hromtauskiy-kirpichnyy-z-undated-c0562.yaml)
@@ -11,7 +11,6 @@
 ## Группы
 
 - Кирпич
-- кирпича
 
 ## Что внутри
 

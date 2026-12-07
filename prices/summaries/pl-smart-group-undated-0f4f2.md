@@ -3,14 +3,14 @@
 - Поставщик: Smart Group
 - Категория: Кровля и фасад
 - Дата: не указана
-- Формат: PDF, страниц: 2
+- Формат: PDF
 - Источник: [https://kustanay.kz/files/elfinder/smart%20grupp/Smart_Group_Proflist.pdf](https://kustanay.kz/files/elfinder/smart%20grupp/Smart_Group_Proflist.pdf)
 - Проверено: 2026-12-07
 - Карточка: [pl-smart-group-undated-0f4f2](../kz/pl-smart-group-undated-0f4f2.yaml)
 
 ## Группы
 
-- Мы производим профлист по размерам Заказчика марок С 8, НС 21, Н 30.
+- Профлист
 
 ## Что внутри
 

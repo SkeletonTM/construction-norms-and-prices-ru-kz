@@ -1,16 +1,16 @@
-# Price water gas - выжимка
+# Прайс-лист Pipe-Plast - выжимка
 
 - Поставщик: PipePlast
 - Категория: Разное
 - Дата: не указана
-- Формат: PDF, страниц: 2
+- Формат: PDF
 - Источник: [https://pipe-plast.kz/docs/price-water-gas.pdf](https://pipe-plast.kz/docs/price-water-gas.pdf)
 - Проверено: 2026-12-07
 - Карточка: [pl-pipe-plast.kz-undated-d6013](../kz/pl-pipe-plast.kz-undated-d6013.yaml)
 
 ## Группы
 
-- Технические характеристики полиэтиленовых труб
+- Полиэтиленовые трубы
 
 ## Что внутри
 

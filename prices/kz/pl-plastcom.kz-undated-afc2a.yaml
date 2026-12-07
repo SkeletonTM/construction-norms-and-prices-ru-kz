@@ -12,7 +12,6 @@ url: https://www.plastcom.kz/ppk/load/price_new.xls
 source_page: https://www.plastcom.kz/ppk/production/prod_truba/truba_1/
 notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
 groups:
-- ПП
 - Канализация
 - ПНД
 - Сэндвич

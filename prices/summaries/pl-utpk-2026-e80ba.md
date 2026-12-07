@@ -3,14 +3,13 @@
 - Поставщик: УТПК
 - Категория: Кровля и фасад
 - Дата: 2026
-- Формат: PDF, страниц: 1
+- Формат: PDF
 - Источник: [https://utpk.kz/prices/Sajding_i_profilya_ot%20_01_yanvarya_2026.pdf](https://utpk.kz/prices/Sajding_i_profilya_ot%20_01_yanvarya_2026.pdf)
 - Проверено: 2026-12-07
 - Карточка: [pl-utpk-2026-e80ba](../kz/pl-utpk-2026-e80ba.yaml)
 
 ## Группы
 
-- Облицовочные панели
 - Профиль под гипсокартон
 
 ## Что внутри

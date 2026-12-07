@@ -3,7 +3,7 @@
 - Поставщик: temir-bolt.kz
 - Категория: Разное
 - Дата: не указана
-- Формат: XLSX, листов: 8
+- Формат: XLSX
 - Источник: [https://temir-bolt.kz/price.xlsx](https://temir-bolt.kz/price.xlsx)
 - Проверено: 2026-12-07
 - Карточка: [pl-temir-bolt.kz-undated-c3ee6](../kz/pl-temir-bolt.kz-undated-c3ee6.yaml)

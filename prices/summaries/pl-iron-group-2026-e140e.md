@@ -3,27 +3,14 @@
 - Поставщик: Iron Group
 - Категория: Металлопрокат
 - Дата: 2026
-- Формат: PDF, страниц: 6
+- Формат: PDF
 - Источник: [https://iron-group.kz/uploads/public/price/price-list-e70cf3ee280d77dedeaa9388cb5cf6fd.pdf](https://iron-group.kz/uploads/public/price/price-list-e70cf3ee280d77dedeaa9388cb5cf6fd.pdf)
 - Проверено: 2026-12-07
 - Карточка: [pl-iron-group-2026-e140e](../kz/pl-iron-group-2026-e140e.yaml)
 
 ## Группы
 
-- Труба Ø15
-- Труба Ø20
-- Труба Ø25
-- Труба Ø32
-- Труба Ø40
-- Труба Ø57
-- Труба Ø76
-- Труба Ø89
-- Труба Ø108
-- Труба Ø133
-- Труба Ø159
-- Труба Ø219
-- Труба Ø273
-- Труба Ø325
+- Трубы стальные
 
 ## Что внутри
 

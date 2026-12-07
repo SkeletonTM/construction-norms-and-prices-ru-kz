@@ -1,9 +1,9 @@
-# Воздуховод прямоугольный из листовой оцинкованной стали (Rectangular ventilation duct out sheet galvanized steel) - выжимка
+# Воздуховод прямоугольный из оцинкованной стали - выжимка
 
 - Поставщик: KZ.prom.st
 - Категория: Стройматериалы
 - Дата: 2026-01-13
-- Формат: PDF, страниц: 8
+- Формат: PDF
 - Источник: [https://storage.kz.prom.st/480252_prajs_na_pryamougolnye_vo__dy_ot_13.01.2026_goda.pdf](https://storage.kz.prom.st/480252_prajs_na_pryamougolnye_vo__dy_ot_13.01.2026_goda.pdf)
 - Проверено: 2026-12-07
 - Карточка: [pl-storage.kz.prom.st-2026-01-13-dde2e](../kz/pl-storage.kz.prom.st-2026-01-13-dde2e.yaml)

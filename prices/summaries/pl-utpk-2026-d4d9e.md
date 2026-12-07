@@ -3,7 +3,7 @@
 - Поставщик: УТПК
 - Категория: Кровля и фасад
 - Дата: 2026
-- Формат: PDF, страниц: 1
+- Формат: PDF
 - Источник: [https://utpk.kz/prices/Prais_na_truby_Voda_ot_710_do_1600_ot_05_yanvarya_2026.pdf](https://utpk.kz/prices/Prais_na_truby_Voda_ot_710_do_1600_ot_05_yanvarya_2026.pdf)
 - Проверено: 2026-12-07
 - Карточка: [pl-utpk-2026-d4d9e](../kz/pl-utpk-2026-d4d9e.yaml)

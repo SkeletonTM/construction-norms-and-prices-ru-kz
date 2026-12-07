@@ -11,5 +11,11 @@ checked: '2026-12-07'
 url: https://savchenko.kz/prices.html
 source_page: null
 notes: Страница со списком прайс-листов; проверена 2026-12-07 (HTTP 200).
-groups: []
+groups:
+- Перемычки
+- Плиты перекрытия
+- Кольца колодцев
+- Лотки теплотрасс
+- Изделия для тепловых камер
+- Вентблоки
 summary: prices/summaries/pl-zhbi-savchenko-html-2d601.md

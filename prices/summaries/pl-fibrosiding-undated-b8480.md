@@ -3,7 +3,7 @@
 - Поставщик: Fibrosiding
 - Категория: Кровля и фасад
 - Дата: не указана
-- Формат: PDF, страниц: 3
+- Формат: PDF
 - Источник: [https://fibrosiding.kz/wp-content/uploads/price-fibrosaiding-dvacveta_c.pdf](https://fibrosiding.kz/wp-content/uploads/price-fibrosaiding-dvacveta_c.pdf)
 - Проверено: 2026-12-07
 - Карточка: [pl-fibrosiding-undated-b8480](../kz/pl-fibrosiding-undated-b8480.yaml)
@@ -11,11 +11,6 @@
 ## Группы
 
 - Фиброцементный сайдинг
-- D006 Каменная река
-- Фиброцементный сайдинг D012
-- Фиброцементный сайдинг D013
-- Фиброцементный сайдинг D014
-- ПРИМЕРЫ С ДВУХЦВЕТНЫМ ФИБРОЦЕМЕНТНЫМ САЙДИНГОМ КЕДР
 
 ## Что внутри
 

@@ -48,6 +48,19 @@ class PriceLists(unittest.TestCase):
         ]
         self.assertEqual(broken, [], f"нет выжимки для карточек: {broken[:10]}")
 
+    def test_summary_groups_match_card(self):
+        cards, errors = validate_prices.load_cards()
+        self.assertEqual(errors, [], f"ошибки схемы прайс-листов: {errors[:10]}")
+        for cid, card in cards.items():
+            text = (ROOT / card["summary"]).read_text(encoding="utf-8")
+            groups_block = text.split("## Группы", 1)[1].split("## Что внутри", 1)[0]
+            listed = [
+                line[2:].strip()
+                for line in groups_block.splitlines()
+                if line.startswith("- ")
+            ]
+            self.assertEqual(listed, card["groups"], f"{cid}: выжимка не совпадает с карточкой")
+
 
 if __name__ == "__main__":
     unittest.main()

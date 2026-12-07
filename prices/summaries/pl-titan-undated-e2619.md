@@ -1,16 +1,16 @@
-# Прайс лист на транспортные услуги - выжимка
+# Прайс-лист Titan (транспортные услуги) - выжимка
 
 - Поставщик: Titan
 - Категория: Логистика
 - Дата: не указана
-- Формат: PDF, страниц: 1
+- Формат: PDF
 - Источник: [https://titan.com.kz/f/prajs-list_na_dostavku_metalloprokata.pdf](https://titan.com.kz/f/prajs-list_na_dostavku_metalloprokata.pdf)
 - Проверено: 2026-12-07
 - Карточка: [pl-titan-undated-e2619](../kz/pl-titan-undated-e2619.yaml)
 
 ## Группы
 
-- г.Усть-Каменогорск, ул.Путевая 2
+- Транспортные услуги
 
 ## Что внутри
 

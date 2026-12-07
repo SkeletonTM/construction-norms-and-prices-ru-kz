@@ -3,14 +3,14 @@
 - Поставщик: KZ.prom.st
 - Категория: Стройматериалы
 - Дата: 2020-07-28
-- Формат: PDF, страниц: 2
+- Формат: PDF
 - Источник: [https://storage.kz.prom.st/200238_novyj_prajs_list_iyul_roz__etseptura_ot_28.07.20.pdf](https://storage.kz.prom.st/200238_novyj_prajs_list_iyul_roz__etseptura_ot_28.07.20.pdf)
 - Проверено: 2026-12-07
 - Карточка: [pl-storage.kz.prom.st-2020-07-28-64ad3](../kz/pl-storage.kz.prom.st-2020-07-28-64ad3.yaml)
 
 ## Группы
 
-- на вибропрессованную тротуарную плитку (брусчатку)
+- Тротуарная плитка
 
 ## Что внутри
 

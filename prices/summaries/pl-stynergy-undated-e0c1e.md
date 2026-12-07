@@ -3,7 +3,7 @@
 - Поставщик: STYNERGY
 - Категория: Кровля и фасад
 - Дата: не указана
-- Формат: PDF, страниц: 1
+- Формат: PDF
 - Источник: [https://stynergy.kz/upload/price/fasadnie_kasseti/fasad-system.pdf](https://stynergy.kz/upload/price/fasadnie_kasseti/fasad-system.pdf)
 - Проверено: 2026-12-07
 - Карточка: [pl-stynergy-undated-e0c1e](../kz/pl-stynergy-undated-e0c1e.yaml)

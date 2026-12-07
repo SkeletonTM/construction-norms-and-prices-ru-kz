@@ -3,22 +3,14 @@
 - Поставщик: KZ.prom.st
 - Категория: Стройматериалы
 - Дата: не указана
-- Формат: PDF, страниц: 1
+- Формат: PDF
 - Источник: [https://storage.kz.prom.st/216388_prajs_list_asfour.pdf](https://storage.kz.prom.st/216388_prajs_list_asfour.pdf)
 - Проверено: 2026-12-07
 - Карточка: [pl-storage.kz.prom.st-undated-31720](../kz/pl-storage.kz.prom.st-undated-31720.yaml)
 
 ## Группы
 
-- Египет (Люстры Asfour)
-- Wall bracket 40*20 Gold бра
-- Wall bracket 46*50 Gold/Grey бра
-- Wall bracket 64*62 Gold бра в бильярдные комнаты
-- БРА 34/3
-- БРА 535/2
-- БРА настенная Н40Q35
-- Люстра Q70H50
-- Люстра светильник настенный 20*30 2064/1/СМЛ
+- Светильники и люстры
 
 ## Что внутри
 

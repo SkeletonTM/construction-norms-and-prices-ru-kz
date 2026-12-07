@@ -3,7 +3,7 @@
 - Поставщик: VER
 - Категория: Изоляция
 - Дата: не указана
-- Формат: PDF, страниц: 1
+- Формат: PDF
 - Источник: [https://ver.kz/assets/template/files/price/pdf/teplo-zvukoizolyacionnye-materialy.pdf](https://ver.kz/assets/template/files/price/pdf/teplo-zvukoizolyacionnye-materialy.pdf)
 - Проверено: 2026-12-07
 - Карточка: [pl-ver-undated-be044](../kz/pl-ver-undated-be044.yaml)
@@ -12,7 +12,7 @@
 
 Структурированные группы в файле или на странице не распознаны.
 
-Откройте первоисточник: группы могут быть в таблицах без заголовков.
+Откройте первоисточник: группы могут быть в таблицах без заголовков или требовать OCR.
 
 ## Что внутри
 

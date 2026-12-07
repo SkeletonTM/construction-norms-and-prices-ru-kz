@@ -1,9 +1,9 @@
-# Давление 8 бар Давление 6,3 бар Давление 6 бар Давление 5 бар SDR 33 SDR 41 - выжимка
+# Прайс-лист Plastinvest - выжимка
 
 - Поставщик: Plastinvest
 - Категория: Разное
 - Дата: не указана
-- Формат: PDF, страниц: 1
+- Формат: PDF
 - Источник: [https://plastinvest.kz/public/price-lists/polijetilenovye-truby-voda-prays-list.pdf](https://plastinvest.kz/public/price-lists/polijetilenovye-truby-voda-prays-list.pdf)
 - Проверено: 2026-12-07
 - Карточка: [pl-plastinvest.kz-undated-23e05](../kz/pl-plastinvest.kz-undated-23e05.yaml)
@@ -11,7 +11,6 @@
 ## Группы
 
 - Водяные трубы из полиэтилена HDPE 100
-- Таблица основных параметров труб
 
 ## Что внутри
 

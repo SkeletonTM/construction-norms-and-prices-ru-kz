@@ -1,7 +1,6 @@
 id: pl-utpk-2026-2032e
 supplier: УТПК
-title: ТОО «Уральская торгово-промышленная компания» Казахстан, г.Уральск, ул.Штыбы
-  68 , з-д «Пластик»
+title: Прайс-лист УТПК (2026)
 category: Кровля и фасад
 format: pdf
 date: '2026'
@@ -12,5 +11,6 @@ checked: '2026-12-07'
 url: https://utpk.kz/prices/Prajs_truby_voda_ot_20_do_630_ot_5_yanvarya_2026.pdf
 source_page: null
 notes: Ссылка проверена 2026-12-07 (HTTP 200).
-groups: []
+groups:
+- Водопроводные трубы ПЭ100
 summary: prices/summaries/pl-utpk-2026-2032e.md

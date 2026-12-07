@@ -3,7 +3,7 @@
 - Поставщик: Pilomaterial.kz
 - Категория: Пиломатериалы
 - Дата: не указана
-- Формат: XLSX, листов: 1
+- Формат: XLSX
 - Источник: [https://pilomaterial.kz/wp-content/uploads/2025/12/prajs-na-pilomaterial-ip-ogorodnikova-i.a.-31.xlsx](https://pilomaterial.kz/wp-content/uploads/2025/12/prajs-na-pilomaterial-ip-ogorodnikova-i.a.-31.xlsx)
 - Проверено: 2026-12-07
 - Карточка: [pl-pilomaterial.kz-undated-6cd65](../kz/pl-pilomaterial.kz-undated-6cd65.yaml)
@@ -16,7 +16,6 @@
 - Брус из сосны 2-3 сорт, естественная влажность
 - Доска необрезная из лиственницы 1-3 сорт
 - Доска обрезная из лиственницы 1-3 сорт
-- Возможно распилить и обработать пиломатериал согласно индивидуальным заказам
 
 ## Что внутри
 

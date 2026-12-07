@@ -3,7 +3,7 @@
 - Поставщик: KZ.prom.st
 - Категория: Стройматериалы
 - Дата: 2026
-- Формат: PDF, страниц: 3
+- Формат: PDF
 - Источник: [https://storage.kz.prom.st/503694_prajs_2026g_2.pdf](https://storage.kz.prom.st/503694_prajs_2026g_2.pdf)
 - Проверено: 2026-12-07
 - Карточка: [pl-storage.kz.prom.st-2026-bd5e1](../kz/pl-storage.kz.prom.st-2026-bd5e1.yaml)

@@ -3,27 +3,15 @@
 - Поставщик: BSM Stone
 - Категория: Отделка
 - Дата: не указана
-- Формат: PDF, страниц: 1
+- Формат: PDF
 - Источник: [https://bsm-stone.kz/upload/price.pdf](https://bsm-stone.kz/upload/price.pdf)
 - Проверено: 2026-12-07
 - Карточка: [pl-bsm-stone-undated-03267](../kz/pl-bsm-stone-undated-03267.yaml)
 
 ## Группы
 
-- ТЕХНОЛОГИЯ ОДНОТОННОГО
-- ПОКРЫТИЯ
-- ТЕХНОЛОГИЯ COLORMIX
-- ТЕХНОЛОГИЯ СМЫВ
-- BASIC
-- SMART
-- MODERN
-- Натуральный цвет бетона
-- НАЗВАНИЕ
-- ФОРМА
-- STREET
-- BRICK
-- PLAZA
-- СТЕНОВОЙ
+- Технологии покрытия
+- Коллекции плитки
 
 ## Что внутри
 

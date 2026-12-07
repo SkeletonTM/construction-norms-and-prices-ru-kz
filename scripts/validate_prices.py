@@ -90,6 +90,8 @@ def check_card(card: dict, path: Path) -> list[str]:
     groups = card.get("groups")
     if not isinstance(groups, list) or not all(isinstance(g, str) and g.strip() for g in groups):
         errors.append(f"groups должен быть списком непустых строк: {groups!r}")
+    elif len(groups) > 8:
+        errors.append(f"groups: больше 8 групп ({len(groups)}); нужен верхнеуровневый список")
     elif len(groups) != len({g.lower() for g in groups}):
         errors.append("groups содержит повторы без учёта регистра")
     date = card.get("date")

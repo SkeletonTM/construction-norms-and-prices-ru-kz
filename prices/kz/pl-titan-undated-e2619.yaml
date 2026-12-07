@@ -1,6 +1,6 @@
 id: pl-titan-undated-e2619
 supplier: Titan
-title: Прайс лист на транспортные услуги
+title: Прайс-лист Titan (транспортные услуги)
 category: Логистика
 format: pdf
 date: null
@@ -12,5 +12,5 @@ url: https://titan.com.kz/f/prajs-list_na_dostavku_metalloprokata.pdf
 source_page: https://titan.com.kz/prajs-list
 notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
 groups:
-- г.Усть-Каменогорск, ул.Путевая 2
+- Транспортные услуги
 summary: prices/summaries/pl-titan-undated-e2619.md

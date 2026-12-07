@@ -3,7 +3,7 @@
 - Поставщик: ЭлКабТрейд
 - Категория: Электрика
 - Дата: 2022-12-12
-- Формат: PDF, страниц: 1
+- Формат: PDF
 - Источник: [https://elcabtrade.kz/wp-content/uploads/2022/12/%D0%9F%D1%80%D0%B0%D0%B9%D1%81-%D0%AD%D0%BB%D0%9A%D0%B0%D0%B1%D0%A2%D1%80%D0%B5%D0%B9%D0%B4-12.12.2022.pdf](https://elcabtrade.kz/wp-content/uploads/2022/12/%D0%9F%D1%80%D0%B0%D0%B9%D1%81-%D0%AD%D0%BB%D0%9A%D0%B0%D0%B1%D0%A2%D1%80%D0%B5%D0%B9%D0%B4-12.12.2022.pdf)
 - Проверено: 2026-12-07
 - Карточка: [pl-elkabtreyd-2022-12-12-55ed7](../kz/pl-elkabtreyd-2022-12-12-55ed7.yaml)

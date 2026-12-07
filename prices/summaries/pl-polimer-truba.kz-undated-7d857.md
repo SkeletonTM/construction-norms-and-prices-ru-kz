@@ -1,16 +1,16 @@
-# сайт:http://polimer-truba.kz/ - выжимка
+# Прайс-лист Полимер-Труба - выжимка
 
 - Поставщик: Полимер-Труба
 - Категория: Разное
 - Дата: не указана
-- Формат: PDF, страниц: 2
+- Формат: PDF
 - Источник: [http://polimer-truba.kz/media/files/price.pdf](http://polimer-truba.kz/media/files/price.pdf)
 - Проверено: 2026-12-07
 - Карточка: [pl-polimer-truba.kz-undated-7d857](../kz/pl-polimer-truba.kz-undated-7d857.yaml)
 
 ## Группы
 
-- на трубу собственного производства
+- Полиэтиленовые трубы
 
 ## Что внутри
 

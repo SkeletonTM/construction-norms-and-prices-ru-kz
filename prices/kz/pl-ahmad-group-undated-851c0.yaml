@@ -12,12 +12,10 @@ url: https://storage.kz.prom.st/97544_prajs_list_alma_profile.xls
 source_page: https://ahmad.kz/price_lists
 notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
 groups:
-- Металлочерепица+сайдинг
-- гибкая
-- деке
-- ДекеЛюкс
-- Водосток металл
-- сайдинг FB
+- Металлочерепица
+- Сайдинг
+- Гибкая черепица
+- Водосток
 - Ламинат
-- фасадка
+- Фасадные материалы
 summary: prices/summaries/pl-ahmad-group-undated-851c0.md

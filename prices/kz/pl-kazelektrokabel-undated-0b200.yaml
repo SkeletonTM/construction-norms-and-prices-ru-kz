@@ -12,6 +12,12 @@ url: https://kazelektrokabel.kz/assets/uploads/price.xlsx
 source_page: https://kazelektrokabel.kz/price-for-kabel.html
 notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
 groups:
-- Лист2
-- Лист3
+- Алюминиевые провода
+- Провода медные
+- СИП и арматура для СИП
+- Силовые кабели
+- Контрольные кабели
+- Гибкие кабели и шнуры
+- Трубы ПНД и гофротрубы
+- Кабельный канал и металлорукав
 summary: prices/summaries/pl-kazelektrokabel-undated-0b200.md

@@ -3,7 +3,7 @@
 - Поставщик: УТПК
 - Категория: Кровля и фасад
 - Дата: не указана
-- Формат: PDF, страниц: 4
+- Формат: PDF
 - Источник: [https://www.utpk.kz/prices/new/%D0%9F%D1%80%D0%B0%D0%B9%D1%81%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%82%D1%83%D1%8E%D1%89%D0%B8%D1%85%20%D0%B4%D0%BB%D1%8F%20%D0%BA%D1%80%D0%BE%D0%B2%D0%BB%D0%B8%20Grand%20Line%20.pdf](https://www.utpk.kz/prices/new/%D0%9F%D1%80%D0%B0%D0%B9%D1%81%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%82%D1%83%D1%8E%D1%89%D0%B8%D1%85%20%D0%B4%D0%BB%D1%8F%20%D0%BA%D1%80%D0%BE%D0%B2%D0%BB%D0%B8%20Grand%20Line%20.pdf)
 - Проверено: 2026-12-07
 - Карточка: [pl-utpk-undated-7e0c3](../kz/pl-utpk-undated-7e0c3.yaml)

@@ -3,14 +3,13 @@
 - Поставщик: Plastcom
 - Категория: Разное
 - Дата: не указана
-- Формат: XLS, листов: 7
+- Формат: XLS
 - Источник: [https://www.plastcom.kz/ppk/load/price_new.xls](https://www.plastcom.kz/ppk/load/price_new.xls)
 - Проверено: 2026-12-07
 - Карточка: [pl-plastcom.kz-undated-afc2a](../kz/pl-plastcom.kz-undated-afc2a.yaml)
 
 ## Группы
 
-- ПП
 - Канализация
 - ПНД
 - Сэндвич

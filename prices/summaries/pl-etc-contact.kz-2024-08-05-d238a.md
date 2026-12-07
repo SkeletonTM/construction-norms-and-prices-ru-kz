@@ -3,7 +3,7 @@
 - Поставщик: Etc Contact
 - Категория: Разное
 - Дата: 2024-08-05
-- Формат: PDF, страниц: 9
+- Формат: PDF
 - Источник: [https://etc-contact.kz/wp-content/uploads/2024/08/050824.pdf](https://etc-contact.kz/wp-content/uploads/2024/08/050824.pdf)
 - Проверено: 2026-12-07
 - Карточка: [pl-etc-contact.kz-2024-08-05-d238a](../kz/pl-etc-contact.kz-2024-08-05-d238a.yaml)
@@ -11,19 +11,6 @@
 ## Группы
 
 - Гибкие неэкранированные кабели
-- Кабель YSLY-OZ 7x0,5
-- Кабель YSLY-JZ 4x0,75
-- Кабель YSLY-JZ 4x0,75 (0,6/1кВ, черный)
-- Кабель YSLY-JZ 5x0,75
-- Кабель YSLY-JZ 7x0,75
-- Кабель YSLY-JZ 12x0,75
-- Кабель YSLY--OZ 12x0,75
-- Кабель YSLY-JZ 18x0,75
-- Кабель YSLY-OZ 2x1
-- Кабель YSLY-JZ 14x1
-- Кабель YSLY-JZ 25x1
-- Кабель YSLY--OZ 2x1.5
-- Кабель YSLY--JZ 3x1.5
 
 ## Что внутри
 
