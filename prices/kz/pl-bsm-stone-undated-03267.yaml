@@ -13,5 +13,7 @@ source_page: null
 notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
 groups:
 - Технологии покрытия
-- Коллекции плитки
+- Коллекции CITY/STREET/BRICK/LINE/PLAZA/BOX
+- Стеновой блок
+- Бордюр
 summary: prices/summaries/pl-bsm-stone-undated-03267.md

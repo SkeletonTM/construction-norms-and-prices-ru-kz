@@ -48,7 +48,7 @@
     "groups": [
       "Товарный бетон",
       "Железобетонные изделия",
-      "Фундаментные блоки ФБС",
+      "ФБС",
       "Кольца колодцев",
       "Лотки арычные"
     ],
@@ -146,7 +146,7 @@
       "Кольца колодцев",
       "Лотки теплотрасс",
       "Изделия для тепловых камер",
-      "Вентблоки"
+      "ВБ (вентблоки)"
     ],
     "path": "prices/kz/pl-zhbi-savchenko-html-2d601.yaml"
   },
@@ -197,7 +197,9 @@
     "url": "https://ver.kz/assets/template/files/price/pdf/teploizolyacionnye-mineralovatnye-plity.pdf",
     "source_page": null,
     "summary": "prices/summaries/pl-ver-undated-a6c3b.md",
-    "groups": [],
+    "groups": [
+      "Минераловатные плиты TECHNONICOL"
+    ],
     "path": "prices/kz/pl-ver-undated-a6c3b.yaml"
   },
   {
@@ -212,7 +214,9 @@
     "url": "https://ver.kz/assets/template/files/price/pdf/teplo-zvukoizolyacionnye-materialy.pdf",
     "source_page": null,
     "summary": "prices/summaries/pl-ver-undated-be044.md",
-    "groups": [],
+    "groups": [
+      "Тепло-звукоизоляционные материалы TECHNONICOL"
+    ],
     "path": "prices/kz/pl-ver-undated-be044.yaml"
   },
   {
@@ -862,8 +866,7 @@
       "Доборные элементы",
       "Линеарные панели и фасадные кассеты",
       "Фасадные панели",
-      "Сэндвич-панели",
-      "Строительные смеси KAZBM"
+      "Сэндвич-панели"
     ],
     "path": "prices/kz/pl-krovelnyy-tsentr-undated-51026.yaml"
   },
@@ -885,8 +888,7 @@
       "Доборные элементы",
       "Линеарные панели и фасадные кассеты",
       "Фасадные панели",
-      "Сэндвич-панели",
-      "Строительные смеси KAZBM"
+      "Сэндвич-панели"
     ],
     "path": "prices/kz/pl-krovelnyy-tsentr-undated-1fad7.yaml"
   },
@@ -908,8 +910,7 @@
       "Доборные элементы",
       "Линеарные панели и фасадные кассеты",
       "Фасадные панели",
-      "Сэндвич-панели",
-      "Строительные смеси KAZBM"
+      "Сэндвич-панели"
     ],
     "path": "prices/kz/pl-krovelnyy-tsentr-undated-4e604.yaml"
   },
@@ -931,8 +932,7 @@
       "Доборные элементы",
       "Линеарные панели и фасадные кассеты",
       "Фасадные панели",
-      "Сэндвич-панели",
-      "Строительные смеси KAZBM"
+      "Сэндвич-панели"
     ],
     "path": "prices/kz/pl-krovelnyy-tsentr-undated-d2d71.yaml"
   },
@@ -967,7 +967,7 @@
     "summary": "prices/summaries/pl-utpk-undated-447e5.md",
     "groups": [
       "Доборные элементы",
-      "Уголки",
+      "Уголок",
       "Профиль"
     ],
     "path": "prices/kz/pl-utpk-undated-447e5.yaml"
@@ -1175,7 +1175,7 @@
       "Катанка",
       "Круг",
       "Трубы",
-      "Листовой прокат",
+      "Лист",
       "Уголок",
       "Швеллер",
       "Балка"
@@ -1199,7 +1199,7 @@
       "Катанка",
       "Круг",
       "Трубы",
-      "Листовой прокат",
+      "Лист",
       "Уголок",
       "Швеллер",
       "Балка"
@@ -1223,7 +1223,7 @@
       "Катанка",
       "Круг",
       "Трубы",
-      "Листовой прокат",
+      "Лист",
       "Уголок",
       "Швеллер",
       "Балка"
@@ -1247,7 +1247,7 @@
       "Катанка",
       "Круг",
       "Трубы",
-      "Листовой прокат",
+      "Лист",
       "Уголок",
       "Швеллер",
       "Балка"
@@ -1271,7 +1271,7 @@
       "Катанка",
       "Круг",
       "Трубы",
-      "Листовой прокат",
+      "Лист",
       "Уголок",
       "Швеллер",
       "Балка"
@@ -1295,7 +1295,7 @@
       "Катанка",
       "Круг",
       "Трубы",
-      "Листовой прокат",
+      "Лист",
       "Уголок",
       "Швеллер",
       "Балка"
@@ -1381,8 +1381,8 @@
     "summary": "prices/summaries/pl-kaztemirkontrakt-2026-10-30-2f785.md",
     "groups": [
       "Сортовой прокат",
-      "Трубы",
-      "Листовой прокат",
+      "Труба",
+      "Лист",
       "Проволока и катанка"
     ],
     "path": "prices/kz/pl-kaztemirkontrakt-2026-10-30-2f785.yaml"
@@ -1462,12 +1462,11 @@
     "summary": "prices/summaries/pl-sda-2025-03-26-d0810.md",
     "groups": [
       "Арматура",
-      "Катанка",
-      "Проволока",
       "Балка",
       "Швеллер",
       "Уголок",
-      "Трубы"
+      "Трубы",
+      "Лист"
     ],
     "path": "prices/kz/pl-sda-2025-03-26-d0810.yaml"
   },
@@ -1852,7 +1851,9 @@
     "summary": "prices/summaries/pl-bsm-stone-undated-03267.md",
     "groups": [
       "Технологии покрытия",
-      "Коллекции плитки"
+      "Коллекции CITY/STREET/BRICK/LINE/PLAZA/BOX",
+      "Стеновой блок",
+      "Бордюр"
     ],
     "path": "prices/kz/pl-bsm-stone-undated-03267.yaml"
   },
@@ -2020,7 +2021,7 @@
     "source_page": "https://pilo-materiali.kz/",
     "summary": "prices/summaries/pl-pilo-materialy-undated-01ea3.md",
     "groups": [
-      "Пиломатериалы"
+      "Доска и брус"
     ],
     "path": "prices/kz/pl-pilo-materialy-undated-01ea3.yaml"
   },
@@ -2236,7 +2237,7 @@
     "groups": [
       "Полипропиленовые трубы",
       "Фитинги",
-      "Краны",
+      "Краны шаровые",
       "Опоры для труб",
       "Инструмент для ППР"
     ],
@@ -2443,8 +2444,7 @@
     "groups": [
       "Виниловый сайдинг",
       "Софит",
-      "J-профиль",
-      "Доборные элементы"
+      "Планки и углы"
     ],
     "path": "prices/kz/pl-arriane-trade-undated-d230b.yaml"
   },
@@ -2637,7 +2637,7 @@
     "groups": [
       "Тротуарная плитка",
       "Коллекции плитки",
-      "Бордюр и элементы благоустройства"
+      "Бордюр"
     ],
     "path": "prices/kz/pl-tandaw-undated-d0cb7.yaml"
   },
@@ -2656,7 +2656,7 @@
     "groups": [
       "Тротуарная плитка",
       "Коллекции плитки",
-      "Бордюр и элементы благоустройства"
+      "Бордюр"
     ],
     "path": "prices/kz/pl-tandaw-undated-b4ea9.yaml"
   },
@@ -3303,7 +3303,7 @@
     "source_page": null,
     "summary": "prices/summaries/pl-storage.kz.prom.st-undated-3a861.md",
     "groups": [
-      "Трубы ПНД"
+      "Трубы"
     ],
     "path": "prices/kz/pl-storage.kz.prom.st-undated-3a861.yaml"
   },
@@ -3378,8 +3378,8 @@
     "summary": "prices/summaries/pl-storage.kz.prom.st-undated-b83b8.md",
     "groups": [
       "Грунтовки",
-      "Эмали",
-      "Лаки"
+      "Эмаль",
+      "Лак"
     ],
     "path": "prices/kz/pl-storage.kz.prom.st-undated-b83b8.yaml"
   },
