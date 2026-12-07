@@ -11,7 +11,9 @@ jurisdiction: kz
 checked: '2026-12-07'
 url: https://epsd.kz/Modules/Banks/PsdDocuments/DownloadPublicFile/16095133?projectId=1227866&section=psd&type=psd
 source_page: null
-notes: Проектная сметная ведомость, а не прайс-лист; 125 страниц, цены 2025 года.
-  Для текущих расчётов не использовать.
-groups: []
+notes: Проектная сметная ведомость; используется как источник цен, но не коммерческий
+  прайс поставщика. 125 страниц, цены 2025 года.
+groups:
+- Материальные ресурсы
+- Оборудование поставки подрядчика
 summary: prices/summaries/pl-epsd-school-resource-estimate-2025.md

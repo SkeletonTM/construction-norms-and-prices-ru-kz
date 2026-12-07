@@ -3046,7 +3046,10 @@
     "url": "https://epsd.kz/Modules/Banks/PsdDocuments/DownloadPublicFile/16095133?projectId=1227866&section=psd&type=psd",
     "source_page": null,
     "summary": "prices/summaries/pl-epsd-school-resource-estimate-2025.md",
-    "groups": [],
+    "groups": [
+      "Материальные ресурсы",
+      "Оборудование поставки подрядчика"
+    ],
     "path": "prices/kz/pl-epsd-school-resource-estimate-2025.yaml"
   },
   {

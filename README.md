@@ -12,7 +12,7 @@
 catalog/ru/       документы, действующие только в России
 catalog/kz/       документы, действующие только в Казахстане
 catalog/both/     межгосударственные документы, применяемые в обеих странах
-prices/kz/        прайс-листы Казахстана: только ссылки на PDF, XLS, DOC и страницы поставщиков
+prices/kz/        прайс-листы и сметы Казахстана: только ссылки на PDF, XLS, DOC и страницы поставщиков
 docs/             методика ведения каталога и подборки по разделам
 scripts/          проверка, сборка индекса, сверка статусов, поиск
 _schema.md        описание полей карточки норматива
@@ -47,7 +47,7 @@ python3 scripts/check_status.py --id sp-60.13330.2020
 
 Подробный регламент - в [docs/maintenance.md](docs/maintenance.md), готовые подборки по разделам - в [docs/topics.md](docs/topics.md).
 
-## Прайс-листы Казахстана
+## Прайс-листы и сметы Казахстана
 
 [prices/README.md](prices/README.md) - каталог коммерческих и сметных прайс-листов: Dozor, SADI, ЖБИ, кровля, металлопрокат, трубы, электрика, отделка и другие. В карточке поставщик, дата, формат и прямая ссылка; PDF и таблицы в репозитории не хранятся. У каждого прайса есть выжимка по группам товаров в `prices/summaries/`; если структуру файла распознать не удалось, это указано прямо. Архивные прайсы помечены отдельно.
 
@@ -82,7 +82,7 @@ python3 scripts/build_price_index.py
 
 ---
 
-# Construction norms and price lists
+# Construction norms, price lists and estimates
 
 A reference for current construction and engineering norms in Russia and Kazakhstan and for price lists from Kazakhstan. Norms: GOST, GOST R, SP, SNiP, SN RK, SP RK, NTP RK, ST RK. Price lists: supplier quotes for construction materials and official estimate prices. One document is one YAML card with its status and a link to the primary source.
 
@@ -96,7 +96,7 @@ The price-list catalog stores metadata and direct links to PDF, XLS, DOC or a su
 catalog/ru/       documents applied only in Russia
 catalog/kz/       documents applied only in Kazakhstan
 catalog/both/     interstate documents applied in both countries
-prices/kz/        Kazakhstan price lists: links to PDF, XLS, DOC and supplier pages only
+prices/kz/        Kazakhstan price lists and estimates: links to PDF, XLS, DOC and supplier pages only
 docs/             maintenance rules and topic guides
 scripts/          validation, index build, status check, search
 _schema.md        norm card field reference
