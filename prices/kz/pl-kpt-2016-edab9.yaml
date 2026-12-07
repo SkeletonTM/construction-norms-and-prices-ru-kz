@@ -1,0 +1,14 @@
+id: pl-kpt-2016-edab9
+supplier: КПТ
+title: Прайс-лист КПТ
+category: Металлопрокат
+format: xls
+date: '2016'
+status: архив
+access: free
+jurisdiction: kz
+checked: '2026-12-07'
+url: https://storage.kz.prom.st/86373_prajs_sentyabr.xls
+source_page: https://kpt.satu.kz/price_lists
+notes: Архивная цена из имени файла; не для текущих расчётов. Ссылка проверена 2026-12-07
+  (HTTP 200).

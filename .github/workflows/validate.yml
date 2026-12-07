@@ -24,7 +24,12 @@ jobs:
         run: python3 scripts/validate.py --strict
       - name: Проверка ссылок
         run: python3 scripts/validate.py --links
+      - name: Проверка схемы прайс-листов
+        run: python3 scripts/validate_prices.py --strict
+      - name: Проверка ссылок прайс-листов
+        run: python3 scripts/validate_prices.py --links
       - name: Каталог собран из карточек
         run: |
           python3 scripts/build_index.py
-          git diff --exit-code catalog/README.md catalog/index.json
+          python3 scripts/build_price_index.py
+          git diff --exit-code catalog/README.md catalog/index.json prices/README.md prices/index.json
