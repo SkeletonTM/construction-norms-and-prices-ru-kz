@@ -11,3 +11,9 @@ checked: '2026-12-07'
 url: https://iek.kz/products/price/
 source_page: null
 notes: Страница со списком прайс-листов; проверена 2026-12-07 (HTTP 200).
+groups:
+- Product information search
+- Аварийное освещение
+- Электроустановочные изделия
+- Огнестойкие кабельные линии
+summary: prices/summaries/pl-iek-kazahstan-html-a3cde.md

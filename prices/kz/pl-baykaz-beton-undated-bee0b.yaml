@@ -11,3 +11,19 @@ checked: '2026-12-07'
 url: https://gcasm.b2b.ivest.kz/downloads/bz/prices/20190909212132590.pdf
 source_page: null
 notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
+groups:
+- Бетон B7,5
+- Бетон B10
+- Бетон B15
+- Бетон B20
+- Бетон B22,5
+- Бетон B25
+- Бетон B30
+- Бетон B35
+- Бетон B15 W4
+- Бетон B20 W4
+- Бетон B22,5 W6
+- Бетон B25 W6
+- Бетон B30 W8
+- Бетон мелкозернистый B7,5 (пескобетон)
+summary: prices/summaries/pl-baykaz-beton-undated-bee0b.md

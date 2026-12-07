@@ -11,3 +11,7 @@ checked: '2026-12-07'
 url: https://storage.kz.prom.st/519547_kz_mrts_06.10.2026.xls
 source_page: https://beom.kz/price_lists
 notes: Ссылка проверена 2026-12-07 (HTTP 200).
+groups:
+- КЗ МРЦ 06.10.2026
+- Лист2
+summary: prices/summaries/pl-beom-2026-10-06-5cb20.md

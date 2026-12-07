@@ -120,3 +120,12 @@ python3 scripts/build_price_index.py
 ```
 
 `prices/README.md` и `prices/index.json` - генерируемые файлы, вручную их не правят.
+
+### Выжимки по группам
+
+У каждой карточки прайс-листа есть `summary: prices/summaries/<id>.md` и список `groups`. Группы берутся только из реально извлечённых листов XLS/XLSX, заголовков PDF или разделов страницы. Если PDF отсканирован без текстового слоя, `groups: []`, а выжимка прямо сообщает, что структура не распознана; категория каталога не подменяет группы файла.
+
+```bash
+python3 scripts/validate_prices.py --strict   # проверяет, что summary-файл существует
+python3 scripts/build_price_index.py
+```

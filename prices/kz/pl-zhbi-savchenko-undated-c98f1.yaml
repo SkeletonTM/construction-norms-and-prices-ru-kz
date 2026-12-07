@@ -11,3 +11,5 @@ checked: '2026-12-07'
 url: https://savchenko.kz/price.xlsx
 source_page: https://savchenko.kz/prices.html
 notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
+groups: []
+summary: prices/summaries/pl-zhbi-savchenko-undated-c98f1.md

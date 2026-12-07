@@ -11,3 +11,17 @@ checked: '2026-12-07'
 url: https://www.volokno.kz/price/price-list.xlsx?v=1796631018
 source_page: https://www.volokno.kz/price/
 notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
+groups:
+- Оптические патчкорды
+- Кроссы FDF SM
+- Кроссы FDF ОМ1-ОМ2
+- Кроссы FDF OM3
+- Кроссы FDF OM4
+- Кроссы ОРП-32
+- Оптический кабель
+- Эл.Провода
+- Наконечн., хомуты,СИЗ,аксессуар
+- Арматура для СИП и Аксессуары
+- Арматура для ВОЛС
+- Боксы FTTH ОРК
+summary: prices/summaries/pl-volokno.kz-undated-8292e.md

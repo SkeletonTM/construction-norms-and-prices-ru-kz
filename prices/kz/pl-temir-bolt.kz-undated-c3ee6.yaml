@@ -11,3 +11,13 @@ checked: '2026-12-07'
 url: https://temir-bolt.kz/price.xlsx
 source_page: https://temir-bolt.kz/
 notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
+groups:
+- Болты
+- Винты
+- Гайки
+- Дюбель-гвозди
+- Саморезы
+- Сетка
+- Хомуты
+- Шпилька
+summary: prices/summaries/pl-temir-bolt.kz-undated-c3ee6.md

@@ -10,6 +10,8 @@
     "access": "free",
     "url": "https://acptrade.kz/wp-content/uploads/2026/04/Prajs-beton-21.04.26g.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-acp-trade-2026-04-21-ea411.md",
+    "groups": [],
     "path": "prices/kz/pl-acp-trade-2026-04-21-ea411.yaml"
   },
   {
@@ -23,6 +25,22 @@
     "access": "free",
     "url": "https://abk-beton.kz/storage/app/media/price/6_%D0%9A%D0%9F_%D0%97%D0%B0%D0%B2%D0%BE%D0%B4_%D0%96%D0%91%D0%98_30_03_26.pdf",
     "source_page": "https://abk-beton.kz/ru/zhbi-izdeliya",
+    "summary": "prices/summaries/pl-abk-beton-2026-03-30-98e31.md",
+    "groups": [
+      "производства Завод АБК-Бетон",
+      "Железобетонные",
+      "кольца",
+      "железобетонных",
+      "Плита перекрытия",
+      "ФБС (ГОСТ)",
+      "Фундаментные блоки",
+      "ФБС 12.4.3",
+      "ФБС 12.4.6",
+      "ФБС 12.5.3",
+      "ФБС 12.5.6",
+      "ФБС 12.6.6",
+      "ФБС 24.3.6"
+    ],
     "path": "prices/kz/pl-abk-beton-2026-03-30-98e31.yaml"
   },
   {
@@ -36,6 +54,22 @@
     "access": "free",
     "url": "https://kazbeton-1.kz/f/price_2025.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-kazbeton-1-2025-7f5d0.md",
+    "groups": [
+      "ТОВАРНЫЙ БЕТОН",
+      "ДОСТАВКА ТОВАРНОГО БЕТОНА В НАСЕЛЕННЫЕ ПУНКТЫ",
+      "п. Карабулак",
+      "УСЛУГИ АВТОБЕТОНОНАСОСА",
+      "На выгрузку бетона дается 40мин.(последующая задержка миксера платно)",
+      "ЖЕЛЕЗОБЕТОННЫЕ ИЗДЕЛИЯ",
+      "ФБС 24.4.6",
+      "ФБС 12.4.6",
+      "ФБС 9.4.6",
+      "ФБС 6.4.6",
+      "Лоток арычный Б-3",
+      "Кольцо колодца КС 10-06",
+      "Кольцо колодца КС 10-09"
+    ],
     "path": "prices/kz/pl-kazbeton-1-2025-7f5d0.yaml"
   },
   {
@@ -49,6 +83,22 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/319153_price_2023.pdf",
     "source_page": "https://zhbi-gres.satu.kz/price_lists",
+    "summary": "prices/summaries/pl-zhbi-gres-2023-f126c.md",
+    "groups": [
+      "Гидроизоляция",
+      "Фундаментные блоки",
+      "Подстанционный железобетон",
+      "плита анкерная ПА2-1",
+      "Плита анкерная ПА1-2",
+      "Плита анкерная ПА3-2",
+      "Лотки кабельные",
+      "лоток Л20.10 ( УБК-1А)",
+      "брусок Б-10-95",
+      "плита перекрытия лотков П 10,5",
+      "лоток Л20.5 (УБК-2А)",
+      "брусок Б-5-79",
+      "плита перекрытия лотков П"
+    ],
     "path": "prices/kz/pl-zhbi-gres-2023-f126c.yaml"
   },
   {
@@ -62,6 +112,23 @@
     "access": "free",
     "url": "https://gcasm.b2b.ivest.kz/downloads/bz/prices/20190909212132590.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-baykaz-beton-undated-bee0b.md",
+    "groups": [
+      "Бетон B7,5",
+      "Бетон B10",
+      "Бетон B15",
+      "Бетон B20",
+      "Бетон B22,5",
+      "Бетон B25",
+      "Бетон B30",
+      "Бетон B35",
+      "Бетон B15 W4",
+      "Бетон B20 W4",
+      "Бетон B22,5 W6",
+      "Бетон B25 W6",
+      "Бетон B30 W8",
+      "Бетон мелкозернистый B7,5 (пескобетон)"
+    ],
     "path": "prices/kz/pl-baykaz-beton-undated-bee0b.yaml"
   },
   {
@@ -75,6 +142,18 @@
     "access": "free",
     "url": "https://gdezavod.com/FastPriceList",
     "source_page": null,
+    "summary": "prices/summaries/pl-gde-zavod-html-62b2f.md",
+    "groups": [
+      "Расчет спецификации ЖБИ",
+      "Производители ЖБИ на карте",
+      "Подбор поставщика по категории ЖБИ",
+      "Подбор ЖБИ с учетом ж/д",
+      "Подбор ЖБИ с учетом авто",
+      "Спецпредложения ЖБИ",
+      "Каталог ЖБИ",
+      "Заводы ЖБИ",
+      "Производители ЖБИ карте"
+    ],
     "path": "prices/kz/pl-gde-zavod-html-62b2f.yaml"
   },
   {
@@ -88,6 +167,8 @@
     "access": "free",
     "url": "https://savchenko.kz/price.xlsx",
     "source_page": "https://savchenko.kz/prices.html",
+    "summary": "prices/summaries/pl-zhbi-savchenko-undated-c98f1.md",
+    "groups": [],
     "path": "prices/kz/pl-zhbi-savchenko-undated-c98f1.yaml"
   },
   {
@@ -101,6 +182,8 @@
     "access": "free",
     "url": "https://savchenko.kz/prices.html",
     "source_page": null,
+    "summary": "prices/summaries/pl-zhbi-savchenko-html-2d601.md",
+    "groups": [],
     "path": "prices/kz/pl-zhbi-savchenko-html-2d601.yaml"
   },
   {
@@ -114,6 +197,22 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/344191_prajs_na_teploobmenniki_22.06.2023.pdf",
     "source_page": "https://kazmegavent.satu.kz/price_lists",
+    "summary": "prices/summaries/pl-kaz-mega-vent-2023-06-22-923b5.md",
+    "groups": [
+      "Испаритель фреоновый 3-х рядный левый 40-20",
+      "Испаритель фреоновый 3-х рядный левый 50-25",
+      "Испаритель фреоновый 3-х рядный левый 50-30",
+      "Испаритель фреоновый 3-х рядный левый 60-30",
+      "Испаритель фреоновый 3-х рядный левый 60-35",
+      "Испаритель фреоновый 3-х рядный левый 80-50",
+      "Испаритель фреоновый 3-х рядный левый 90-50",
+      "Испаритель фреоновый 3-х рядный левый 100-50",
+      "Испаритель фреоновый 4-х рядный правый 50-25",
+      "Испаритель фреоновый 4-х рядный правый 50-30",
+      "Испаритель фреоновый 4-х рядный правый 60-30",
+      "Испаритель фреоновый 4-х рядный правый 60-35",
+      "Испаритель фреоновый 4-х рядный правый 80-50"
+    ],
     "path": "prices/kz/pl-kaz-mega-vent-2023-06-22-923b5.yaml"
   },
   {
@@ -127,6 +226,21 @@
     "access": "free",
     "url": "https://ver.kz/assets/template/files/price/pdf/prays.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-ver-undated-9dd37.md",
+    "groups": [
+      "МАТЫ ТЕПЛОЗВУКОИЗОЛЯЦИОННЫЕ – URSA",
+      "ТЕПЛОИЗОЛЯЦИОННЫЕ МИНЕРАЛОВАТНЫЕ ПЛИТЫ",
+      "ПЛИТЫ ЖЕСТКИЕ ИЗ ЭКСТРУЗИОННОГО ПЕНОПОЛИСТИРОЛА – XPS",
+      "СТЕКЛОТКАНИ, СТЕКЛОПЛАСТИКИ РУЛОННЫЕ",
+      "ПЛЕНКИ ДЛЯ ВЕТРОЗАЩИТЫ И ПАРОИЗОЛЯЦИИ",
+      "Гидро-ветрозащитная диффузионная мем. АЛЬФА ВЕНТ 130",
+      "Ветро-влагозащита А - 70 м рулон",
+      "Ветро-влагозащитная пленка ISOBOX A - 70 м",
+      "Пароизоляция B - 70 м рулон",
+      "Ветро-влагозащита ДАЧА А - 30 м рулон",
+      "Пароизоляция ДАЧА B - 30 м рулон",
+      "Ветро-влагозащита ДАЧА А - 60 м рулон"
+    ],
     "path": "prices/kz/pl-ver-undated-9dd37.yaml"
   },
   {
@@ -140,6 +254,8 @@
     "access": "free",
     "url": "https://ver.kz/assets/template/files/price/pdf/teploizolyacionnye-mineralovatnye-plity.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-ver-undated-a6c3b.md",
+    "groups": [],
     "path": "prices/kz/pl-ver-undated-a6c3b.yaml"
   },
   {
@@ -153,6 +269,8 @@
     "access": "free",
     "url": "https://ver.kz/assets/template/files/price/pdf/teplo-zvukoizolyacionnye-materialy.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-ver-undated-be044.md",
+    "groups": [],
     "path": "prices/kz/pl-ver-undated-be044.yaml"
   },
   {
@@ -166,6 +284,22 @@
     "access": "free",
     "url": "https://www.volokno.kz/price/",
     "source_page": null,
+    "summary": "prices/summaries/pl-volokno-html-950ce.md",
+    "groups": [
+      "Волоконно-оптический кабель",
+      "Кабель оптический для прокладки в кабельную канализацию",
+      "Кабель оптический для прокладки в пластмассовый трубопровод",
+      "Оптический кабель для прокладки в грунт",
+      "Кабель для подвески на опорах линий связи, между зданиями и сооружениями",
+      "Кабель для прокладки в зданиях, сооружениях и шахтах",
+      "Кабель оптический абонентский типа DROP-cable",
+      "Оптические кабели связи внутриобъектовые и станционные марки окнг-т...-с...",
+      "Арматура для оптических сетей",
+      "Линейная арматура для самонесущего изолированного провода (СИП 4 и СИП 3)",
+      "Арматура для СИП 2 и СИП 4 (до 1 кВ)",
+      "Арматура для СИП 3 (6-35 кВ)",
+      "Самонесущий изолированный провод (СИП 4 И СИП 3)"
+    ],
     "path": "prices/kz/pl-volokno-html-950ce.yaml"
   },
   {
@@ -179,6 +313,18 @@
     "access": "free",
     "url": "https://dozor.kz/upload/price_sale_28.08.2026.xls",
     "source_page": "https://dozor.kz/prays-list/",
+    "summary": "prices/summaries/pl-dozor-2026-08-28-19083.md",
+    "groups": [
+      "Распродажа",
+      "Видеонаблюдение",
+      "Видеокамеры",
+      "IP камеры",
+      "Wi-Fi видеокамеры",
+      "HD камеры (CVI,TVI,AHD)",
+      "Видеорегистраторы",
+      "Персональные носимые видеорегистраторы",
+      "Оповещатели"
+    ],
     "path": "prices/kz/pl-dozor-2026-08-28-19083.yaml"
   },
   {
@@ -192,6 +338,21 @@
     "access": "free",
     "url": "https://dozor.kz/upload/price_rozn_28.08.2026.xls",
     "source_page": "https://dozor.kz/prays-list/",
+    "summary": "prices/summaries/pl-dozor-2026-08-28-b6e18.md",
+    "groups": [
+      "Распродажа",
+      "Видеонаблюдение",
+      "ОПС",
+      "Системы оповещения",
+      "Домофоны, СКУД",
+      "Сетевое оборудование",
+      "Пожаротушение",
+      "Взрывозащита",
+      "Кабели и провода",
+      "Электропитание",
+      "Шкафы, щиты, боксы",
+      "Монтажные материалы"
+    ],
     "path": "prices/kz/pl-dozor-2026-08-28-b6e18.yaml"
   },
   {
@@ -205,6 +366,23 @@
     "access": "free",
     "url": "https://kelet.kz/upload/iblock/53b/n2d2xvkw83m2bsn5c1k6bjr7ncrt5hmj.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-kelet-2026-03-10-f4933.md",
+    "groups": [
+      "Марка насоса",
+      "СКВАЖИННЫЕ НАСОСЫ",
+      "трехфазными электродвигателями погружных насосов и защиты их от",
+      "Страна производства: Россия Производитель: Ливнынасос",
+      "нрк - нерж. рабочее колесо ; нро - нерж. рабочие органы",
+      "СТАНЦИИ УПРАВЛЕНИЯ СКВАЖИННЫМИ НАСОСАМИ ЭЦВ",
+      "провода",
+      "• Электронасосы изготовлены из экологически чистых материалов.",
+      "• Электронасосы обладают компактными размерами, хорошими гидравлическими характерис",
+      "• Электродвигатель имеет встроенную защиту от перегрузок по току и короткого замыкания.",
+      "• Агрегаты имеют высокую надёжность: средний срок службы электронасоса – 10 лет, при нара",
+      "• Гарантийный срок эксплуатации электронасоса - 18 месяцев со дня ввода в эксплуатацию.",
+      "• Агрегаты подвергаются 100% приемо-сдаточным испытаниям на автоматизированном стенде в",
+      "ПРОВОД ДЛЯ СКВАЖИННЫХ НАСОСОВ ЭЦВ"
+    ],
     "path": "prices/kz/pl-kelet-2026-03-10-f4933.yaml"
   },
   {
@@ -218,6 +396,22 @@
     "access": "free",
     "url": "https://calpeda.com.kz/uploads/price/price_1786548218_e1.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-calpeda-kazahstan-undated-540ea.md",
+    "groups": [
+      "Погружные дренажные насосы Evak Серия: EDW",
+      "Погружные дренажные насосы Evak Серия: EUB, EUBS, EUBI",
+      "Погружные дренажные насосы Evak Серия: EUS",
+      "Центробежные многоступенчатые насосы Evak Серия: BUFFALO",
+      "Насосная станция повышения давления Evak Серия: DGT",
+      "Центробежные многоступенчатые насосы Evak Серия: RHINO",
+      "Защита",
+      "НИКЕЛЕВАЯ ЛАТУНЬ",
+      "насоса",
+      "мощность насоса",
+      "Погружные дренажные насосы Evak Серия: NEEMO VOX",
+      "Погружные канализационные насосы Evak Серия: ALLIGATOR",
+      "Погружные канализационные насосы Evak Серия: HIPPO"
+    ],
     "path": "prices/kz/pl-calpeda-kazahstan-undated-540ea.yaml"
   },
   {
@@ -231,6 +425,22 @@
     "access": "free",
     "url": "https://calpeda.com.kz/uploads/price/price_1790134208_b621e8dd.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-calpeda-kazahstan-undated-bf4c9.md",
+    "groups": [
+      "Центробежные самовсасывающие насосы Calpeda серия: A",
+      "Моноблочные центробежные насосы Calpeda серия: C",
+      "Самовсасывающие центробежные насосы Calpeda серия: NGL",
+      "Моноблочные центробежные насосы Calpeda серия: NGX",
+      "Водокольцевые самовсасывающие центробежные насосы Calpeda серия: CA",
+      "Моноблочные центробежные насосы Calpeda серия: CT, T, TP",
+      "Самовсасывающие центробежные насосы Calpeda серия: NG",
+      "Моноблочные центробежные насосы Calpeda серия: NM, NMD",
+      "Моноблочные центробежные насосы Calpeda серия: NM (EI), NMS",
+      "META SMALL",
+      "НАСОСНАЯ",
+      "Моноблочные центробежные насосы Calpeda серия: MXV-B (EI)",
+      "НАСОСНЫЙ АГРЕГАТ ДЛЯ ПОДДЕРЖАНИЯ ДАВЛЕНИЯ MGPM 205"
+    ],
     "path": "prices/kz/pl-calpeda-kazahstan-undated-bf4c9.yaml"
   },
   {
@@ -244,6 +454,20 @@
     "access": "free",
     "url": "https://dozor.kz/prays-list/",
     "source_page": null,
+    "summary": "prices/summaries/pl-dozor-html-636af.md",
+    "groups": [
+      "Видеонаблюдение",
+      "Видеокамеры",
+      "HD камеры (CVI,TVI,AHD)",
+      "IP камеры",
+      "Видеорегистраторы",
+      "Персональные носимые видеорегистраторы",
+      "Оповещатели",
+      "Оповещатели звуковые",
+      "Оповещатели световые",
+      "Оповещатели комбинированные",
+      "Блоки и модули"
+    ],
     "path": "prices/kz/pl-dozor-html-636af.yaml"
   },
   {
@@ -257,6 +481,18 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/50638_tsenovoe_predl__vki_ds_125.pdf",
     "source_page": "https://udss.satu.kz/price_lists",
+    "summary": "prices/summaries/pl-uds-undated-f58e5.md",
+    "groups": [
+      "городе Уральск Западно Казахстанская область Битумные насосы ДС-125 а так же",
+      "Битумный насос ДС-125",
+      "Битумный насос состоит из чугунного корпуса и двух",
+      "горловине в нижней части насоса, в напорную магистраль.",
+      "Тип насоса",
+      "Мощность насоса (при номинальной производительности",
+      "(Битумный насос ДС-125,полумуфты , редуктор",
+      "электро двигатель все это закреплено на раме 2)",
+      "комплектация без электро-двигателя с редуктором"
+    ],
     "path": "prices/kz/pl-uds-undated-f58e5.yaml"
   },
   {
@@ -270,6 +506,22 @@
     "access": "free",
     "url": "https://pilous-mim.kz/images/PRC_202403010239.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-pilous-mim.kz-undated-03a39.md",
+    "groups": [
+      "Железнодорожный инструмент",
+      "Круг отрезной армированный стеклосеткой на бакелитовой",
+      "Наконечники для инструмента ТС40ЕМ WCMX-050308 КЗТС",
+      "Измерительный инструмент",
+      "Садовый инструмент",
+      "LS- COMBINESS",
+      "Точильный камень LS- COMBINESS",
+      "Томский инструмент",
+      "Абразивный инструмент",
+      "Бур по бетону CUTOP, Profi Plus - двойная спираль, три",
+      "Бур по бетону CUTOP, Profi, двойная резьба, SDS-Plus, 10 х 160",
+      "Бур по бетону CUTOP, Profi, двойная резьба, SDS-Plus, 10 х 210",
+      "Бур по бетону CUTOP, Profi, двойная резьба, SDS-Plus, 10 х 260"
+    ],
     "path": "prices/kz/pl-pilous-mim.kz-undated-03a39.yaml"
   },
   {
@@ -283,6 +535,11 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/490859_prajs_hkz_01.02.2026g_.pdf",
     "source_page": "https://hkz.satu.kz/price_lists",
+    "summary": "prices/summaries/pl-hromtauskiy-kirpichnyy-z-2026-02-01-85bfc.md",
+    "groups": [
+      "Кирпич",
+      "Марка кирпича"
+    ],
     "path": "prices/kz/pl-hromtauskiy-kirpichnyy-z-2026-02-01-85bfc.yaml"
   },
   {
@@ -296,6 +553,11 @@
     "access": "free",
     "url": "https://sgholding.kz/wp-content/uploads/2025/04/price-list-sg-brick.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-sg-holding-undated-25d90.md",
+    "groups": [
+      "Кирпич",
+      "Кирпич керамический КР-р-по 250*120*88/1,4НФ/200/1,4/100"
+    ],
     "path": "prices/kz/pl-sg-holding-undated-25d90.yaml"
   },
   {
@@ -309,6 +571,11 @@
     "access": "free",
     "url": "https://hkz.kz/price.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-hromtauskiy-kirpichnyy-z-undated-386e8.md",
+    "groups": [
+      "Кирпич",
+      "Марка кирпича"
+    ],
     "path": "prices/kz/pl-hromtauskiy-kirpichnyy-z-undated-386e8.yaml"
   },
   {
@@ -322,6 +589,11 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/346111_prajs_list_g.karaganda.pdf",
     "source_page": "https://hkz.satu.kz/price_lists",
+    "summary": "prices/summaries/pl-hromtauskiy-kirpichnyy-z-undated-c0562.md",
+    "groups": [
+      "Кирпич",
+      "кирпича"
+    ],
     "path": "prices/kz/pl-hromtauskiy-kirpichnyy-z-undated-c0562.yaml"
   },
   {
@@ -335,6 +607,14 @@
     "access": "free",
     "url": "https://hkz.satu.kz/price_lists",
     "source_page": null,
+    "summary": "prices/summaries/pl-hromtauskiy-kirpichnyy-z-html-aec17.md",
+    "groups": [
+      "Объекты из нашего кирпича",
+      "Керамический кирпич",
+      "Калькулятор расчета кирпича",
+      "Одинарный кирпич",
+      "Утолщенный кирпич"
+    ],
     "path": "prices/kz/pl-hromtauskiy-kirpichnyy-z-html-aec17.yaml"
   },
   {
@@ -348,6 +628,13 @@
     "access": "free",
     "url": "https://siphome.kz/price_siphome.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-sip-home-2026-dd858.md",
+    "groups": [
+      "утеплителя",
+      "SIP-панели 20-й плотности",
+      "SIP-панели 25-й плотности",
+      "SIP-панель изготавливается в заводских условиях. Клей специальный для SIP панелей"
+    ],
     "path": "prices/kz/pl-sip-home-2026-dd858.yaml"
   },
   {
@@ -361,6 +648,10 @@
     "access": "free",
     "url": "https://utpk.kz/prices/Prais_na_truby_Voda_ot_710_do_1600_ot_05_yanvarya_2026.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-utpk-2026-d4d9e.md",
+    "groups": [
+      "Водопроводные трубы полиэтиленовые ПЭ 100 (ГОСТ -18599-2001)"
+    ],
     "path": "prices/kz/pl-utpk-2026-d4d9e.yaml"
   },
   {
@@ -374,6 +665,11 @@
     "access": "free",
     "url": "https://utpk.kz/prices/Proflist_metallocherepica_i_evroshtaketnik_ot_01_yanvarya_2026.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-utpk-2026-3f960.md",
+    "groups": [
+      "черепица",
+      "Сайдинг\")"
+    ],
     "path": "prices/kz/pl-utpk-2026-3f960.yaml"
   },
   {
@@ -387,6 +683,11 @@
     "access": "free",
     "url": "https://utpk.kz/prices/Sajding_i_profilya_ot%20_01_yanvarya_2026.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-utpk-2026-e80ba.md",
+    "groups": [
+      "Облицовочные панели",
+      "Профиль под гипсокартон"
+    ],
     "path": "prices/kz/pl-utpk-2026-e80ba.yaml"
   },
   {
@@ -400,6 +701,8 @@
     "access": "free",
     "url": "https://utpk.kz/prices/Prajs_truby_voda_ot_20_do_630_ot_5_yanvarya_2026.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-utpk-2026-2032e.md",
+    "groups": [],
     "path": "prices/kz/pl-utpk-2026-2032e.yaml"
   },
   {
@@ -413,6 +716,23 @@
     "access": "free",
     "url": "https://trt.kz/wp-content/uploads/2026/03/proflist_almata_2026_2.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-trt-2026-02-6115d.md",
+    "groups": [
+      "РОЗНИЦА",
+      "ПРОФЛИСТ, ЛИСТ ПЛОСКИЙ",
+      "дерево/камень",
+      "ПРОФЛИСТ",
+      "ПРОФЛИСТ С8",
+      "ПРОФЛИСТ С10",
+      "ПРОФЛИСТ С12",
+      "ПРОФЛИСТ С16",
+      "ПРОФЛИСТ С20",
+      "ПРОФЛИСТ С21",
+      "ПРОФЛИСТ СН35",
+      "ПРОФЛИСТ СН44",
+      "ПРОФЛИСТ Н60",
+      "ПРОФЛИСТ Н75"
+    ],
     "path": "prices/kz/pl-trt-2026-02-6115d.yaml"
   },
   {
@@ -426,6 +746,15 @@
     "access": "free",
     "url": "https://trt.kz/wp-content/uploads/2026/03/sayding_almata_2026_2.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-trt-2026-02-7236d.md",
+    "groups": [
+      "САЙДИНГ",
+      "МЕТАЛЛОСАЙДИНГ",
+      "дерево/камень",
+      "ЭЛЬБРУС",
+      "КОРАБЕЛЬНАЯ ДОСКА",
+      "ЕВРОБРУС (гладкий/рифленый)"
+    ],
     "path": "prices/kz/pl-trt-2026-02-7236d.yaml"
   },
   {
@@ -439,6 +768,23 @@
     "access": "free",
     "url": "https://trt.kz/wp-content/uploads/2026/03/karaganda-astana_2026_2.pdf",
     "source_page": "https://trt.kz/prais/",
+    "summary": "prices/summaries/pl-trt-2026-02-a210b.md",
+    "groups": [
+      "МЕТАЛЛОЧЕРЕПИЦА",
+      "ДОБОРНЫЕ ЭЛЕМЕНТЫ КРОВЛИ",
+      "Планка J- профиль 10мм (для софита С-8)",
+      "Планка J- профиль 18мм (для софита Эльбрус)",
+      "Планка конек фигурный 280х280 (для профлиста Н35-75)",
+      "Планка торцевая 150х100 (для профлиста СН35-75)",
+      "Снегодержатель трубчатый NewLine 3м",
+      "Труба вентиляционная Viotto",
+      "Труба вентиляционная Viotto, для МЧ, d-110мм, утепленная",
+      "РОЗНИЦА",
+      "ПРОФЛИСТ, ЛИСТ ПЛОСКИЙ",
+      "ПРОФЛИСТ",
+      "ПРОФЛИСТ С8",
+      "ПРОФЛИСТ С10"
+    ],
     "path": "prices/kz/pl-trt-2026-02-a210b.yaml"
   },
   {
@@ -452,6 +798,23 @@
     "access": "free",
     "url": "https://trt.kz/wp-content/uploads/2025/08/prays-karaganda-astana_almaty_01.08.2025.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-trt-2025-08-01-b09cb.md",
+    "groups": [
+      "РОЗНИЦА",
+      "ПРОФЛИСТ, ЛИСТ ПЛОСКИЙ",
+      "ПРОФЛИСТ",
+      "ПРОФЛИСТ С8",
+      "ПРОФЛИСТ С10",
+      "ПРОФЛИСТ С12*",
+      "ПРОФЛИСТ С16",
+      "ПРОФЛИСТ С20",
+      "ПРОФЛИСТ С21",
+      "ПРОФЛИСТ СН35",
+      "ПРОФЛИСТ СН44",
+      "ПРОФЛИСТ Н60",
+      "ПРОФЛИСТ Н75",
+      "ЛИСТ ПЛОСКИЙ"
+    ],
     "path": "prices/kz/pl-trt-2025-08-01-b09cb.yaml"
   },
   {
@@ -465,6 +828,23 @@
     "access": "free",
     "url": "https://trt.kz/wp-content/uploads/2025/06/karaganda_almata_20.06.2025.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-trt-2025-06-20-10994.md",
+    "groups": [
+      "РОЗНИЦА",
+      "(дерево/камень)",
+      "ПРОФЛИСТ",
+      "ПРОФЛИСТ С8",
+      "ПРОФЛИСТ С10",
+      "ПРОФЛИСТ С12",
+      "ПРОФЛИСТ С16",
+      "ПРОФЛИСТ С20",
+      "ПРОФЛИСТ С21",
+      "ПРОФЛИСТ СН35",
+      "ПРОФЛИСТ СН44",
+      "ПРОФЛИСТ Н60",
+      "ПРОФЛИСТ Н75",
+      "ЛИСТ ПЛОСКИЙ"
+    ],
     "path": "prices/kz/pl-trt-2025-06-20-10994.yaml"
   },
   {
@@ -478,6 +858,23 @@
     "access": "free",
     "url": "https://fibrosiding.kz/wp-content/uploads/price-fasadnye-paneli_c.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-fibrosiding-2024-01-01-e4fb1.md",
+    "groups": [
+      "Фиброцементная плита КИРПИЧ КЛИНКЕРНЫЙ",
+      "цвет кирпича: коричневый, светло-серый, тёмно-серый, бежевый",
+      "Монтируется встык, сквозное крепление, на заклёпках\\саморезах",
+      "Фиброцементная плита КИРПИЧ КЛИНКЕРНЫЙ БАВАРСКАЯ КЛАДКА",
+      "оттенка кирпича!!!",
+      "Фиброцементная плита КИРПИЧ СТАНДАРТНЫЙ",
+      "Фиброцементная плита КИРПИЧ СТАНДАРТНЫЙ БАВАРСКАЯ КЛАДКА",
+      "Фиброцементная плита СЛАНЕЦ",
+      "Фиброцементная плита СЛАНЕЦ БАВАРСКАЯ КЛАДКА",
+      "Фиброцементная плита ДЕРЕВО",
+      "Фиброцементная плита ПЛИТНЯК",
+      "Фиброцементная плита ПЛИТНЯК БАВАРСКАЯ КЛАДКА",
+      "оттенка плитняка!!!",
+      "Фиброцементная плита СКАЛЬНЫЙ КАМЕНЬ"
+    ],
     "path": "prices/kz/pl-fibrosiding-2024-01-01-e4fb1.yaml"
   },
   {
@@ -491,6 +888,13 @@
     "access": "free",
     "url": "https://fibrosiding.kz/wp-content/uploads/price-fibrosaiding-gladkij_c.pdf",
     "source_page": "https://fibrosiding.kz/",
+    "summary": "prices/summaries/pl-fibrosiding-undated-1e35a.md",
+    "groups": [
+      "Фиброцементный сайдинг",
+      "SG017 Серый цемент",
+      "SG019 Кирпичный лофт",
+      "SG033 Солнечный кирпич"
+    ],
     "path": "prices/kz/pl-fibrosiding-undated-1e35a.yaml"
   },
   {
@@ -504,6 +908,15 @@
     "access": "free",
     "url": "https://fibrosiding.kz/wp-content/uploads/price-fibrosaiding-dvacveta_c.pdf",
     "source_page": "https://fibrosiding.kz/",
+    "summary": "prices/summaries/pl-fibrosiding-undated-b8480.md",
+    "groups": [
+      "Фиброцементный сайдинг",
+      "D006 Каменная река",
+      "Фиброцементный сайдинг D012",
+      "Фиброцементный сайдинг D013",
+      "Фиброцементный сайдинг D014",
+      "ПРИМЕРЫ С ДВУХЦВЕТНЫМ ФИБРОЦЕМЕНТНЫМ САЙДИНГОМ КЕДР"
+    ],
     "path": "prices/kz/pl-fibrosiding-undated-b8480.yaml"
   },
   {
@@ -517,6 +930,19 @@
     "access": "free",
     "url": "https://fibrosiding.kz/wp-content/uploads/price-fibrosaiding-odincvet_c.pdf",
     "source_page": "https://fibrosiding.kz/",
+    "summary": "prices/summaries/pl-fibrosiding-undated-2ebd1.md",
+    "groups": [
+      "Фиброцементный сайдинг",
+      "Фиброцементный сайдинг S014",
+      "Фиброцементный сайдинг S016",
+      "S017 Серый цемент",
+      "S019 Кирпичный лофт",
+      "S033 Солнечный кирпич",
+      "S050 Прохладный лес",
+      "S051 Тёмный лес",
+      "S052 Вечерний лес",
+      "S053 Серебрянский Камень"
+    ],
     "path": "prices/kz/pl-fibrosiding-undated-2ebd1.yaml"
   },
   {
@@ -530,6 +956,19 @@
     "access": "free",
     "url": "https://fibrosiding.kz/wp-content/uploads/price-paneli-gladkie.pdf",
     "source_page": "https://fibrosiding.kz/",
+    "summary": "prices/summaries/pl-fibrosiding-undated-f9a55.md",
+    "groups": [
+      "Фиброцементная плита гладкоокрашенная 1200*1570*8мм",
+      "Фиброцементная плита гладкоокрашенная 1200*1500*8мм",
+      "Фиброцементная плита гладкоокрашенная 1500*3000*8мм",
+      "Фиброцементная плита гладкоокрашенная 1200*3000*8мм",
+      "Фиброцементная плита гладкоокрашенная 1570*3600*8мм",
+      "Фиброцементная плита гладкоокрашенная 600*1200*8мм",
+      "Фиброцементная плита гладкоокрашенная 600*600*8мм",
+      "Фиброцементная плита гладкоокрашенная 1200*1570*6мм",
+      "ДОПОЛНИТЕЛЬНЫЕ УСЛУГИ",
+      "Изготавливаем плиты по Индивидуальным размерам."
+    ],
     "path": "prices/kz/pl-fibrosiding-undated-f9a55.yaml"
   },
   {
@@ -543,6 +982,17 @@
     "access": "free",
     "url": "https://stynergy.kz/upload/price/fasadnie_kasseti/fasad-system.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-stynergy-undated-e0c1e.md",
+    "groups": [
+      "Металлосайдинг",
+      "Фасадная панель",
+      "Начальная планка фасадной панели",
+      "КРОНШТЕЙНЫ",
+      "ПРОФИЛЬ НАПРАВЛЯЮЩИЙ",
+      "ЭЛЕМЕНТЫ ДЛЯ СИСТЕМЫ КАРКАСА",
+      "ФАСАДНЫЕ СИСТЕМЫ",
+      "ДОБОРНЫЕ ЭЛЕМЕНТЫ К ФАСАДНЫМ СИСТЕМАМ"
+    ],
     "path": "prices/kz/pl-stynergy-undated-e0c1e.yaml"
   },
   {
@@ -556,6 +1006,15 @@
     "access": "free",
     "url": "https://stynergy.kz/upload/price/krovlya/profnastil.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-stynergy-undated-cd442.md",
+    "groups": [
+      "темное дерево, рв.камень и др.)",
+      "ЛИСТ ГЛАДКИЙ",
+      "УСЛУГИ ПО ПЕРЕРАБОТКЕ ДАВАЛЬЧЕСКОГО СЫРЬЯ",
+      "ДОБОРНЫЕ ЭЛЕМЕНТЫ",
+      "РОЗНИЧНЫЙ ПРАЙС-ЛИСТ",
+      "Прокат профнастила"
+    ],
     "path": "prices/kz/pl-stynergy-undated-cd442.yaml"
   },
   {
@@ -569,6 +1028,19 @@
     "access": "free",
     "url": "https://stynergy.kz/upload/price/fasadnie_kasseti/10.%20%D0%A4%D0%B0%D1%81%D0%B0%D0%B4%D0%BD%D1%8B%D0%B5%20%D0%BA%D0%B0%D1%81%D1%81%D0%B5%D1%82%D1%8B%20%D0%BF%D1%80%D0%B0%D0%B9%D1%81.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-stynergy-undated-7b0af.md",
+    "groups": [
+      "При покраске в",
+      "***Диапазоны размеров Фасадных кассет",
+      "Фасадная кассета закрытого типа",
+      "ФАСАДНЫЕ КАССЕТЫ **",
+      "Фасадная кассета открытого типа",
+      "СОПУТСТВУЮЩИЕ ТОВАРЫ К ФАСАДНЫМ КАССЕТАМ",
+      "Линеарная панель Line panel (с закрытыми торцами, руст 20 мм).",
+      "Линеарная панель Line panel (с закрытыми торцами, без руста).",
+      "Фасадная кассета 3D (трапециевидная типа А и B)",
+      "ЛИНЕАРНЫЕ ПАНЕЛИ *"
+    ],
     "path": "prices/kz/pl-stynergy-undated-7b0af.yaml"
   },
   {
@@ -582,6 +1054,10 @@
     "access": "free",
     "url": "https://kustanay.kz/files/elfinder/smart%20grupp/Smart_Group_Proflist.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-smart-group-undated-0f4f2.md",
+    "groups": [
+      "Мы производим профлист по размерам Заказчика марок С 8, НС 21, Н 30."
+    ],
     "path": "prices/kz/pl-smart-group-undated-0f4f2.yaml"
   },
   {
@@ -595,6 +1071,23 @@
     "access": "free",
     "url": "https://krovelnycenter.kz/wp-content/uploads/2026/11/astana1_prajs-list_-krovelnyj-czentr.pdf",
     "source_page": "https://krovelnycenter.kz/documents/",
+    "summary": "prices/summaries/pl-krovelnyy-tsentr-undated-51026.md",
+    "groups": [
+      "РАССРОЧКА",
+      "КАЧЕСТВО",
+      "СКИДКИ И БОНУСЫ",
+      "АССОРТИМЕНТ",
+      "ТОЧНОСТЬ",
+      "товаров для кровли и фасада",
+      "БЕСПЛАТНО",
+      "металлочерепица",
+      "металлосайдинг",
+      "доборные элементы",
+      "Фасадная плитка HAUBERK. Доборные элементы",
+      "Гибкая черепица SHINGLAS и комплектующие. ТЕХНОНИКОЛЬ",
+      "Вентиляция и проходные элементы для кровли KROVENT",
+      "Фасадные материалы и доборные элементы фасадной системы из металла"
+    ],
     "path": "prices/kz/pl-krovelnyy-tsentr-undated-51026.yaml"
   },
   {
@@ -608,6 +1101,23 @@
     "access": "free",
     "url": "https://krovelnycenter.kz/wp-content/uploads/2026/11/karaganda1_prajs-list_-krovelnyj-czentr.pdf",
     "source_page": "https://krovelnycenter.kz/documents/",
+    "summary": "prices/summaries/pl-krovelnyy-tsentr-undated-1fad7.md",
+    "groups": [
+      "РАССРОЧКА",
+      "КАЧЕСТВО",
+      "СКИДКИ И БОНУСЫ",
+      "АССОРТИМЕНТ",
+      "ТОЧНОСТЬ",
+      "товаров для кровли и фасада",
+      "БЕСПЛАТНО",
+      "металлочерепица",
+      "металлосайдинг",
+      "доборные элементы",
+      "Линеарные панели и Фасадные кассеты",
+      "Фасадные панели / Альта-Декор",
+      "КАZBM - КАZAKHSTAN BUILDING MIXTURES",
+      "Трехслойные сэндвич-панели"
+    ],
     "path": "prices/kz/pl-krovelnyy-tsentr-undated-1fad7.yaml"
   },
   {
@@ -621,6 +1131,23 @@
     "access": "free",
     "url": "https://krovelnycenter.kz/wp-content/uploads/2026/11/pavlodar1_prajs-list_-krovelnyj-czentr.pdf",
     "source_page": "https://krovelnycenter.kz/documents/",
+    "summary": "prices/summaries/pl-krovelnyy-tsentr-undated-4e604.md",
+    "groups": [
+      "РАССРОЧКА",
+      "КАЧЕСТВО",
+      "СКИДКИ И БОНУСЫ",
+      "АССОРТИМЕНТ",
+      "ТОЧНОСТЬ",
+      "товаров для кровли и фасада",
+      "БЕСПЛАТНО",
+      "металлочерепица",
+      "металлосайдинг",
+      "доборные элементы",
+      "Линеарные панели и Фасадные кассеты",
+      "Фасадные панели / Альта-Декор",
+      "КАZBM - КАZAKHSTAN BUILDING MIXTURES",
+      "Трехслойные сэндвич-панели"
+    ],
     "path": "prices/kz/pl-krovelnyy-tsentr-undated-4e604.yaml"
   },
   {
@@ -634,6 +1161,23 @@
     "access": "free",
     "url": "https://krovelnycenter.kz/wp-content/uploads/2026/11/ust-kamenogorsk_semej1_prajs-list_krovelnyj-czentr.pdf",
     "source_page": "https://krovelnycenter.kz/documents/",
+    "summary": "prices/summaries/pl-krovelnyy-tsentr-undated-d2d71.md",
+    "groups": [
+      "РАССРОЧКА",
+      "КАЧЕСТВО",
+      "СКИДКИ И БОНУСЫ",
+      "АССОРТИМЕНТ",
+      "ТОЧНОСТЬ",
+      "товаров для кровли и фасада",
+      "БЕСПЛАТНО",
+      "металлочерепица",
+      "металлосайдинг",
+      "доборные элементы",
+      "Фасадная плитка HAUBERK. Доборные элементы",
+      "Гибкая черепица SHINGLAS и комплектующие. ТЕХНОНИКОЛЬ",
+      "Вентиляция и проходные элементы для кровли KROVENT",
+      "Фасадные материалы и доборные элементы фасадной системы из металла"
+    ],
     "path": "prices/kz/pl-krovelnyy-tsentr-undated-d2d71.yaml"
   },
   {
@@ -647,6 +1191,10 @@
     "access": "free",
     "url": "https://www.utpk.kz/prices/new/%D0%92%D0%BE%D0%B4%D0%BE%D1%81%D1%82%D0%BE%D1%87%D0%BA%D0%B0%20%D0%94%D0%95%D0%9A%D0%95%20%D0%A1%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%20%D0%B8%20GRAND%20LINE.pdf",
     "source_page": "https://www.utpk.kz/ru/price-list",
+    "summary": "prices/summaries/pl-utpk-undated-cc458.md",
+    "groups": [
+      "Труба водосточная"
+    ],
     "path": "prices/kz/pl-utpk-undated-cc458.yaml"
   },
   {
@@ -660,6 +1208,20 @@
     "access": "free",
     "url": "https://www.utpk.kz/prices/new/%D0%94%D0%BE%D0%B1%D0%BE%D1%80%D0%BD%D1%8B%D0%B5%20%D1%8D%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82%D1%8B.pdf",
     "source_page": "https://www.utpk.kz/ru/price-list",
+    "summary": "prices/summaries/pl-utpk-undated-447e5.md",
+    "groups": [
+      "ҚОСЫМША ЭЛЕМЕНТТЕР",
+      "Сайдингке",
+      "профиль",
+      "профиль 5×5 боялған",
+      "профиль 5×5",
+      "Доборные элементы",
+      "сайдинг",
+      "G- профиль",
+      "сайдинга",
+      "Уголок наружный 5×5",
+      "Уголок внутренний 5×5"
+    ],
     "path": "prices/kz/pl-utpk-undated-447e5.yaml"
   },
   {
@@ -673,6 +1235,14 @@
     "access": "free",
     "url": "https://www.utpk.kz/prices/new/%D0%9F%D1%80%D0%B0%D0%B9%D1%81%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%82%D1%83%D1%8E%D1%89%D0%B8%D1%85%20%D0%B4%D0%BB%D1%8F%20%D0%BA%D1%80%D0%BE%D0%B2%D0%BB%D0%B8%20Grand%20Line%20.pdf",
     "source_page": "https://www.utpk.kz/ru/price-list",
+    "summary": "prices/summaries/pl-utpk-undated-7e0c3.md",
+    "groups": [
+      "Элементы кровли Grand Line",
+      "Снегозадержатель трубчатый универсальный",
+      "Материал изоляционный Оптима С 70м2",
+      "Выход вентиляции Krovent Pipe-VT 125 is",
+      "Очиститель монтажной пены"
+    ],
     "path": "prices/kz/pl-utpk-undated-7e0c3.yaml"
   },
   {
@@ -686,6 +1256,10 @@
     "access": "free",
     "url": "https://www.utpk.kz/prices/new/%D0%9F%D1%80%D0%B0%D0%B9%D1%81%20%D0%BD%D0%B0%20%D1%82%D1%80%D1%83%D0%B1%D1%8B%20%D0%92%D0%BE%D0%B4%D0%B0%20%D0%BE%D1%82%20710%20%D0%B4%D0%BE%201600.pdf",
     "source_page": "https://www.utpk.kz/ru/price-list",
+    "summary": "prices/summaries/pl-utpk-undated-6e717.md",
+    "groups": [
+      "Водопроводные и газовые трубы полиэтиленовые"
+    ],
     "path": "prices/kz/pl-utpk-undated-6e717.yaml"
   },
   {
@@ -699,6 +1273,10 @@
     "access": "free",
     "url": "https://www.utpk.kz/prices/new/%D0%9F%D1%80%D0%B0%D0%B9%D1%81%20%D1%82%D1%80%D1%83%D0%B1%D1%8B%20%D0%B2%D0%BE%D0%B4%D0%B0%20%D0%BE%D1%82%2020%20%D0%B4%D0%BE%20630.pdf",
     "source_page": "https://www.utpk.kz/ru/price-list",
+    "summary": "prices/summaries/pl-utpk-undated-a6be1.md",
+    "groups": [
+      "Водопроводные трубы полиэтиленовые ПЭ100 (ГОСТ – 18599 – 2001)"
+    ],
     "path": "prices/kz/pl-utpk-undated-a6be1.yaml"
   },
   {
@@ -712,6 +1290,10 @@
     "access": "free",
     "url": "https://www.utpk.kz/prices/new/%D0%9F%D1%80%D0%B0%D0%B9%D1%81%20%D1%82%D1%80%D1%83%D0%B1%D1%8B%20%D0%B3%D0%B0%D0%B7%20%D0%BE%D1%82%2032%20%D0%B4%D0%BE%20630.pdf",
     "source_page": "https://www.utpk.kz/ru/price-list",
+    "summary": "prices/summaries/pl-utpk-undated-76f66.md",
+    "groups": [
+      "Газовые трубы полиэтиленовые ПЭ100 СТ РК ISO 4437-2-2014 / ГОСТ Р 58121.2 / СТ РК ГОСТ Р 50838-2011"
+    ],
     "path": "prices/kz/pl-utpk-undated-76f66.yaml"
   },
   {
@@ -725,6 +1307,15 @@
     "access": "free",
     "url": "https://www.utpk.kz/ru/price-list",
     "source_page": null,
+    "summary": "prices/summaries/pl-utpk-html-d6817.md",
+    "groups": [
+      "Трубы полиэтиленовые",
+      "Кровля",
+      "Забор и фасад",
+      "Доборные элементы",
+      "Профлист, металлочерепица и евроштакетник",
+      "Сайдинг и профиля"
+    ],
     "path": "prices/kz/pl-utpk-html-d6817.yaml"
   },
   {
@@ -738,6 +1329,23 @@
     "access": "free",
     "url": "https://www.utpk.kz/prices/new/%D0%9F%D1%80%D0%BE%D1%84%D0%BB%D0%B8%D1%81%D1%82,%20%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D1%87%D0%B5%D1%80%D0%B5%D0%BF%D0%B8%D1%86%D0%B0%20%D0%B8%20%D0%B5%D0%B2%D1%80%D0%BE%D1%88%D1%82%D0%B0%D0%BA%D0%B5%D1%82%D0%BD%D0%B8%D0%BA.pdf",
     "source_page": "https://www.utpk.kz/ru/price-list",
+    "summary": "prices/summaries/pl-utpk-undated-918ca.md",
+    "groups": [
+      "Профиль",
+      "Металочерепица",
+      "Геркулес",
+      "Профлист С-8",
+      "Профлист СС-8",
+      "(Профлист СС8",
+      "Профлист СС-10",
+      "Профлист С-25",
+      "Профлист С-21",
+      "Профлист Н-44",
+      "Профильдің суреті мен",
+      "Профильді",
+      "(СС8 профильді",
+      "табағы «сайдинг"
+    ],
     "path": "prices/kz/pl-utpk-undated-918ca.yaml"
   },
   {
@@ -751,6 +1359,19 @@
     "access": "free",
     "url": "https://www.utpk.kz/prices/new/%D0%A1%D0%B0%D0%B9%D0%B4%D0%B8%D0%BD%D0%B3%20%D0%B8%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F.pdf",
     "source_page": "https://www.utpk.kz/ru/price-list",
+    "summary": "prices/summaries/pl-utpk-undated-19080.md",
+    "groups": [
+      "Сайдинг",
+      "Евробрус",
+      "доска",
+      "Профиль потолочный",
+      "Профиль",
+      "Саморезы",
+      "Саморез",
+      "Төбелік профиль",
+      "Профильге",
+      "Саморездер"
+    ],
     "path": "prices/kz/pl-utpk-undated-19080.yaml"
   },
   {
@@ -764,6 +1385,10 @@
     "access": "free",
     "url": "https://titan.com.kz/f/prajs-list_na_dostavku_metalloprokata.pdf",
     "source_page": "https://titan.com.kz/prajs-list",
+    "summary": "prices/summaries/pl-titan-undated-e2619.md",
+    "groups": [
+      "г.Усть-Каменогорск, ул.Путевая 2"
+    ],
     "path": "prices/kz/pl-titan-undated-e2619.yaml"
   },
   {
@@ -777,6 +1402,23 @@
     "access": "free",
     "url": "https://iron-group.kz/uploads/public/price/price-list-e70cf3ee280d77dedeaa9388cb5cf6fd.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-iron-group-2026-e140e.md",
+    "groups": [
+      "Труба Ø15",
+      "Труба Ø20",
+      "Труба Ø25",
+      "Труба Ø32",
+      "Труба Ø40",
+      "Труба Ø57",
+      "Труба Ø76",
+      "Труба Ø89",
+      "Труба Ø108",
+      "Труба Ø133",
+      "Труба Ø159",
+      "Труба Ø219",
+      "Труба Ø273",
+      "Труба Ø325"
+    ],
     "path": "prices/kz/pl-iron-group-2026-e140e.yaml"
   },
   {
@@ -790,6 +1432,23 @@
     "access": "free",
     "url": "https://trast.kz/sites/default/files/prays_2026-16-10.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-too-trast-karaganda-2026-9ab15.md",
+    "groups": [
+      "Металлопрокат отпускается в тоннах из расчета целых хлыстов.",
+      "Трубный прокат отпускается в метрах из расчета целых хлыстов.",
+      "Уголок 25*25/3",
+      "Уголок 32*32/3",
+      "Уголок 40*40/3",
+      "Уголок 50*50/4",
+      "Уголок 50*50/5",
+      "Уголок 63*63/5",
+      "Уголок 75*75/5",
+      "Швеллер №10У",
+      "Швеллер №12У",
+      "Швеллер №14У",
+      "Швеллер №16У",
+      "Арматура А III 500 ф8"
+    ],
     "path": "prices/kz/pl-too-trast-karaganda-2026-9ab15.yaml"
   },
   {
@@ -803,6 +1462,23 @@
     "access": "free",
     "url": "https://metall-service.kz/system/storage/download/%20%D0%90%D0%9A%D0%A2%D0%90%D0%A3%2002.12.2026.pdf",
     "source_page": "https://metall-service.kz/",
+    "summary": "prices/summaries/pl-metall-service.kz-2026-12-02-0365a.md",
+    "groups": [
+      "ДСТУ / ГОСТ",
+      "Үлесті",
+      "ШЕҢБЕР * КРУГ",
+      "АРМАТУРА АIII / А400С / А500С",
+      "ОРАМ ҚАЛЫПТАЛҒАН * КАТАНКА В БУХТАХ",
+      "ҚҰРЫШТАН ЖАСАЛҒАН СҮГАЗӨТКІЗГІШ ҚҰБЫРЛАРЫ * ТРУБЫ СТАЛЬНЫЕ ВОДОГАЗОПРОВОДНЫЕ",
+      "ҚҰРЫШТАН ЖАСАЛҒАН ПРОФИЛЬДІ ҚҰБЫРЛАР * ТРУБЫ СТАЛЬНЫЕ ПРОФИЛЬНЫЕ",
+      "ҚҰРЫШТАН ЖАСАЛҒАН ЭЛЕКТРМЕН ПІСІРІЛГЕН ҚҰБЫРЛАР * ТРУБЫ СТАЛЬНЫЕ ЭЛЕКТРОСВАРНЫЕ",
+      "ҚҰРЫШТАН ЖАСАЛҒАН ЖАПСАРСЫЗ ҚҰБЫРЛАР * ТРУБЫ СТАЛЬНЫЕ БЕСШОВНЫЕ",
+      "ҚҰРЫШТАН ЖАСАЛҒАН МЫРЫШПЕН ҚАПТАЛҒАН ҚҰБЫРЛАР * ТРУБЫ СТАЛЬНЫЕ ОЦИНКОВАННЫЕ",
+      "ЫСТЫҚТАЙ СОҒЫЛҒАН * ЛИСТ ГОРЯЧЕКАТАННЫЙ",
+      "СУЫҚТАЙ СОҒЫЛГАН ТАБАҚ * ЛИСТ ХОЛОДНОКАТАННЫЙ",
+      "БҰРЫШ * УГОЛОК",
+      "ЫСТЫҚТАЙ СОҒЫЛҒАН БҰДЫРЛЫ ТАБАҚ * ЛИСТ ГОРЯЧЕКАТАННЫЙ РИФЛЕННЫЙ"
+    ],
     "path": "prices/kz/pl-metall-service.kz-2026-12-02-0365a.yaml"
   },
   {
@@ -816,6 +1492,23 @@
     "access": "free",
     "url": "https://metall-service.kz/system/storage/download/%20%D0%90%D0%9A%D0%A2%D0%9E%D0%91%D0%95%2002.12.2026.pdf",
     "source_page": "https://metall-service.kz/",
+    "summary": "prices/summaries/pl-metall-service.kz-2026-12-02-d243a.md",
+    "groups": [
+      "ДСТУ / ГОСТ",
+      "Үлесті",
+      "АРМАТУРА АIII / А400С / А500С",
+      "ҚҰРЫШТАН ЖАСАЛҒАН СҮГАЗӨТКІЗГІШ ҚҰБЫРЛАРЫ * ТРУБЫ СТАЛЬНЫЕ ВОДОГАЗОПРОВОДНЫЕ",
+      "ОРАМ ҚАЛЫПТАЛҒАН * КАТАНКА В БУХТАХ",
+      "ШЕҢБЕР * КРУГ",
+      "ҚҰРЫШТАН ЖАСАЛҒАН ЭЛЕКТРМЕН ПІСІРІЛГЕН ҚҰБЫРЛАР * ТРУБЫ СТАЛЬНЫЕ ЭЛЕКТРОСВАРНЫЕ",
+      "ҚҰРЫШТАН ЖАСАЛҒАН ПРОФИЛЬДІ ҚҰБЫРЛАР * ТРУБЫ СТАЛЬНЫЕ ПРОФИЛЬНЫЕ",
+      "СУЫҚТАЙ СОҒЫЛГАН ТАБАҚ * ЛИСТ ХОЛОДНОКАТАННЫЙ",
+      "ҚҰРЫШТАН ЖАСАЛҒАН МЫРЫШПЕН ҚАПТАЛҒАН ҚҰБЫРЛАР * ТРУБЫ СТАЛЬНЫЕ ОЦИНКОВАННЫЕ",
+      "ЫСТЫҚТАЙ СОҒЫЛҒАН * ЛИСТ ГОРЯЧЕКАТАННЫЙ",
+      "БҰРЫШ * УГОЛОК",
+      "ЫСТЫҚТАЙ СОҒЫЛҒАН БҰДЫРЛЫ ТАБАҚ * ЛИСТ ГОРЯЧЕКАТАННЫЙ РИФЛЕННЫЙ",
+      "ЕЛЕНГЕН ТАРТЫЛҒАН ТАБАҚ * ЛИСТ ПВЛ"
+    ],
     "path": "prices/kz/pl-metall-service.kz-2026-12-02-d243a.yaml"
   },
   {
@@ -829,6 +1522,23 @@
     "access": "free",
     "url": "https://metall-service.kz/system/storage/download/%20%D0%90%D0%A2%D0%AB%D0%A0%D0%90%D0%A3%2002.12.2026.pdf",
     "source_page": "https://metall-service.kz/",
+    "summary": "prices/summaries/pl-metall-service.kz-2026-12-02-8ffed.md",
+    "groups": [
+      "ДСТУ / ГОСТ",
+      "Үлесті",
+      "АРМАТУРА АIII / А400С / А500С / 25Г2С * REINFORCEMENT",
+      "ОРАМ ҚАЛЫПТАЛҒАН * КАТАНКА В БУХТАХ * CIRCLE IN THE BAYS",
+      "ҚҰРЫШТАН ЖАСАЛҒАН СҮГАЗӨТКІЗГІШ ҚҰБЫРЛАРЫ * ТРУБЫ СТАЛЬНЫЕ ВОДОГАЗОПРОВОДНЫЕ *",
+      "PIPES STEEL WATER PIPELINE",
+      "ШЕҢБЕР * КРУГ * CIRCLE",
+      "ҚҰРЫШТАН ЖАСАЛҒАН ПРОФИЛЬДІ ҚҰБЫРЛАР * ТРУБЫ СТАЛЬНЫЕ ПРОФИЛЬНЫЕ * PIPES",
+      "STEEL PROFILE",
+      "ҚҰРЫШТАН ЖАСАЛҒАН ЭЛЕКТРМЕН ПІСІРІЛГЕН ҚҰБЫРЛАР * ТРУБЫ СТАЛЬНЫЕ ЭЛЕКТРОСВАРНЫЕ *",
+      "PIPES STEEL ELECTRIC",
+      "ЫСТЫҚТАЙ СОҒЫЛҒАН * ЛИСТ ГОРЯЧЕКАТАННЫЙ * HOT SHEET",
+      "СУЫҚТАЙ СОҒЫЛГАН ТАБАҚ * ЛИСТ ХОЛОДНОКАТАННЫЙ * SHEET METAL",
+      "ЕЛЕНГЕН ТАРТЫЛҒАН ТАБАҚ * ЛИСТ ПВЛ * THE SHEET OF EXPANDED METAL"
+    ],
     "path": "prices/kz/pl-metall-service.kz-2026-12-02-8ffed.yaml"
   },
   {
@@ -842,6 +1552,23 @@
     "access": "free",
     "url": "https://metall-service.kz/system/storage/download/%20%D0%9A%D0%9E%D0%A1%D0%A2%D0%90%D0%9D%D0%90%D0%99%20%2002.12.2026.pdf",
     "source_page": "https://metall-service.kz/",
+    "summary": "prices/summaries/pl-metall-service.kz-2026-12-02-2561d.md",
+    "groups": [
+      "ДСТУ / ГОСТ",
+      "Үлесті",
+      "АРМАТУРА АIII / А400С / А500С",
+      "ОРАМ ҚАЛЫПТАЛҒАН * КАТАНКА В БУХТАХ",
+      "ШЕҢБЕР * КРУГ",
+      "ҚҰРЫШТАН ЖАСАЛҒАН СҮГАЗӨТКІЗГІШ ҚҰБЫРЛАРЫ * ТРУБЫ СТАЛЬНЫЕ ВОДОГАЗОПРОВОДН",
+      "ҚҰРЫШТАН ЖАСАЛҒАН ЭЛЕКТРМЕН ПІСІРІЛГЕН ҚҰБЫРЛАР * ТРУБЫ СТАЛЬНЫЕ ЭЛЕКТРОСВАРНЫ",
+      "ҚҰРЫШТАН ЖАСАЛҒАН ПРОФИЛЬДІ ҚҰБЫРЛАР * ТРУБЫ СТАЛЬНЫЕ ПРОФИЛЬНЫЕ",
+      "СУЫҚТАЙ СОҒЫЛГАН ТАБАҚ * ЛИСТ ХОЛОДНОКАТАННЫЙ",
+      "ЫСТЫҚТАЙ СОҒЫЛҒАН * ЛИСТ ГОРЯЧЕКАТАННЫЙ",
+      "ЫСТЫҚТАЙ СОҒЫЛҒАН БҰДЫРЛЫ ТАБАҚ * ЛИСТ ГОРЯЧЕКАТАННЫЙ РИФЛЕННЫЙ",
+      "ЕЛЕНГЕН ТАРТЫЛҒАН ТАБАҚ * ЛИСТ ПВЛ",
+      "БҰРЫШ * УГОЛОК",
+      "ШВЕЛЛЕР"
+    ],
     "path": "prices/kz/pl-metall-service.kz-2026-12-02-2561d.yaml"
   },
   {
@@ -855,6 +1582,23 @@
     "access": "free",
     "url": "https://metall-service.kz/system/storage/download/%20%D0%9A%D0%AB%D0%97%D0%AB%D0%9B%D0%9E%D0%A0%D0%94%D0%90%2002.12.2026.pdf",
     "source_page": "https://metall-service.kz/",
+    "summary": "prices/summaries/pl-metall-service.kz-2026-12-02-7717a.md",
+    "groups": [
+      "Үлесті",
+      "АРМАТУРА АIII / А400С / А500С",
+      "ОРАМ ҚАЛЫПТАЛҒАН * КАТАНКА В БУХТАХ",
+      "ШЕҢБЕР * КРУГ",
+      "ҚҰРЫШТАН ЖАСАЛҒАН СҮГАЗӨТКІЗГІШ ҚҰБЫРЛАРЫ * ТРУБЫ СТАЛЬНЫЕ ВОДОГАЗОПРОВОДНЫЕ",
+      "ҚҰРЫШТАН ЖАСАЛҒАН ПРОФИЛЬДІ ҚҰБЫРЛАР * ТРУБЫ СТАЛЬНЫЕ ПРОФИЛЬНЫЕ",
+      "ҚҰРЫШТАН ЖАСАЛҒАН ЭЛЕКТРМЕН ПІСІРІЛГЕН ҚҰБЫРЛАР * ТРУБЫ СТАЛЬНЫЕ ЭЛЕКТРОСВАРНЫЕ",
+      "СУЫҚТАЙ СОҒЫЛГАН ТАБАҚ * ЛИСТ ХОЛОДНОКАТАННЫЙ",
+      "ЫСТЫҚТАЙ СОҒЫЛҒАН * ЛИСТ ГОРЯЧЕКАТАННЫЙ",
+      "БҰРЫШ * УГОЛОК",
+      "ШВЕЛЛЕР",
+      "ЫСТЫҚТАЙ СОҒЫЛҒАН БҰДЫРЛЫ ТАБАҚ * ЛИСТ ГОРЯЧЕКАТАННЫЙ РИФЛЕННЫЙ",
+      "ЕЛЕНГЕН ТАРТЫЛҒАН ТАБАҚ * ЛИСТ ПВЛ",
+      "* Принимаем заказы на поставку металлопроката любых видов и объемов в минимальные сроки."
+    ],
     "path": "prices/kz/pl-metall-service.kz-2026-12-02-7717a.yaml"
   },
   {
@@ -868,6 +1612,23 @@
     "access": "free",
     "url": "https://metall-service.kz/system/storage/download/%20%D0%A3%D0%A0%D0%90%D0%9B%D0%AC%D0%A1%D0%9A%2002.12.2026.pdf",
     "source_page": "https://metall-service.kz/",
+    "summary": "prices/summaries/pl-metall-service.kz-2026-12-02-bf64f.md",
+    "groups": [
+      "ГОСТ, ТУ",
+      "Үлесті",
+      "АРМАТУРА АIII / А400С / А500С",
+      "ШЕҢБЕР * КРУГ",
+      "ОРАМ ҚАЛЫПТАЛҒАН * КАТАНКА В БУХТАХ",
+      "ҚҰРЫШТАН ЖАСАЛҒАН СҮГАЗӨТКІЗГІШ ҚҰБЫРЛАРЫ * ТРУБЫ СТАЛЬНЫЕ ВОДОГАЗОПРОВОДНЫЕ",
+      "ҚҰРЫШТАН ЖАСАЛҒАН ЭЛЕКТРМЕН ПІСІРІЛГЕН ҚҰБЫРЛАР * ТРУБЫ СТАЛЬНЫЕ ЭЛЕКТРОСВАРНЫЕ",
+      "ҚҰРЫШТАН ЖАСАЛҒАН ПРОФИЛЬДІ ҚҰБЫРЛАР * ТРУБЫ СТАЛЬНЫЕ ПРОФИЛЬНЫЕ",
+      "БҰРЫШ * УГОЛОК",
+      "ҚҰРЫШТАН ЖАСАЛҒАН МЫРЫШПЕН ҚАПТАЛҒАН ҚҰБЫРЛАР * ТРУБЫ СТАЛЬНЫЕ ОЦИНКОВАННЫЕ",
+      "ЫСТЫҚТАЙ СОҒЫЛҒАН * ЛИСТ ГОРЯЧЕКАТАННЫЙ",
+      "СУЫҚТАЙ СОҒЫЛГАН ТАБАҚ * ЛИСТ ХОЛОДНОКАТАННЫЙ",
+      "ЕЛЕНГЕН ТАРТЫЛҒАН ТАБАҚ * ЛИСТ ПВЛ",
+      "ҚОСТАВР АРҚАЛЫГЫ * БАЛКА ДВУТАВРОВАЯ"
+    ],
     "path": "prices/kz/pl-metall-service.kz-2026-12-02-bf64f.yaml"
   },
   {
@@ -881,6 +1642,23 @@
     "access": "free",
     "url": "https://sda.kz/assets/files/301126_astana.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-sda-2026-11-30-2e8b2.md",
+    "groups": [
+      "Арматура АIII (А500С)",
+      "Арматура АIII (А400) / ст. 35ГС",
+      "Арматура АIII (А500)",
+      "Катанка",
+      "Арматура АI (А240)",
+      "Проволока ОК ГОСТ 3282-74",
+      "Проволока оцинкованная ОК",
+      "Балка М",
+      "Балка К1 / К2",
+      "Балка Б1/ Б2",
+      "Проволока Вр-1",
+      "Балка Ш1 / Ш2",
+      "Швеллер",
+      "Швеллер , ст.3 сп/пс"
+    ],
     "path": "prices/kz/pl-sda-2026-11-30-2e8b2.yaml"
   },
   {
@@ -894,6 +1672,23 @@
     "access": "free",
     "url": "https://almaty.sda.kz/assets/files/301126_amaty.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-sda-2026-11-30-f5408.md",
+    "groups": [
+      "Проволока ОК ГОСТ 3282-74",
+      "Проволока оцинкованная",
+      "Проволока оцинкованная ОК",
+      "(Арматурный склад)",
+      "Арматура АIII (А500С)",
+      "Катанка",
+      "Арматура АI (А240)",
+      "Арматура АIII (А500)",
+      "Арматура АIII (А400) / ст25Г2С",
+      "Арматура АIII (А400) / ст. 35ГС",
+      "Уголок равнополочный",
+      "Балка М",
+      "Балка Б1/ Б2",
+      "Балка К1 / К2"
+    ],
     "path": "prices/kz/pl-sda-2026-11-30-f5408.yaml"
   },
   {
@@ -907,6 +1702,22 @@
     "access": "free",
     "url": "http://aa01.kz/wp-content/uploads/2026/11/prajs-almaty-09.11.2026.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-aa01-2026-11-09-80b55.md",
+    "groups": [
+      "Труба 150 (3метра)",
+      "ТРУБЫ АСБЕСТОЦЕМЕНТНЫЕ ХРИЗОТИЛЦЕМЕНТНЫЕ ГОСТ 31416-2009 ГОСТ 1839-80",
+      "Напорные трубы ВТ типа САМ-9 с",
+      "кольцами ГОСТ 539-80 для",
+      "Безнапорные трубы с муфтами БНМ",
+      "Труба ЧК ø50 (2 метра)",
+      "Труба ВЧШГ ø100 (6 метров)",
+      "Труба ВЧШГ ø250 (6 метров)",
+      "Труба ВЧШГ ø150 (6 метров)",
+      "Труба ЧК ø100 (2 метра)",
+      "Труба ЧК ø150 ( 2метра)",
+      "Труба ВЧШГ ø300 (6 метров)",
+      "Труба ВЧШГ ø200 (6 метров)"
+    ],
     "path": "prices/kz/pl-aa01-2026-11-09-80b55.yaml"
   },
   {
@@ -920,6 +1731,23 @@
     "access": "free",
     "url": "https://kaztemirkontrakt.kz/fileadmin/user_upload/prices/aktau.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-kaztemirkontrakt-2026-10-30-2f785.md",
+    "groups": [
+      "ГОСТ, ТУ",
+      "Полоса (прокат стальной полосовой горячекатаный )",
+      "Квадрат (прокат стальной квадратного сечения )",
+      "Уголок (прокат стальной угловой равнополочный)",
+      "Швеллер (прокат стальной гнутый равнополочный горячекатаный)",
+      "Проволока вязальная",
+      "Проволока ВР-1",
+      "Катанка класс А1",
+      "Круг(прокат стальной - круглого сечения) класс А1",
+      "Труба бесшовная",
+      "Труба обсадная",
+      "Труба обсадная для газовых месторождений API 5CT, BC, PCL-4",
+      "Труба ВГП (водогазопроводная)",
+      "Лист горячекатаный (прокат стальной листовой)"
+    ],
     "path": "prices/kz/pl-kaztemirkontrakt-2026-10-30-2f785.yaml"
   },
   {
@@ -933,6 +1761,23 @@
     "access": "free",
     "url": "https://trast.kz/sites/default/files/prays_2026-06-11_0.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-too-trast-karaganda-2026-06-11-b0f44.md",
+    "groups": [
+      "Металлопрокат отпускается в тоннах из расчета целых хлыстов.",
+      "Трубный прокат отпускается в метрах из расчета целых хлыстов.",
+      "Уголок 25*25/3",
+      "Уголок 32*32/4",
+      "Уголок 40*40/4",
+      "Уголок 45*45/4",
+      "Уголок 50*50/4",
+      "Уголок 63*63/5",
+      "Уголок 75*75/5",
+      "Швеллер №10У",
+      "Швеллер №12У",
+      "Швеллер №14У",
+      "Швеллер №16У",
+      "Арматура А III 500 ф8"
+    ],
     "path": "prices/kz/pl-too-trast-karaganda-2026-06-11-b0f44.yaml"
   },
   {
@@ -946,6 +1791,23 @@
     "access": "free",
     "url": "https://trast.kz/sites/default/files/prays_2026-04-17.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-too-trast-karaganda-2026-04-17-b03b0.md",
+    "groups": [
+      "Металлопрокат отпускается в тоннах из расчета целых хлыстов.",
+      "Трубный прокат отпускается в метрах из расчета целых хлыстов.",
+      "Уголок 25*25/3",
+      "Уголок 32*32/4",
+      "Уголок 40*40/4",
+      "Уголок 40*40/4 немерка",
+      "Уголок 45*45/4",
+      "Уголок 50*50/4 (немерка 1,5м)",
+      "Уголок 50*50/4",
+      "Уголок 63*63/5",
+      "Уголок 75*75/5",
+      "Уголок 90*90/7",
+      "Швеллер №10У",
+      "Швеллер №12У"
+    ],
     "path": "prices/kz/pl-too-trast-karaganda-2026-04-17-b03b0.yaml"
   },
   {
@@ -959,6 +1821,23 @@
     "access": "free",
     "url": "https://almaty.sda.kz/assets/files/price_pdf/260325_almaty.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-sda-2025-03-26-59c23.md",
+    "groups": [
+      "ул.Казыбаева 266 (Арматурный склад)",
+      "Арматура АIII А-500 (Киргизия)",
+      "Проволока ОК(оцинкованная)",
+      "Проволока ОК(черная) ГОСТ 3282-74",
+      "Проволока (оцинкованная)",
+      "Арматура АIII (А400/А500)",
+      "Арматура АI (А240)",
+      "Катанка",
+      "Арматура АIII ст35ГС",
+      "Арматура АIII ст25Г2С",
+      "Проволока ВР-1 ГОСТ 6727-80",
+      "Уголок равнополочный ст.09Г2С",
+      "Уголок равнополочный ст.3сп/пс",
+      "Швеллер , ст.3 сп/пс"
+    ],
     "path": "prices/kz/pl-sda-2025-03-26-59c23.yaml"
   },
   {
@@ -972,6 +1851,21 @@
     "access": "free",
     "url": "https://shymkent.sda.kz/assets/files/price_pdf/260325_shymkent.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-sda-2025-03-26-d0810.md",
+    "groups": [
+      "Балка М",
+      "Балка Б1/ Б2",
+      "Балка К1 / К2",
+      "Балка Ш1 / Ш2",
+      "Швеллер,ст.3 сп/пс",
+      "Арматура АI (А240)",
+      "Арматура АIII (А400/А500)",
+      "Швеллер, ст.3 сп/пс",
+      "Уголок равнополочный",
+      "Трубы стальные водогазопроводные",
+      "Трубы стальные электросварные",
+      "Трубы профильные"
+    ],
     "path": "prices/kz/pl-sda-2025-03-26-d0810.yaml"
   },
   {
@@ -985,6 +1879,23 @@
     "access": "free",
     "url": "https://baiserke.sda.kz/assets/files/price_pdf/260325_astana_2.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-sda-2025-03-26-5ac47.md",
+    "groups": [
+      "Арматура АIII В-500 (Россия)",
+      "Проволока ОК ГОСТ 3282-74",
+      "Проволока ОК оцинкованная",
+      "Катанка",
+      "Проволока Вр-1",
+      "Арматура АI (А240)",
+      "Арматура АIII (А400) / 35ГС",
+      "Арматура АIII (А400/А500)",
+      "Балка ст.3 сп/пс ГОСТ 27772-2015",
+      "Уголок равнополочный",
+      "Балка Ш1 / Ш2",
+      "Балка М",
+      "Балка К1 / К2",
+      "Балка Б1/ Б2"
+    ],
     "path": "prices/kz/pl-sda-2025-03-26-5ac47.yaml"
   },
   {
@@ -998,6 +1909,23 @@
     "access": "free",
     "url": "https://karaganda.sda.kz/assets/files/price_pdf/200225_karaganda.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-sda-2025-02-20-f049d.md",
+    "groups": [
+      "Проволока ОК ГОСТ 3282-74",
+      "Швеллер , ст.3 сп/пс",
+      "Проволока Вр-1",
+      "Арматура АI (А240)",
+      "Катанка",
+      "Арматура АIII (А400/А500С)",
+      "Уголок равнополочный",
+      "Балка М",
+      "Балка ст.3 сп/пс ГОСТ 27772-2015",
+      "Балка Б1/ Б2",
+      "Балка К1 / К2 С255",
+      "Балка Ш1 С255",
+      "Трубы стальные водогазопроводные",
+      "Трубы стальные электросварные"
+    ],
     "path": "prices/kz/pl-sda-2025-02-20-f049d.yaml"
   },
   {
@@ -1011,6 +1939,21 @@
     "access": "free",
     "url": "https://torgstroy.kz/assets/templates/images/pdf/price_fiksatory.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-torgstroy-2021-12-01-e8ff0.md",
+    "groups": [
+      "Применяется для арматуры диаметром от 6",
+      "Применяется для арматуры диаметром от 8",
+      "Применяется для арматуры диаметром от 5 до",
+      "Применяется для арматуры диаметром от 8 до",
+      "Конус для труб.",
+      "контакт к защитной трубе и опалубочной",
+      "Труба пластиковая для опалубки.",
+      "защиты",
+      "крепежа",
+      "попадения бетона. Обеспечивает многоразовое",
+      "использование крепежа (тайрота)",
+      "Уголок защитный пластиковый"
+    ],
     "path": "prices/kz/pl-torgstroy-2021-12-01-e8ff0.yaml"
   },
   {
@@ -1024,6 +1967,17 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/191001_prajs_list_2020g..xls",
     "source_page": "https://kpt.satu.kz/price_lists",
+    "summary": "prices/summaries/pl-kpt-2020-9aa60.md",
+    "groups": [
+      "Арматура регулирующая и запорная Banninger",
+      "Арматура регулирующая и предохранительная Watts",
+      "Клапан 15(1/2) термостатический смесительный Watts",
+      "Арматура регулирующая и предохранительная КНР",
+      "Арматура терморегулирующая Danfoss",
+      "Патрубок 06А121133 AD",
+      "Арматура терморегулирующая запорная FIV",
+      "Арматура терморегулирующая запорная Giacomini"
+    ],
     "path": "prices/kz/pl-kpt-2020-9aa60.yaml"
   },
   {
@@ -1037,6 +1991,17 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/140558_prjs_list_2019_yanvar.xls",
     "source_page": "https://kpt.satu.kz/price_lists",
+    "summary": "prices/summaries/pl-kpt-2019-4127e.md",
+    "groups": [
+      "Арматура терморегулирующая",
+      "Арматура регулирующая и запорная Banninger",
+      "Арматура регулирующая и предохранительная Watts",
+      "Клапан 15(1/2) термостатический смесительный Watts",
+      "Арматура регулирующая и предохранительная КНР",
+      "Арматура терморегулирующая Danfoss",
+      "Патрубок 06А121133 AD",
+      "Арматура терморегулирующая запорная FIV"
+    ],
     "path": "prices/kz/pl-kpt-2019-4127e.yaml"
   },
   {
@@ -1050,6 +2015,22 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/91134_prajs_yanvar_2017_g..xls",
     "source_page": "https://kpt.satu.kz/price_lists",
+    "summary": "prices/summaries/pl-kpt-2017-e4288.md",
+    "groups": [
+      "САНТЕХНИКА",
+      "Арматура терморегулирующая",
+      "Арматура регулирующая и запорная Banninger",
+      "Арматура регулирующая и предохранительная Watts",
+      "Клапан 15(1/2) термостатический смесительный Watts",
+      "Арматура регулирующая и предохранительная КНР",
+      "Арматура терморегулирующая Danfoss",
+      "Патрубок 06А121133 AD",
+      "Арматура терморегулирующая запорная FIV",
+      "Арматура терморегулирующая запорная Giacomini",
+      "Вентиль 15(1/2) R421х133 ручной угловой радиаторный Giacomini Ит",
+      "Вентиль 15(1/2) R422х133 ручной прямой радиаторный Giacomini",
+      "Вентиль 15(1/2) угловой радиаторный te-sa вес-235 гр"
+    ],
     "path": "prices/kz/pl-kpt-2017-e4288.yaml"
   },
   {
@@ -1063,6 +2044,22 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/76182_prajs_aprel.xls",
     "source_page": "https://kpt.satu.kz/price_lists",
+    "summary": "prices/summaries/pl-kpt-2016-270ca.md",
+    "groups": [
+      "САНТЕХНИКА",
+      "Арматура терморегулирующая",
+      "Арматура регулирующая и запорная Banninger",
+      "Арматура регулирующая и предохранительная Watts",
+      "Клапан 15(1/2) термостатический смесительный Watts",
+      "Арматура регулирующая и предохранительная КНР",
+      "Арматура терморегулирующая Danfoss",
+      "Патрубок 06А121133 AD",
+      "Арматура терморегулирующая запорная FIV",
+      "Арматура терморегулирующая запорная Giacomini",
+      "Вентиль 15(1/2) R421х133 ручной угловой радиаторный Giacomini Ит",
+      "Вентиль 15(1/2) R422х133 ручной прямой радиаторный Giacomini",
+      "Вентиль 15(1/2) угловой радиаторный te-sa вес-235 гр"
+    ],
     "path": "prices/kz/pl-kpt-2016-270ca.yaml"
   },
   {
@@ -1076,6 +2073,22 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/80740_prajs_iyun.xls",
     "source_page": "https://kpt.satu.kz/price_lists",
+    "summary": "prices/summaries/pl-kpt-2016-5bb04.md",
+    "groups": [
+      "САНТЕХНИКА",
+      "Арматура терморегулирующая",
+      "Арматура регулирующая и запорная Banninger",
+      "Арматура регулирующая и предохранительная Watts",
+      "Клапан 15(1/2) термостатический смесительный Watts",
+      "Арматура регулирующая и предохранительная КНР",
+      "Арматура терморегулирующая Danfoss",
+      "Патрубок 06А121133 AD",
+      "Арматура терморегулирующая запорная FIV",
+      "Арматура терморегулирующая запорная Giacomini",
+      "Вентиль 15(1/2) R421х133 ручной угловой радиаторный Giacomini Ит",
+      "Вентиль 15(1/2) R422х133 ручной прямой радиаторный Giacomini",
+      "Вентиль 15(1/2) угловой радиаторный te-sa вес-235 гр"
+    ],
     "path": "prices/kz/pl-kpt-2016-5bb04.yaml"
   },
   {
@@ -1089,6 +2102,22 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/74992_obschij_prajs_2016_g..xls",
     "source_page": "https://kpt.satu.kz/price_lists",
+    "summary": "prices/summaries/pl-kpt-2016-6a3e1.md",
+    "groups": [
+      "САНТЕХНИКА",
+      "Арматура терморегулирующая",
+      "Арматура регулирующая и запорная Banninger",
+      "Арматура регулирующая и предохранительная Watts",
+      "Клапан 15(1/2) термостатический смесительный Watts",
+      "Арматура регулирующая и предохранительная КНР",
+      "Арматура терморегулирующая Danfoss",
+      "Патрубок 06А121133 AD",
+      "Арматура терморегулирующая запорная FIV",
+      "Арматура терморегулирующая запорная Giacomini",
+      "Вентиль 15(1/2) R421х133 ручной угловой радиаторный Giacomini Ит",
+      "Вентиль 15(1/2) R422х133 ручной прямой радиаторный Giacomini",
+      "Вентиль 15(1/2) угловой радиаторный te-sa вес-235 гр"
+    ],
     "path": "prices/kz/pl-kpt-2016-6a3e1.yaml"
   },
   {
@@ -1102,6 +2131,22 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/86373_prajs_sentyabr.xls",
     "source_page": "https://kpt.satu.kz/price_lists",
+    "summary": "prices/summaries/pl-kpt-2016-edab9.md",
+    "groups": [
+      "САНТЕХНИКА",
+      "Арматура терморегулирующая",
+      "Арматура регулирующая и запорная Banninger",
+      "Арматура регулирующая и предохранительная Watts",
+      "Клапан 15(1/2) термостатический смесительный Watts",
+      "Арматура регулирующая и предохранительная КНР",
+      "Арматура терморегулирующая Danfoss",
+      "Патрубок 06А121133 AD",
+      "Арматура терморегулирующая запорная FIV",
+      "Арматура терморегулирующая запорная Giacomini",
+      "Вентиль 15(1/2) R421х133 ручной угловой радиаторный Giacomini Ит",
+      "Вентиль 15(1/2) R422х133 ручной прямой радиаторный Giacomini",
+      "Вентиль 15(1/2) угловой радиаторный te-sa вес-235 гр"
+    ],
     "path": "prices/kz/pl-kpt-2016-edab9.yaml"
   },
   {
@@ -1115,6 +2160,22 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/41213_prajs_list_na_01032014_god.xls",
     "source_page": "https://kpt.satu.kz/price_lists",
+    "summary": "prices/summaries/pl-kpt-2014-840f2.md",
+    "groups": [
+      "САНТЕХНИКА",
+      "Арматура терморегулирующая",
+      "Арматура регулирующая и предохранительная Watts",
+      "Клапан термостатический смесительный 1/2\" Watts",
+      "Арматура регулирующая и предохранительная КНР",
+      "Арматура терморегулирующая Danfoss",
+      "Патрубок 06А121133 AD",
+      "Арматура терморегулирующая запорная FIV",
+      "Арматура терморегулирующая запорная Giacomini",
+      "Вентиль 1/2 R421х133 ручной угловой радиаторный Giacomini Ит",
+      "Вентиль 1/2 R422х133 ручной прямой радиаторный Giacomini",
+      "Вентиль 1/2 угловой радиаторный te-sa вес-235 гр",
+      "Вентиль 3/4 R421х034 ручной угловой радиаторный хром Giacomi"
+    ],
     "path": "prices/kz/pl-kpt-2014-840f2.yaml"
   },
   {
@@ -1128,6 +2189,23 @@
     "access": "free",
     "url": "https://darmetall.kz/darmetall-assets/prices/latest.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-darmetall-undated-16bcb.md",
+    "groups": [
+      "Арматуралық болат Сталь Арматурная А",
+      "сәуле Балка Двутавровая ГостСТО АСЧМ",
+      "Болат тоқу сым Проволока стальная вязальная",
+      "Шыбық Катанка",
+      "ТЕҢ СӨРЕ ДОМАЛАУ БҰРЫШЫ УГОЛОК ПРОКАТНЫЙ РАВНОПОЛОЧНЫЙ ГОСТ",
+      "Болат арна Швеллер стальной гост",
+      "Шаршы құбырлар профиль Трубы",
+      "квадратные профильные",
+      "ТУ СТ",
+      "Су және газ құбырлары Трубы водогазапроводные ВГП ГОСТ",
+      "Трубы электросварные Э С гост",
+      "Тас қалау торы Сетка кладочная",
+      "ПР ВР Ф",
+      "ЭЛЕКТРОДТАР ЭЛЕКТРОДЫ"
+    ],
     "path": "prices/kz/pl-darmetall-undated-16bcb.yaml"
   },
   {
@@ -1141,6 +2219,18 @@
     "access": "free",
     "url": "http://stms.kz/d/55686/d/prays-shlangi.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-stms-undated-4c82e.md",
+    "groups": [
+      "ПОЛИМЕРНЫЕ ТРУБЫ",
+      "ПОДВОДКА ГИБКАЯ АРМИРОВАННАЯ",
+      "КИТАЙ",
+      "РОССИЯ",
+      "ПОДВОДКА ГИБКАЯ В МЕТАЛЛИЗИРОВАННОЙ ОПЛЁТКЕ (ДЛЯ БАЧКА)",
+      "ПРОИЗВОДИТЕЛЬ",
+      "ТИП СОЕДИНЕНИЯ",
+      "УПАКОВКА, ШТУК",
+      "ПОДВОДКА ГИБКАЯ В МЕТАЛЛИЗИРОВАННОЙ ОПЛЁТКЕ (ДЛЯ СМЕСИТЕЛЯ)"
+    ],
     "path": "prices/kz/pl-stms-undated-4c82e.yaml"
   },
   {
@@ -1154,6 +2244,23 @@
     "access": "free",
     "url": "https://kazterminal.kz/price.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-kazmet-terminal-undated-ad613.md",
+    "groups": [
+      "Труба профильная",
+      "Труба профильная ГОСТ 13663-86",
+      "Труба 40х20х2",
+      "Труба 40х40х2",
+      "Труба 40х25х2",
+      "Труба 50х25х2",
+      "Труба 50х50х2",
+      "Труба 60х40х2",
+      "Труба 60х60х2",
+      "Труба 80х40х2",
+      "Труба 80х80х2",
+      "Труба 40х40х3",
+      "Труба 50х25х3",
+      "Труба 50х50х3"
+    ],
     "path": "prices/kz/pl-kazmet-terminal-undated-ad613.yaml"
   },
   {
@@ -1167,6 +2274,13 @@
     "access": "free",
     "url": "https://kaz-temir.kz/price-list/",
     "source_page": null,
+    "summary": "prices/summaries/pl-kaztemir-html-909da.md",
+    "groups": [
+      "Заказать звонок",
+      "Задать вопрос специалисту",
+      "Отправить заявку на трубы",
+      "Ваша заявка отправлена"
+    ],
     "path": "prices/kz/pl-kaztemir-html-909da.yaml"
   },
   {
@@ -1180,6 +2294,23 @@
     "access": "free",
     "url": "https://f-okna.kz/pdf/price_22.10.2020.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-f-okna-2020-10-22-623a2.md",
+    "groups": [
+      "Профиль",
+      "окно",
+      "Москитная сетка",
+      "Монтаж окна, под-ка, отлива и м/с",
+      "Москитная сетка (1 шт)",
+      "Монтаж окна и под-ка внутр и наруж.",
+      "на окна 45%",
+      "Одностороняя покраска ориентировочно к стоимости изделия 15-20%",
+      "ESTERA",
+      "Монтажные работы",
+      "Монтаж отлива во время установки окна",
+      "Монтаж отлива после установки окна",
+      "Установка защиты для детей на тросике (белая и коричневая)",
+      "Установка защиты для детей на кнопке (белая и коричневая)"
+    ],
     "path": "prices/kz/pl-f-okna-2020-10-22-623a2.yaml"
   },
   {
@@ -1193,6 +2324,22 @@
     "access": "free",
     "url": "https://nerogroup.kz/media/attachments/2025/11/23/pricelist2025.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-nero-industries-2025-cc2cb.md",
+    "groups": [
+      "электро",
+      "электрической энергии",
+      "Электромагнитный теплосчетчик",
+      "вычислительный блок ( со",
+      "электромагнитный",
+      "вычислительный блок (со",
+      "САРБАЗ-РУЗ IP54",
+      "САРБАЗ-РУЗ IP68",
+      "комплекте - измерительно-вычислительный блок",
+      "шт, антивандальные шкафы - 3шт.",
+      "электромагнитный САРБАЗ-РЭМ 06.",
+      "вычислительный блок (ИВБ) (со",
+      "шкаф -1шт."
+    ],
     "path": "prices/kz/pl-nero-industries-2025-cc2cb.yaml"
   },
   {
@@ -1206,6 +2353,21 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/227761_prajs_list_2021_kraski_net.pdf",
     "source_page": "https://toodak.satu.kz/price_lists",
+    "summary": "prices/summaries/pl-too-dak-2021-f0205.md",
+    "groups": [
+      "TOO DAK V V",
+      "АКРИЛАТНАЯ ТОНИРУЮЩАЯ КРАСКА - для тонирования фасадных",
+      "Интерьерные декоративные краски с эффектом апельсиновой",
+      "Интерьерная декоративные краска с сильным визуальным",
+      "ИНТЕРЬЕРНАЯ УНИВЕРСАЛЬНАЯ ДИСПЕРСИОННАЯ",
+      "ПРОТИВОГРИБКОВАЯ ДИСПЕРСИОННАЯ ИНТЕРЬЕРНАЯ КРАСКА",
+      "рекомендуем для превентивной противогрибковой покраски во",
+      "ИНТЕРЬЕРНАЯ ДИСПЕРСИОННАЯ МОЮЩАЯСЯ КРАСКА",
+      "КРАСКА",
+      "УНИВЕРСАЛЬНАЯ ВОДОРАЗБАВЛЯЕМАЯ АКРИЛОВАЯ МАТОВАЯ",
+      "КРАСКА ДЛЯ ВНУТРЕННЕГО И НАРУЖНОГО ПРИМЕНЕНИЯ НА ДЕРЕВО И МЕТАЛЛ",
+      "ФАСАДНАЯ СИЛИКОНОВАЯ КРАСКА С АРМИРУЮЩИМ ВОЛОКНОМ"
+    ],
     "path": "prices/kz/pl-too-dak-2021-f0205.yaml"
   },
   {
@@ -1219,6 +2381,23 @@
     "access": "free",
     "url": "https://bsm-stone.kz/upload/price.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-bsm-stone-undated-03267.md",
+    "groups": [
+      "ТЕХНОЛОГИЯ ОДНОТОННОГО",
+      "ПОКРЫТИЯ",
+      "ТЕХНОЛОГИЯ COLORMIX",
+      "ТЕХНОЛОГИЯ СМЫВ",
+      "BASIC",
+      "SMART",
+      "MODERN",
+      "Натуральный цвет бетона",
+      "НАЗВАНИЕ",
+      "ФОРМА",
+      "STREET",
+      "BRICK",
+      "PLAZA",
+      "СТЕНОВОЙ"
+    ],
     "path": "prices/kz/pl-bsm-stone-undated-03267.yaml"
   },
   {
@@ -1232,6 +2411,14 @@
     "access": "free",
     "url": "https://granitum.kz/price-granitum.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-granitum-undated-bfa27.md",
+    "groups": [
+      "GRANITUM",
+      "ПОЛИРОВКА",
+      "ТЕРМООБРАБОТКА",
+      "Минимальная партия — от 100 м² по плитке и брусчатке.",
+      "Брусчатка, ступени, блоки и нестандартные форматы считаются под проект."
+    ],
     "path": "prices/kz/pl-granitum-undated-bfa27.yaml"
   },
   {
@@ -1245,6 +2432,23 @@
     "access": "free",
     "url": "https://nerogroup.kz/media/attachments/2026/05/14/nero.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-nero-industries-undated-006a7.md",
+    "groups": [
+      "Счетчики электрической",
+      "Электромагнитный",
+      "вычислительный блок ( со",
+      "вычислительный блок (со",
+      "САРБАЗ-РУЗ IP54",
+      "САРБАЗ-РУЗ IP68",
+      "блок (ИВБ) (со встроенным",
+      "шт, антивандальные шкафы",
+      "счетчик электромагнитный",
+      "шкаф -1шт.",
+      "электроэнергии и устройств",
+      "Щитовое оборудование",
+      "Однофазный шкаф учета",
+      "электроэнергии марки"
+    ],
     "path": "prices/kz/pl-nero-industries-undated-006a7.yaml"
   },
   {
@@ -1258,6 +2462,23 @@
     "access": "free",
     "url": "https://raduga.kz/upload/prais/price_alantex.pdf",
     "source_page": "https://raduga.kz/price/",
+    "summary": "prices/summaries/pl-raduga-undated-cd9e5.md",
+    "groups": [
+      "INTERIOR WHITE",
+      "INTERIOR HYPOALLERGENIC",
+      "INTERIOR WASHING",
+      "CLASSIC INTERIOR",
+      "PREMIUM INTERIOR",
+      "краска для фасадов",
+      "FAСADE",
+      "Резиновая акриловая водостойкая краска для фасадов",
+      "PRIMER",
+      "QUARTZ GRUNT",
+      "SUPERMASTIC",
+      "Грубодисперсионный акриловый бетон-контакт, обеспечивает надежное",
+      "штукатурки, облегчает ее нанесения",
+      "моющаяся краска"
+    ],
     "path": "prices/kz/pl-raduga-undated-cd9e5.yaml"
   },
   {
@@ -1271,6 +2492,23 @@
     "access": "free",
     "url": "https://raduga.kz/upload/prais/price_arcobaleno.pdf",
     "source_page": "https://raduga.kz/price/",
+    "summary": "prices/summaries/pl-raduga-undated-dc0e4.md",
+    "groups": [
+      "суперстойкая краска",
+      "многоцелевая матовая краска с великолепной адгезией",
+      "особо прочная краска для влажных помещений",
+      "универсальная краска",
+      "НОВИНКИ",
+      "REALE 3",
+      ">> краска для фасадов и интерьеров",
+      "CASTELLO 5",
+      ">>эмаль для фасадов и интерьеров",
+      "ARCO DI NERO",
+      "Черная краска, насыщенный оттенок",
+      "НОВИНКА",
+      "ESPERTO ADESIONE 100%",
+      "краска повышенной прочности для фасадов и интерьеров"
+    ],
     "path": "prices/kz/pl-raduga-undated-dc0e4.yaml"
   },
   {
@@ -1284,6 +2522,23 @@
     "access": "free",
     "url": "https://raduga.kz/upload/prais/price_eko.pdf",
     "source_page": "https://raduga.kz/price/",
+    "summary": "prices/summaries/pl-raduga-undated-c844c.md",
+    "groups": [
+      "EKO Wood Pro краска для мебели и дерева",
+      "EKO Floor & Stairs Pro краска для полов и лестниц",
+      "EKO Flexi Pro резиновая краска для кровли, цоколя",
+      "фасада и профнастила",
+      "EKO FACADE фасадная краска",
+      "EKO Easy Color краска интерьерная",
+      "Идеальна для обновления мебели. Без запаха. Защита от пятен. Имеет",
+      "грязеотталкивающие свойства, водоразбавляемая краска высокой",
+      "белизны. Для защиты и декоративной отделки предварительно",
+      "подготовленных деревянных поверхностей (рамы, двери, мебель",
+      "поверхностей из гипсоволокна, гипсокартона, ДВП, ДСП, фанеры, МДФ.",
+      "Защитно-декоративное окрашивание крыш, фасадов, цоколей зданий и",
+      "подверженных образованию трещин. Декоративное окрашивание стен и",
+      "поверхностям (шифер волнистый и плоский, черепица цементно"
+    ],
     "path": "prices/kz/pl-raduga-undated-c844c.yaml"
   },
   {
@@ -1297,6 +2552,16 @@
     "access": "free",
     "url": "https://pilomaterial.kz/wp-content/uploads/2025/02/newprice.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-pilomaterial.kz-2025-d15d0.md",
+    "groups": [
+      "Доска обрезная из сосны 2-3 сорт, влажность естественная",
+      "Доска обрезная из сосны 1-2 сорт, сухая",
+      "Доска обрезная из сосны низкосортная",
+      "Брус из сосны 2-3 сорт, естественная влажность",
+      "Возможно распилить и обработать пиломатериал согласно индивидуальным заказам",
+      "Доска необрезная из лиственницы 1-3 сорт",
+      "Доска обрезная из лиственницы 1-3 сорт"
+    ],
     "path": "prices/kz/pl-pilomaterial.kz-2025-d15d0.yaml"
   },
   {
@@ -1310,6 +2575,19 @@
     "access": "free",
     "url": "https://stroyles.kz/cms/uploads/files/%D0%9F%D0%A0%D0%90%D0%99%D0%A1%20%D0%9B%D0%98%D0%A1%D0%A2%20%D0%BF%D0%B8%D0%BB%D0%BE%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B%20%D0%BE%D1%82%2020_09_2023.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-stroyles-2023-09-20-81a6a.md",
+    "groups": [
+      "СУХОЙ ПИЛОМАТЕРИАЛ обрезной хвойных пород сосна/ель, Гост 8486-86",
+      "ПИЛОМАТЕРИАЛ естественной влажности, обрезной хвойных пород сосна/ель",
+      "БРУС естественной влажности, обрезной хвойных пород сосна/ель, Гост 8486-86, сорт 1-3.",
+      "СУХОЙ ПИЛОМАТЕРИАЛ, не обрезной, хвойных пород сосна/ель, Гост 8486-86",
+      "сорт 1, камерной сушки, влажность 8-10%",
+      "СУХОЙ ПИЛОМАТЕРИАЛ, не обрезной, лиственных пород ЛИПА, Гост 2695-83",
+      "Н/Обрезной пиломатериал ЛИПА (для бань и саун)",
+      "Круглый лес/пиловочник ЛИПА д.20-36см",
+      "Круглый лес/пиловочник СОСНА/ЕЛЬ д.40-60см",
+      "Изготовление любых размеров пиломатериала, услуги пилорамы, услуги камерной сушки"
+    ],
     "path": "prices/kz/pl-stroyles-2023-09-20-81a6a.yaml"
   },
   {
@@ -1323,6 +2601,16 @@
     "access": "free",
     "url": "https://pilomaterial.kz/wp-content/uploads/2025/12/prajs-na-pilomaterial-ip-ogorodnikova-i.a.-31.xlsx",
     "source_page": "https://pilomaterial.kz/",
+    "summary": "prices/summaries/pl-pilomaterial.kz-undated-6cd65.md",
+    "groups": [
+      "Доска обрезная из сосны 2-3 сорт, влажность естественная",
+      "Доска обрезная из сосны 1-2 сорт",
+      "Доска обрезная из сосны низкосортная",
+      "Брус из сосны 2-3 сорт, естественная влажность",
+      "Доска необрезная из лиственницы 1-3 сорт",
+      "Доска обрезная из лиственницы 1-3 сорт",
+      "Возможно распилить и обработать пиломатериал согласно индивидуальным заказам"
+    ],
     "path": "prices/kz/pl-pilomaterial.kz-undated-6cd65.yaml"
   },
   {
@@ -1336,6 +2624,17 @@
     "access": "free",
     "url": "https://pilo-materiali.kz/wp-content/uploads/2024/09/%D0%BF%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BE%D0%B4-%D0%B4%D0%BB%D1%8F-%D1%81%D0%B0%D0%B9%D1%82%D0%B0.docx",
     "source_page": "https://pilo-materiali.kz/",
+    "summary": "prices/summaries/pl-pilo-materialy-undated-01ea3.md",
+    "groups": [
+      "Обрезная доска, 1-3 сорт, свежая гарь, г",
+      "Семей | Обрезная доска, 1-3 сорт, свежая гарь, г",
+      "Необрезная доска, 1-3 сорт, свежая гарь, г",
+      "Семей | Необрезная доска, 1-3 сорт, свежая гарь, г",
+      "Брус, брусок, рейка, 1-3 сорт, свежая гарь, г",
+      "Семей | Брус, брусок, рейка, 1-3 сорт, свежая гарь, г",
+      "Круглый лес, свежая гарь, г",
+      "Семей | Круглый лес, свежая гарь, г"
+    ],
     "path": "prices/kz/pl-pilo-materialy-undated-01ea3.yaml"
   },
   {
@@ -1349,6 +2648,13 @@
     "access": "free",
     "url": "https://abl.kz/wp-content/uploads/2026/07/price.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-abl-2026-0828c.md",
+    "groups": [
+      "Воздухораспределители ВСП и гермодвери",
+      "Гермодверь",
+      "Панели равномерного всасывания и местные отсосы",
+      "Панель —"
+    ],
     "path": "prices/kz/pl-abl-2026-0828c.yaml"
   },
   {
@@ -1362,6 +2668,23 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/502924_prajs_szhatyj_maj_2026.pdf",
     "source_page": "https://kds-almaty.kz/price_lists",
+    "summary": "prices/summaries/pl-kds-2026-c2a2f.md",
+    "groups": [
+      "БУМАЖНАЯ ПРОДУКЦИЯ",
+      "Полотенца бумажные V сложения (20*200 листов)",
+      "ПОЛОТЕНЦА РУЛОННЫЕ",
+      "ТУАЛЕТНАЯ БУМАГА JUMBO",
+      "ТУАЛЕТНАЯ БУМАГА C, Z УКЛАДКИ",
+      "САЛФЕТКИ ДИСПЕНСЕРНЫЕ",
+      "САЛФЕТКИ",
+      "Салфетки 24*24см, 100 листов",
+      "Салфетки 24*24см 2х слойные, 100 листов",
+      "Салфетки белые сервировочные 33*33, 100 листов",
+      "Салфетки сервировочные 40*40см VIP, 45 листов",
+      "ПРОЧАЯ БУМАЖНАЯ ПРОДУКЦИЯ",
+      "ПРОФ. ХИМИЯ DIVERSEY",
+      "ПРАЧЕЧНАЯ"
+    ],
     "path": "prices/kz/pl-kds-2026-c2a2f.yaml"
   },
   {
@@ -1375,6 +2698,10 @@
     "access": "free",
     "url": "https://mansurov.kz/f/prajs-list_tdm_02_12_2026.docx",
     "source_page": "https://mansurov.kz/prays",
+    "summary": "prices/summaries/pl-mansurov-2026-12-02-381c7.md",
+    "groups": [
+      "ТОРГОВЫЙ ДОМ МАНСУРОВ"
+    ],
     "path": "prices/kz/pl-mansurov-2026-12-02-381c7.yaml"
   },
   {
@@ -1388,6 +2715,11 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/519547_kz_mrts_06.10.2026.xls",
     "source_page": "https://beom.kz/price_lists",
+    "summary": "prices/summaries/pl-beom-2026-10-06-5cb20.md",
+    "groups": [
+      "КЗ МРЦ 06.10.2026",
+      "Лист2"
+    ],
     "path": "prices/kz/pl-beom-2026-10-06-5cb20.yaml"
   },
   {
@@ -1401,6 +2733,13 @@
     "access": "free",
     "url": "https://ask-stone.kz/wp-content/uploads/2026/10/Prais-ASK-STOUN-01.10.2026.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-ask-stone-2026-10-01-23294.md",
+    "groups": [
+      "Бордюр тротуарный 100.20.8",
+      "(поребрик)",
+      "Бордюр дорожный 100.30.15",
+      "Бордюр дорожный 100.30.18"
+    ],
     "path": "prices/kz/pl-ask-stone-2026-10-01-23294.yaml"
   },
   {
@@ -1414,6 +2753,13 @@
     "access": "free",
     "url": "https://ask-stone.kz/wp-content/uploads/2026/05/Prais-ASK-STOUN-01.05.2026.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-ask-stone-2026-05-01-6bd35.md",
+    "groups": [
+      "Бордюр тротуарный 100.20.8",
+      "(поребрик)",
+      "Бордюр дорожный 100.30.15",
+      "Бордюр дорожный 100.30.18"
+    ],
     "path": "prices/kz/pl-ask-stone-2026-05-01-6bd35.yaml"
   },
   {
@@ -1427,6 +2773,10 @@
     "access": "free",
     "url": "https://www.polius.kz/prays-listy/%D0%9F%D1%80%D0%B0%D0%B9%D1%81-%D0%BF%D0%B0%D1%80%D0%B0%D2%93%D1%8B%20%D0%9F%D0%BE%D0%BB%D0%B8%D1%8D%D1%82%D0%B8%D0%BB%D0%B5%D0%BD%D0%BD%D0%B5%D0%BD%20%D0%B6%D0%B0%D1%81%D0%B0%D0%BB%D2%93%D0%B0%D0%BD%20%D1%81%D1%83%D0%B0%D0%B9%D0%B4%D0%B0%D2%93%D1%8B%D1%88%20%D2%9B%D2%B1%D0%B1%D1%8B%D1%80%D0%BB%D0%B0%D1%80%20%D0%9F%D0%AD100%20(%D0%9C%D0%95%D0%9C%D0%A1%D0%A2%2018599-2001,%2023.04.2026%D0%B6..pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-polius.kz-2026-04-23-124e6.md",
+    "groups": [
+      "Кабельге арналған құбыр (түсі сұр)"
+    ],
     "path": "prices/kz/pl-polius.kz-2026-04-23-124e6.yaml"
   },
   {
@@ -1440,6 +2790,19 @@
     "access": "free",
     "url": "https://ma-metall.kz/wp-content/uploads/2026/03/prajs-list-ot-30-marta-1_removed.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-ma-metall-2026-03-30-3c726.md",
+    "groups": [
+      "Профильная труба прямоугольная - ГОСТ 30245-2003 /13663-86",
+      "Профильная труба квадратная - ГОСТ 30245-2003 /13663-86",
+      "Трубы ВодоГазопроводные (ВГП) - ГОСТ 3262-75",
+      "Трубы стальные электросварные - ГОСТ 10704-91,10705-80, 20295-85",
+      "Труба стальная бесшовная - ГОСТ 8731-74 /8732-78",
+      "Балка стальная двутавроваяГОСТ 380-2005,ГОСТ 535-2005,СТО АСЧМ20",
+      "Швеллер стальной - ГОСТ 535-2005/ ГОСТ 27772-2015",
+      "Проволка ВР1",
+      "Сетка кладочная ГОСТ 6727-80",
+      "Проволока ОК оцинкованная ГОСТ 3282-74"
+    ],
     "path": "prices/kz/pl-ma-metall-2026-03-30-3c726.yaml"
   },
   {
@@ -1453,6 +2816,23 @@
     "access": "free",
     "url": "https://bdkz.kz/assets/files/prajs-belyj-dom-05.01.2026(1).pdf",
     "source_page": "https://bdkz.kz/price",
+    "summary": "prices/summaries/pl-bdkz.kz-2026-01-05-1d723.md",
+    "groups": [
+      "ЭКОСНЕЖКА",
+      "краска для внутренних и наружных работ. Расход: 120-180 г/м² в один слой.",
+      "Акриловая краска для окрашивания фасадов. Может также использоваться внутри помещений с",
+      "FAСADE",
+      "Моющаяся акриловая краска для окрашивания стен и потолков внутри помещений с высокой",
+      "SUPER",
+      "Протирающаяся матовая акриловая краска для окрашивания стен и потолков внутри",
+      "STANDARD",
+      "Силиконовая самоочищающаяся краска для наружных стен. Обладает сильным водо- и",
+      "SILICONE+",
+      "Универсальная суперэластичная гидроизоляционная латексная краска. Для современного",
+      "капитального или косметического ремонта внутри и снаружи помещения, для гидроизоляции",
+      "РЕЗИНОВАЯ КРАСКА (белая, голубая, шоколадная)",
+      "Акриловая полупрозрачная краска для наружных и внутренних работ. Расход: 120-250 г/м² в"
+    ],
     "path": "prices/kz/pl-bdkz.kz-2026-01-05-1d723.yaml"
   },
   {
@@ -1466,6 +2846,23 @@
     "access": "free",
     "url": "https://etc-contact.kz/wp-content/uploads/2024/08/050824.pdf",
     "source_page": "https://etc-contact.kz/prajs-listy/",
+    "summary": "prices/summaries/pl-etc-contact.kz-2024-08-05-d238a.md",
+    "groups": [
+      "Гибкие неэкранированные кабели",
+      "Кабель YSLY-OZ 7x0,5",
+      "Кабель YSLY-JZ 4x0,75",
+      "Кабель YSLY-JZ 4x0,75 (0,6/1кВ, черный)",
+      "Кабель YSLY-JZ 5x0,75",
+      "Кабель YSLY-JZ 7x0,75",
+      "Кабель YSLY-JZ 12x0,75",
+      "Кабель YSLY--OZ 12x0,75",
+      "Кабель YSLY-JZ 18x0,75",
+      "Кабель YSLY-OZ 2x1",
+      "Кабель YSLY-JZ 14x1",
+      "Кабель YSLY-JZ 25x1",
+      "Кабель YSLY--OZ 2x1.5",
+      "Кабель YSLY--JZ 3x1.5"
+    ],
     "path": "prices/kz/pl-etc-contact.kz-2024-08-05-d238a.yaml"
   },
   {
@@ -1479,6 +2876,22 @@
     "access": "free",
     "url": "https://piplus.kz/files/uploads/price24/%D0%9F%D1%80%D0%B0%D0%B9%D1%81-%D0%BB%D0%B8%D1%81%D1%82%20(%D0%9F%D0%9F%D0%A0%20%D1%82%D1%80%D1%83%D0%B1%D0%B0%20%D0%B8%20%D1%84%D0%B8%D1%82%D0%B8%D0%BD%D0%B3%D0%B8%20%D0%BE%D1%82%D0%BE%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F,%D0%B2%D0%BE%D0%B4%D0%B0)%2026.04.2024.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-piplus.kz-2024-04-26-89b1e.md",
+    "groups": [
+      "(Трубы и фитинги из п PPRC(тип 3, цвет белый, серый) Жакко, Комфорт- для водоснабжения и отопления)",
+      "Труба PN 16 ( для холодной воды)",
+      "Труба PN 20 (для горячей воды и отопления)",
+      "Труба PN 20 арм стекловол (для отопления)",
+      "Труба PN 25 арм стеклов (для отопления)",
+      "Вентиль",
+      "Опора для трубы (клипса)",
+      "Труба Pert Jakko RED",
+      "Труба Pert Jakko",
+      "Кран радиаторный ППР угловой",
+      "Ножницы для труб ППР",
+      "Аппарат для сварки труб ППР с эл.дисплеем",
+      "Кран радиаторный ППР прямой"
+    ],
     "path": "prices/kz/pl-piplus.kz-2024-04-26-89b1e.yaml"
   },
   {
@@ -1492,6 +2905,23 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/265797_prajs_list_mapei_01.05.22.pdf",
     "source_page": "https://toodak.satu.kz/price_lists",
+    "summary": "prices/summaries/pl-too-dak-2022-05-01-ec774.md",
+    "groups": [
+      "KCJBKZKX",
+      "TOO DAK VV",
+      "растворителей, стойкий к плесени. Коды цветов -№№ 100, 110, 111",
+      "растворителей, стойкий к плесени. Коды цветов под заказ -№№ 103",
+      "Pulicol (0, 75 кг) -гель для смывки старой краски и клея в том числе",
+      "Кислотосодержащий очиститель цементных остатков на",
+      "керамической плитке.",
+      "керамической плитке",
+      "Fuga Fresca- акриловая краска для обновления швов. Упаковка- 160",
+      "Клей на цементной основе для керамической плитки и",
+      "Adesilex P9 серый улучшенный клей на цементной основе без",
+      "Adesilex P9 белый улучшенный клей на цементной основе без",
+      "Adesilex P10- белый улучшенный цементный клей без",
+      "Keraflex Maxi S1 серый высококачественный деформативный клей с"
+    ],
     "path": "prices/kz/pl-too-dak-2022-05-01-ec774.yaml"
   },
   {
@@ -1505,6 +2935,18 @@
     "access": "free",
     "url": "http://bitum.kz/wp-content/uploads/2021/08/%D0%9F%D1%80%D0%B0%D0%B9%D1%81-%D0%9F%D0%A1%D0%91-01.08.2021%D0%B3.AST_.pdf",
     "source_page": "http://bitum.kz/",
+    "summary": "prices/summaries/pl-bitum-2021-08-01-9e29a.md",
+    "groups": [
+      "устройства и ремонта кровли, гидроизоляционных работ и защиты",
+      "предназначена для гидроизоляционных работ фундаментов",
+      "трубопроводов, для ремонта и устройства кровли. Благодаря",
+      "Мастика гидроизоляционная",
+      "КРОВЕЛЬНЫЕ И ГИДРОИЗОЛЯЦИОННЫЕ БИТУМНО-ПОЛИМЕРНЫЕ, РУЛОННЫЕ",
+      "НАПЛАВЛЯЕМЫЕ МАТЕРИАЛЫ ОТ ОТЕЧЕСТВЕННОГО ПРОИЗВОДИТЕЛЯ",
+      "СБС-модифицированный наплавляемый мат-л. Гибкость на брусе R=25мм. При t=-7 Co, теплост-ть +80 Co",
+      "СБС-модифицированный наплавляемый мат-л Гибкость на брусе R=25мм. При t=-15 Co, теплост-ть +90 Co",
+      "СБС-модифицированный наплавляемый мат-л Гибкость на брусе R=25мм.При t=-25 Co, теплост-ть +95Co"
+    ],
     "path": "prices/kz/pl-bitum-2021-08-01-9e29a.yaml"
   },
   {
@@ -1518,6 +2960,10 @@
     "access": "free",
     "url": "http://bitum.kz/wp-content/uploads/2021/08/%D0%9F%D1%80%D0%B0%D0%B9%D1%81-%D0%9F%D0%A1%D0%91-1.07.21-%D0%B3.PVL_.pdf",
     "source_page": "http://bitum.kz/",
+    "summary": "prices/summaries/pl-bitum-2021-07-01-25db0.md",
+    "groups": [
+      "Ст-холст"
+    ],
     "path": "prices/kz/pl-bitum-2021-07-01-25db0.yaml"
   },
   {
@@ -1531,6 +2977,22 @@
     "access": "free",
     "url": "https://www.infopark.kz/sites/infopark/files/attachments/price_list_mutlu_2014_vse_poyasnenie_0.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-infopark.kz-2014-7089b.md",
+    "groups": [
+      "MUTLU SERYAP",
+      "Клей плиточный “SERYAP”",
+      "MUTLU BLOСK FIX",
+      "Клей для шлакоблоков и",
+      "газоблоков",
+      "MUTLU BLOСK FIX-W",
+      "Клей морозостойкий для",
+      "шлакоблоков и газоблоков.",
+      "MUTLU ECO SIVA",
+      "Выравнивающая штукатурка на",
+      "MUTLU SIVA",
+      "MUTLU SIVA-MK",
+      "MUTLU SATEN"
+    ],
     "path": "prices/kz/pl-infopark.kz-2014-7089b.yaml"
   },
   {
@@ -1544,6 +3006,11 @@
     "access": "free",
     "url": "https://ab1.kz/files/1/2025/06/10/200456/200456.pdf",
     "source_page": "https://ab1.kz/price-list?id=15722",
+    "summary": "prices/summaries/pl-ab1-undated-1e3ed.md",
+    "groups": [
+      "Бетон товарный",
+      "Раствор товарный"
+    ],
     "path": "prices/kz/pl-ab1-undated-1e3ed.yaml"
   },
   {
@@ -1557,6 +3024,11 @@
     "access": "free",
     "url": "https://ab1.kz/files/1/2025/06/10/200457/200457.pdf",
     "source_page": "https://ab1.kz/price-list?id=15722",
+    "summary": "prices/summaries/pl-ab1-undated-dbf37.md",
+    "groups": [
+      "Бетон товарный",
+      "Раствор товарный"
+    ],
     "path": "prices/kz/pl-ab1-undated-dbf37.yaml"
   },
   {
@@ -1570,6 +3042,8 @@
     "access": "free",
     "url": "https://abk-beton.kz/storage/app/media/26-09-25/1kpsait3100012112025.pdf",
     "source_page": "https://abk-beton.kz/ru/realizaciya-betona",
+    "summary": "prices/summaries/pl-abk-beton-undated-0af4c.md",
+    "groups": [],
     "path": "prices/kz/pl-abk-beton-undated-0af4c.yaml"
   },
   {
@@ -1583,6 +3057,17 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/97544_prajs_list_alma_profile.xls",
     "source_page": "https://ahmad.kz/price_lists",
+    "summary": "prices/summaries/pl-ahmad-group-undated-851c0.md",
+    "groups": [
+      "Металлочерепица+сайдинг",
+      "гибкая",
+      "деке",
+      "ДекеЛюкс",
+      "Водосток металл",
+      "сайдинг FB",
+      "Ламинат",
+      "фасадка"
+    ],
     "path": "prices/kz/pl-ahmad-group-undated-851c0.yaml"
   },
   {
@@ -1596,6 +3081,15 @@
     "access": "free",
     "url": "https://ahmad.kz/price_lists",
     "source_page": null,
+    "summary": "prices/summaries/pl-ahmad-group-html-64c80.md",
+    "groups": [
+      "Аренда инструментов",
+      "Строительство объектов из сэндвич-панелей",
+      "Шумозащитные экраны",
+      "Алюминиевые витражи, окна, двери и Входные группы",
+      "Пластиковые окна и Стеклопакеты",
+      "Строительство из сэндвич-панелей"
+    ],
     "path": "prices/kz/pl-ahmad-group-html-64c80.yaml"
   },
   {
@@ -1609,6 +3103,23 @@
     "access": "free",
     "url": "https://amanat2040.kz/wp-content/uploads/2019/07/%D0%9F%D1%80%D0%B0%D0%B9%D1%81-1.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-amanat-2040-undated-18f53.md",
+    "groups": [
+      "CUMIXAN COLOR SP",
+      "CUMIXAN COLOR ST",
+      "CUMIXAN COLOR HS",
+      "Грунт-краска цинкнаполненная",
+      "CUMIXAN PROTECTIVE ZINC",
+      "CUMIXAN WATERPROOF ZINC",
+      "CUMIXAN WATERPROOF ZINC HS",
+      "CUMIXAN PROTECTIVE SHIFT",
+      "Грунт-краска химически стойкая",
+      "CUMIXAN PRIMAX",
+      "Краска алюминий-наполненная",
+      "Грунт-краска эпоксидная",
+      "CUMIXAN PRO EPOXY",
+      "CUMIXAN ZINC EPOXY"
+    ],
     "path": "prices/kz/pl-amanat-2040-undated-18f53.yaml"
   },
   {
@@ -1622,6 +3133,13 @@
     "access": "free",
     "url": "https://arrianetrade.kz/assets/prices/617-188-nordside_ru.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-arriane-trade-undated-d230b.md",
+    "groups": [
+      "Виниловый сайдинг, софит (подшивка карниза) и комплектующие планки",
+      "Сайдинг c двойным переломом",
+      "J-Профиль",
+      "Доска карнизная с J-профилем"
+    ],
     "path": "prices/kz/pl-arriane-trade-undated-d230b.yaml"
   },
   {
@@ -1635,6 +3153,13 @@
     "access": "free",
     "url": "https://iek.kz/products/price/",
     "source_page": null,
+    "summary": "prices/summaries/pl-iek-kazahstan-html-a3cde.md",
+    "groups": [
+      "Product information search",
+      "Аварийное освещение",
+      "Электроустановочные изделия",
+      "Огнестойкие кабельные линии"
+    ],
     "path": "prices/kz/pl-iek-kazahstan-html-a3cde.yaml"
   },
   {
@@ -1648,6 +3173,23 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/458179_prais_szhatyj.pdf",
     "source_page": "https://kds-almaty.kz/price_lists",
+    "summary": "prices/summaries/pl-kds-undated-291b7.md",
+    "groups": [
+      "БУМАЖНАЯ ПРОДУКЦИЯ",
+      "Полотенца бумажные V сложения (20*200 листов)",
+      "ПОЛОТЕНЦА РУЛОННЫЕ",
+      "ТУАЛЕТНАЯ БУМАГА JUMBO",
+      "ТУАЛЕТНАЯ БУМАГА C, Z УКЛАДКИ",
+      "САЛФЕТКИ ДИСПЕНСЕРНЫЕ",
+      "САЛФЕТКИ",
+      "Салфетки 24*24см, 100 листов",
+      "Салфетки 24*24см 2х слойные, 100 листов",
+      "Салфетки белые сервировочные 33*33, 100 листов",
+      "Салфетки сервировочные 40*40см VIP, 45 листов",
+      "ПРОЧАЯ БУМАЖНАЯ ПРОДУКЦИЯ",
+      "ПРОФ. ХИМИЯ DIVERSEY",
+      "ПРАЧЕЧНАЯ"
+    ],
     "path": "prices/kz/pl-kds-undated-291b7.yaml"
   },
   {
@@ -1661,6 +3203,11 @@
     "access": "free",
     "url": "https://karnerud.kz/files/price_karagandanerud.doc",
     "source_page": "https://karnerud.kz/index.php?mod=price",
+    "summary": "prices/summaries/pl-karnerud-undated-eadee.md",
+    "groups": [
+      "Карабасский каменный карьер",
+      "Смесь щебеночно-гравийно-песчанная для оснований автомобильных дорог и аэродромов, ГОСТ 25607-2009"
+    ],
     "path": "prices/kz/pl-karnerud-undated-eadee.yaml"
   },
   {
@@ -1674,6 +3221,22 @@
     "access": "free",
     "url": "https://mansurov.kz/prays",
     "source_page": null,
+    "summary": "prices/summaries/pl-mansurov-html-a57a8.md",
+    "groups": [
+      "Свяжитесь с отделом продаж: +7 (775) 674-60-08",
+      "Асбестоцементные трубы | Муфты TDM",
+      "Базальтовая минеральная плита Everest EcoBazalt",
+      "Гипсовая штукатурка",
+      "Клей плиточный «TDM 3000»",
+      "Ламинат AGT",
+      "Ламинированная фанера для Опалубки TDM",
+      "Ламинированная фанера для опалубки Свеза",
+      "Минеральная вата в ПЛИТАХ",
+      "Опорные телескопические стойки (Струбцины) для опалубки",
+      "Пеноплэкс Полпан, Комфорт (теплоизоляционные плиты пенополистирол)",
+      "Проволока оцинкованная / колючая",
+      "Профиль оконный | дверной Ideal Plast"
+    ],
     "path": "prices/kz/pl-mansurov-html-a57a8.yaml"
   },
   {
@@ -1687,6 +3250,10 @@
     "access": "free",
     "url": "https://pipe-plast.kz/docs/price-water-gas.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-pipe-plast.kz-undated-d6013.md",
+    "groups": [
+      "Технические характеристики полиэтиленовых труб"
+    ],
     "path": "prices/kz/pl-pipe-plast.kz-undated-d6013.yaml"
   },
   {
@@ -1700,6 +3267,15 @@
     "access": "free",
     "url": "https://www.plastcom.kz/ppk/load/price_new.xls",
     "source_page": "https://www.plastcom.kz/ppk/production/prod_truba/truba_1/",
+    "summary": "prices/summaries/pl-plastcom.kz-undated-afc2a.md",
+    "groups": [
+      "ПП",
+      "Канализация",
+      "ПНД",
+      "Сэндвич",
+      "КПО",
+      "Отделка"
+    ],
     "path": "prices/kz/pl-plastcom.kz-undated-afc2a.yaml"
   },
   {
@@ -1713,6 +3289,11 @@
     "access": "free",
     "url": "https://plastinvest.kz/public/price-lists/polijetilenovye-truby-voda-prays-list.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-plastinvest.kz-undated-23e05.md",
+    "groups": [
+      "Водяные трубы из полиэтилена HDPE 100",
+      "Таблица основных параметров труб"
+    ],
     "path": "prices/kz/pl-plastinvest.kz-undated-23e05.yaml"
   },
   {
@@ -1726,6 +3307,10 @@
     "access": "free",
     "url": "https://sadi.kz/Price/PriceOffers",
     "source_page": null,
+    "summary": "prices/summaries/pl-sadi.kz-html-1a625.md",
+    "groups": [
+      "Канбан доска"
+    ],
     "path": "prices/kz/pl-sadi.kz-html-1a625.yaml"
   },
   {
@@ -1739,6 +3324,23 @@
     "access": "free",
     "url": "https://stal-kap.kz/price/price.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-stal-kap-undated-4c3b8.md",
+    "groups": [
+      "Арматура",
+      "Арматура КЗХ",
+      "Үлесті",
+      "Катанка/қалыпталған",
+      "Қалыпталған / Катанка / Шеңбер / Круг А-I",
+      "Бұрыш/Уголок",
+      "Бұрыш / Уголок",
+      "Швеллер",
+      "Балка",
+      "Труба",
+      "Тоқыма сымы /Проволока вязальная",
+      "Құрыштан жасалған электрмен пісірілген құбырлар / Труба Электросварная ГОСТ 10704-91, 10705-80",
+      "БАЛКА ДВУТАВРОВАЯ",
+      "Труба.проф."
+    ],
     "path": "prices/kz/pl-stal-kap-undated-4c3b8.yaml"
   },
   {
@@ -1752,6 +3354,22 @@
     "access": "free",
     "url": "https://tandaw.kz/upload/iblock/c10/usdqywkmj22u5txotrpkqah7e6zh6tfe.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-tandaw-undated-d0cb7.md",
+    "groups": [
+      "ТРОТУАРНАЯ ПЛИТКА",
+      "И ЭЛЕМЕНТЫ БЛАГОУСТРОЙСТВА",
+      "СТАРЫЙ ГОРОД",
+      "видов плит",
+      "гранит",
+      "КОЛЛЕКЦИИ",
+      "камень",
+      "комплект из 6 видов плит",
+      "комплект из 4 видов плит",
+      "комплект из 3 видов плит",
+      "комплект из 5 видов плит",
+      "плит",
+      "Тротуарные плиты"
+    ],
     "path": "prices/kz/pl-tandaw-undated-d0cb7.yaml"
   },
   {
@@ -1765,6 +3383,23 @@
     "access": "free",
     "url": "https://tandaw.kz/shares/price_astana.pdf",
     "source_page": "https://tandaw.kz/",
+    "summary": "prices/summaries/pl-tandaw-undated-b4ea9.md",
+    "groups": [
+      "плит",
+      "СТАРЫЙ ГОРОД",
+      "из 5 видов плит",
+      "из 6 видов плит",
+      "КОЛЛЕКЦИИ",
+      "Гранит",
+      "камень",
+      "АРЕНА",
+      "ПАРКЕТ",
+      "из 4 видов плит",
+      "ТРИЛИСТНИК",
+      "ПРЯМОУГОЛЬНИК",
+      "УНИ-ДЕКОР",
+      "Тротуарные плиты"
+    ],
     "path": "prices/kz/pl-tandaw-undated-b4ea9.yaml"
   },
   {
@@ -1778,6 +3413,18 @@
     "access": "free",
     "url": "https://vkes.kz/news/5b93fe38844f6748b93afff06d1c956d.xlsx",
     "source_page": "https://vkes.kz/products/ventilyatsiya-i-konditsionirovanie/sistemy-konditsionirovaniya/prays/prays-list-na-konditsionery-gree-i-ditreex/",
+    "summary": "prices/summaries/pl-vkes-undated-0811d.md",
+    "groups": [
+      "Кондиционеры GREE",
+      "Канальные кондиционеры",
+      "Кассетные кондиционеры",
+      "Колонные кондиционеры",
+      "Консольные кондиционеры",
+      "Мобильные кондиционеры",
+      "Мультисплит-системы",
+      "Напольно - потолочные кондиционеры",
+      "Настенные кондиционеры"
+    ],
     "path": "prices/kz/pl-vkes-undated-0811d.yaml"
   },
   {
@@ -1791,6 +3438,21 @@
     "access": "free",
     "url": "https://www.volokno.kz/price/price-list.xlsx?v=1796631018",
     "source_page": "https://www.volokno.kz/price/",
+    "summary": "prices/summaries/pl-volokno.kz-undated-8292e.md",
+    "groups": [
+      "Оптические патчкорды",
+      "Кроссы FDF SM",
+      "Кроссы FDF ОМ1-ОМ2",
+      "Кроссы FDF OM3",
+      "Кроссы FDF OM4",
+      "Кроссы ОРП-32",
+      "Оптический кабель",
+      "Эл.Провода",
+      "Наконечн., хомуты,СИЗ,аксессуар",
+      "Арматура для СИП и Аксессуары",
+      "Арматура для ВОЛС",
+      "Боксы FTTH ОРК"
+    ],
     "path": "prices/kz/pl-volokno.kz-undated-8292e.yaml"
   },
   {
@@ -1804,6 +3466,22 @@
     "access": "free",
     "url": "https://www.almacom.kz/pricelist/pricelist.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-almacom.kz-undated-c6a29.md",
+    "groups": [
+      "Сплит-система; класс A; R410A; стеклянная панель; авторестарт; золотое напыление на",
+      "метра медных труб (инсталляции).",
+      "Настенные кондиционеры almacom - серия LUXURY COMFORT",
+      "Сплит-система; класс A; R410A; ионизация; авторестарт; золотое напыление на",
+      "Сплит-система; класс A; R410A; Wi-Fi (опция); авторестарт; золотое напыление на",
+      "Без соединительных труб (инсталляции).",
+      "Настенные кондиционеры almacom - серия QUALITY GREY",
+      "Сплит-система; класс A; R410A; Wi-Fi; ионизация; авторестарт; золотое напыление на",
+      "Настенные кондиционеры almacom - серия REGULAR 2025",
+      "Сплит-система; класс A; R410A; авторестарт; золотое напыление на теплообменниках; IFEEL",
+      "Настенные кондиционеры almacom - серия REGULAR 2026 NEW!",
+      "на кондиционеры и расходные материалы",
+      "Настенные кондиционеры almacom - серия FAVORITE WI-FI 2026 NEW!"
+    ],
     "path": "prices/kz/pl-almacom.kz-undated-c6a29.yaml"
   },
   {
@@ -1817,6 +3495,23 @@
     "access": "free",
     "url": "https://b2b.ivest.kz/downloads/bz/prices/20130717153410895.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-b2b.ivest.kz-undated-cd585.md",
+    "groups": [
+      "СОДЕРЖАНИЕ",
+      "Шурупы для Г/К, металлического, оконного профиля, дерева, бетона",
+      "Конфирматы, кровельные саморезы, глухари",
+      "Держатели изоляции с пластиковым, металлическим стержнем",
+      "Крепеж для пустотелых материалов",
+      "Крепеж для сантехники",
+      "Шпильки, муфты, хомуты для труб",
+      "Крепления кабелей, металлические, пластиковые",
+      "Болты, мебельные болты, винты",
+      "Профиль, комплектующие к гипсокартону",
+      "Серпянка, лента уплотнительная, сетка строительная",
+      "Стропы для укладки и монтажа труб, погрузочно-разгрузочных работ",
+      "НОВИНКА!",
+      "Шуруп для крепления гипсокартонных плит к металлическому профилю"
+    ],
     "path": "prices/kz/pl-b2b.ivest.kz-undated-cd585.yaml"
   },
   {
@@ -1830,6 +3525,23 @@
     "access": "free",
     "url": "https://www.bolty.kz/price/price.pdf",
     "source_page": "https://www.bolty.kz/",
+    "summary": "prices/summaries/pl-bolty.kz-undated-6d387.md",
+    "groups": [
+      "Болты",
+      "Болты с внутренним шестигранником 8.8",
+      "Стопорные кольца",
+      "В наличии внутренние и наружные стопорные кольца",
+      "Шпилька ремонт. М12/14*1,25*100 головки блока (800 тенге)",
+      "Шпилька ремонт. М12/14*1,25*120 головки блока (800 тенге)",
+      "Шпилька ремонт. М12/14*1,25*170 головки блока (1100 тенге)",
+      "Шпилька ремонт. М12/14*1,25*190 головки блока (1100 тенге)",
+      "Шпилька ремонт. М12/14*1,25*210 головки блока (1100 тенге)",
+      "Шпилька ремонт. М12/16*1,25*120 головки блока (1300 тенге)",
+      "Развальные болты на легковые автомобили",
+      "Направляющие болты на суппорт легкового автомобиля",
+      "Направляющие болты на суппорт фирмы Frenkit, Lynx, Master Kit",
+      "Уголок соединительный"
+    ],
     "path": "prices/kz/pl-bolty.kz-undated-6d387.yaml"
   },
   {
@@ -1843,6 +3555,14 @@
     "access": "free",
     "url": "https://modulprofnastil.kz/images/price.pdf",
     "source_page": "https://modulprofnastil.kz/",
+    "summary": "prices/summaries/pl-modulprofnastil.kz-undated-22291.md",
+    "groups": [
+      "ПОГРУЗКА",
+      "ТОЛЬКО В",
+      "ОТКРЫТЫЕ",
+      "МАШИНЫ",
+      "Профиль для гипсокартона"
+    ],
     "path": "prices/kz/pl-modulprofnastil.kz-undated-22291.yaml"
   },
   {
@@ -1856,6 +3576,17 @@
     "access": "free",
     "url": "https://temir-bolt.kz/price.xlsx",
     "source_page": "https://temir-bolt.kz/",
+    "summary": "prices/summaries/pl-temir-bolt.kz-undated-c3ee6.md",
+    "groups": [
+      "Болты",
+      "Винты",
+      "Гайки",
+      "Дюбель-гвозди",
+      "Саморезы",
+      "Сетка",
+      "Хомуты",
+      "Шпилька"
+    ],
     "path": "prices/kz/pl-temir-bolt.kz-undated-c3ee6.yaml"
   },
   {
@@ -1869,6 +3600,21 @@
     "access": "free",
     "url": "https://www.liderinvest.kz/system/storage/download/price_almatu.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-liderinvest.kz-undated-990cd.md",
+    "groups": [
+      "Фанера,лист",
+      "Балка деревянная двутавровая",
+      "Доска террасная (Decking)Венге,Графит,Орех,Серый",
+      "Ламинированная фанера, лист",
+      "Минеральные плиты IZOTERM, упаковка",
+      "Минеральные плиты MakWool, упаковка",
+      "Минеральные плиты Технониколь, упаковка",
+      "Сетка для армирования штукатурных слоев 32м2 пл.160",
+      "Спанлайт A Ветро-влагозащитная пленка",
+      "Спанлайт B Гидро-пароизоляция",
+      "Экоспан A Ветро-влагозащитная пленка",
+      "Экоспан B Гидро-пароизоляция"
+    ],
     "path": "prices/kz/pl-liderinvest.kz-undated-990cd.yaml"
   },
   {
@@ -1882,6 +3628,10 @@
     "access": "free",
     "url": "http://polimer-truba.kz/media/files/price.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-polimer-truba.kz-undated-7d857.md",
+    "groups": [
+      "на трубу собственного производства"
+    ],
     "path": "prices/kz/pl-polimer-truba.kz-undated-7d857.yaml"
   },
   {
@@ -1895,6 +3645,11 @@
     "access": "restricted",
     "url": "https://prg.kz/document/?doc_id=39130596",
     "source_page": null,
+    "summary": "prices/summaries/pl-kazniisa-prg-html-1286e.md",
+    "groups": [
+      "ССЦ РК 8.04-08-2026 «Сметные цены на строительные материалы, изделия и конструкции. Город Алматы. Книга 1»",
+      "Подтвердите, что вы не робот"
+    ],
     "path": "prices/kz/pl-kazniisa-prg-html-1286e.yaml"
   },
   {
@@ -1908,6 +3663,23 @@
     "access": "restricted",
     "url": "https://prg.kz/document/?doc_id=38035771",
     "source_page": null,
+    "summary": "prices/summaries/pl-kazniisa-prg-html-43e68.md",
+    "groups": [
+      "Прейскурант № 1.2-2026.03 «Строительные материалы, изделия и конструкции» (АО «КазНИИСА», март 2026 года)",
+      "Подтвердите, что вы не робот",
+      "Раздел 214. Металлопрокат и изделия из металла",
+      "Подраздел 214-2. Металлопрокат сортовой и фасонный",
+      "Раздел 215. Лесоматериалы, деревянные изделия",
+      "Подраздел 217-1. Крепежные материалы",
+      "Раздел 218. Инструменты и инвентарь для строительных и монтажных работ",
+      "Подраздел 218-1. Инвентарь для строительных и монтажных работ",
+      "Подраздел 222-1. Сборные железобетонные изделия для стен, колонны, ригели",
+      "Подраздел 223-1. Блоки оконные",
+      "Подраздел 223-2. Блоки дверные",
+      "Подраздел 224-1. Металлические изделия для кровли",
+      "Подраздел 224-2. Неметаллические изделия для кровли",
+      "Раздел 231. Материалы и изделия для облицовки фасадов"
+    ],
     "path": "prices/kz/pl-kazniisa-prg-html-43e68.yaml"
   },
   {
@@ -1921,6 +3693,23 @@
     "access": "free",
     "url": "https://astrec.kz/uploads/files/Price-List.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-astrec-2025-46132.md",
+    "groups": [
+      "РЕШЕНИЕМ ПРАВЛЕНИЯ",
+      "Испытание электрооборудования",
+      "Испытание электрооборудования насосных станций",
+      "Испытание сопротивления изоляции силовой электропроводки и",
+      "электроосвещения на напряжение до 1000В",
+      "провод",
+      "Испытание переносного электрофицированного инструмента и",
+      "Испытание по кабельным линиям 0,4-110кВ",
+      "Определение места повреждения кабеля до 1 кВ",
+      "Определение места повреждения кабеля до 20 кВ",
+      "Определение места повреждения кабеля до 110 кВ",
+      "Определение места повреждения кабеля до 20кВ из сшитого",
+      "Определение места повреждения кабеля по оболочке до 20кВ из",
+      "Определение места повреждения кабеля по оболочке до 110 кВ из"
+    ],
     "path": "prices/kz/pl-astrec-2025-46132.yaml"
   },
   {
@@ -1934,6 +3723,23 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/497065_roznichnyy_prays_ot_2026.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-2026-034ca.md",
+    "groups": [
+      "МЕТАЛЛОЧЕРЕПИЦА",
+      "ДОБОРНЫЕ ЭЛЕМЕНТЫ КРОВЛИ",
+      "Планка J- профиль 10мм (для софита С-8)",
+      "Планка J- профиль 18мм (для софита Эльбрус)",
+      "Планка конек фигурный 280х280 (для профлиста Н35-75)",
+      "Планка торцевая 150х100 (для профлиста СН35-75)",
+      "Снегодержатель трубчатый NewLine 3м",
+      "Труба вентиляционная Viotto",
+      "Труба вентиляционная Viotto, для МЧ, d-110мм, утепленная",
+      "РОЗНИЦА",
+      "ПРОФЛИСТ, ЛИСТ ПЛОСКИЙ",
+      "ПРОФЛИСТ",
+      "ПРОФЛИСТ С8",
+      "ПРОФЛИСТ С10"
+    ],
     "path": "prices/kz/pl-storage.kz.prom.st-2026-034ca.yaml"
   },
   {
@@ -1947,6 +3753,8 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/482966_pl2026.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-2026-8425d.md",
+    "groups": [],
     "path": "prices/kz/pl-storage.kz.prom.st-2026-8425d.yaml"
   },
   {
@@ -1960,6 +3768,13 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/485383_prajs_astana2_05.01.2026.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-2026-83c1f.md",
+    "groups": [
+      "ТРУБЫ АСБЕСТОЦЕМЕНТНЫЕ ХРИЗОТИЛЦЕМЕНТНЫЕ ВТ",
+      "уплотнительными резиновымикольцами ГОСТ 539-80",
+      "HSBKKZKX",
+      "ТРУБЫ АСБЕСТОЦЕМЕНТНЫЕ ХРИЗОТИЛЦЕМЕНТНЫЕ"
+    ],
     "path": "prices/kz/pl-storage.kz.prom.st-2026-83c1f.yaml"
   },
   {
@@ -1973,6 +3788,11 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/503694_prajs_2026g_2.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-2026-bd5e1.md",
+    "groups": [
+      "Гранит",
+      "Колотая брусчатка"
+    ],
     "path": "prices/kz/pl-storage.kz.prom.st-2026-bd5e1.yaml"
   },
   {
@@ -1986,6 +3806,22 @@
     "access": "free",
     "url": "https://zvt.kz/sites/default/files/prays_zv_2026_ot_01_iyulya_2026.pdf",
     "source_page": "https://zvt.kz/content/prays",
+    "summary": "prices/summaries/pl-too-zolotye-vorota-2026-ff7f2.md",
+    "groups": [
+      "VETONIT Теплый Дом плита (1170*610*100)",
+      "ПРОДАЖА СТРОИТЕЛЬНЫХ МАТЕРИАЛОВ",
+      "ТЕПЛОИЗОЛЯЦИОННЫЙ МАТЕРИАЛ ИЗ СТЕКЛОВОЛОКНА (РОССИЯ)VETONIT (ISOVER)",
+      "IZOFIBER Вент-Фасад Ультра 70 (50/100 мм)",
+      "IZOFIBER Вент-Фасад Экстра 90 (50/100 мм)",
+      "IZOFIBER ЭкоФасад-Декор Оптима 130 (50/100)",
+      "IZOFIBER Вент-Фасад Оптима 80 (50/100 мм)",
+      "IZOFIBER ЭкоФасад-Оптима 110 (50/100 мм)",
+      "IZOFIBER ЭкоФасадСтандарт 100 (50/100 мм)",
+      "IZOFIBER ЭкоФасад-Декор 120 (50/100 мм)",
+      "VETONIT Теплый Дом плита (1170*610*50)",
+      "IZOFIBER ЭкоФасад Декор Оптима 140 (50/100)",
+      "Паро-гидроизоляционные пленки (РОССИЯ)"
+    ],
     "path": "prices/kz/pl-too-zolotye-vorota-2026-ff7f2.yaml"
   },
   {
@@ -1999,6 +3835,22 @@
     "access": "free",
     "url": "https://zvt.kz/sites/default/files/prays_zv_2026_ot_04_fevralya_2026.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-too-zolotye-vorota-2026-3933f.md",
+    "groups": [
+      "IZOFIBER ЭкоФасад Декор Оптима 140 (50/100)",
+      "IZOFIBER ЭкоФасад-Декор 120 (50/100 мм)",
+      "VETONIT Теплый Дом плита (1170*610*50)",
+      "IZOFIBER ЭкоФасадСтандарт 100 (50/100 мм)",
+      "IZOFIBER ЭкоФасад-Оптима 110 (50/100 мм)",
+      "IZOFIBER Вент-Фасад Оптима 80 (50/100 мм)",
+      "IZOFIBER ЭкоФасад-Декор Оптима 130 (50/100)",
+      "IZOFIBER Вент-Фасад Экстра 90 (50/100 мм)",
+      "ТЕПЛОИЗОЛЯЦИОННЫЙ МАТЕРИАЛ ИЗ СТЕКЛОВОЛОКНА (РОССИЯ)VETONIT (ISOVER)",
+      "IZOFIBER Вент-Фасад Ультра 70 (50/100 мм)",
+      "ПРОДАЖА СТРОИТЕЛЬНЫХ МАТЕРИАЛОВ",
+      "VETONIT Теплый Дом плита (1170*610*100)",
+      "Ветро-влагозащитные пленки (РОССИЯ)"
+    ],
     "path": "prices/kz/pl-too-zolotye-vorota-2026-3933f.yaml"
   },
   {
@@ -2012,6 +3864,11 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/521078_prajs_bazovyj_ot_19.10.2026.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-2026-10-19-4277a.md",
+    "groups": [
+      "БАЗОВЫЙ ОПТОВЫЙ",
+      "ВОДЯНЫЕ ПОЛОТЕНЦЕСУШИТЕЛИ ИЗ НЕРЖАВЕЮЩЕЙ СТАЛИ"
+    ],
     "path": "prices/kz/pl-storage.kz.prom.st-2026-10-19-4277a.yaml"
   },
   {
@@ -2025,6 +3882,23 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/504735_gk_13_05_2026_rts.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-2026-05-13-d9256.md",
+    "groups": [
+      "РОЗНИЦА",
+      "Лоток пластиковый SteePlain DN100 H55 с",
+      "Лоток пластиковый SteePlain DN100 H100 с",
+      "Лоток пластиковый SteeStart DN100 H55",
+      "Лоток пластиковый SteeStart DN100 H80",
+      "Лоток пластиковый SteeStart DN100 H120",
+      "Лоток пластиковый SteeStart DN100 H180",
+      "Крепеж для пластикового лотка DN100",
+      "DN100 A15 под крепеж",
+      "Лоток пластиковый SteeStart DN100 H93",
+      "Лоток пластиковый SteeStart DN100 H133",
+      "Лоток пластиковый SteeStart DN100 H193",
+      "Лоток пластиковый SteeProPlast DN100 H69",
+      "Лоток пластиковый SteeProPlast DN100 H94"
+    ],
     "path": "prices/kz/pl-storage.kz.prom.st-2026-05-13-d9256.yaml"
   },
   {
@@ -2038,6 +3912,23 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/497975_prays_list_alma_profile_21.04.2026.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-2026-04-21-429b3.md",
+    "groups": [
+      "Трубчатый снегодержатель",
+      "Саморез со сверлом (крашенный)",
+      "Металлочерепица Трамонтана",
+      "Металлочерепица Stella Матовый",
+      "Гидроизоляционная",
+      "ветрозащитная",
+      "Пароизоляция (70м2)",
+      "Металлочерепица Андалузия",
+      "Доборные элементы к металлочерепице",
+      "Металлочерепица Монтерроса",
+      "Металлочерепица Супермонтеррей",
+      "Металлочерепица",
+      "Сопутствующие товары к кровле",
+      "Паро-гидроизоляция (70м2)"
+    ],
     "path": "prices/kz/pl-storage.kz.prom.st-2026-04-21-429b3.yaml"
   },
   {
@@ -2051,6 +3942,22 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/489092_prajs_list_yunajted_termo_ot_15.03.2026_goda..pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-2026-03-15-feded.md",
+    "groups": [
+      "Полипропиленовые трубы и фитинги для систем Канализации",
+      "Loctite, Loxeal, Сантехмастер - Герметизация реьбовых соединений",
+      "Fusitek - ППР трубы и фитинги (цвет СЕРЫЙ) РАСПРОДАЖА!",
+      "Klemme - хомуты для труб и комплектующие РАСПРОДАЖА!",
+      "Varmega, RBM, ICMA - Арматура (про-во Италия) РАСПРОДАЖА!",
+      "Royal Thermo - Секционные радиаторы, бойлеры косвенного нагрева",
+      "BJORNE - Стальные панельные радиаторы",
+      "VARMEGA - Арматура: предохранительная, смесительная… Новинки!",
+      "VARMEGA - Радиаторная Арматура Есть Новинки!",
+      "FUSITEK - Полипропиленовые трубы и фитинги",
+      "VARMEGA - Inox Press - Трубы и фитинги из нержавеющей стали",
+      "Varmega - Краны, фильтра, обратные клапана…. РАСПРОДАЖА!",
+      "K-Flex - Теплоизоляция для труб"
+    ],
     "path": "prices/kz/pl-storage.kz.prom.st-2026-03-15-feded.yaml"
   },
   {
@@ -2064,6 +3971,10 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/480252_prajs_na_pryamougolnye_vo__dy_ot_13.01.2026_goda.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-2026-01-13-dde2e.md",
+    "groups": [
+      "Воздуховод прямоугольный из листовой оцинкованной стали"
+    ],
     "path": "prices/kz/pl-storage.kz.prom.st-2026-01-13-dde2e.yaml"
   },
   {
@@ -2077,6 +3988,23 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/486489_prajs_belyj_dom_05.01.2026_compressed.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-2026-01-05-a7517.md",
+    "groups": [
+      "ЭКОСНЕЖКА",
+      "краска для внутренних и наружных работ. Расход: 120-180 г/м² в один слой.",
+      "Акриловая краска для окрашивания фасадов. Может также использоваться внутри помещений с",
+      "FAСADE",
+      "Моющаяся акриловая краска для окрашивания стен и потолков внутри помещений с высокой",
+      "SUPER",
+      "Протирающаяся матовая акриловая краска для окрашивания стен и потолков внутри",
+      "STANDARD",
+      "Силиконовая самоочищающаяся краска для наружных стен. Обладает сильным водо- и",
+      "SILICONE+",
+      "Универсальная суперэластичная гидроизоляционная латексная краска. Для современного",
+      "капитального или косметического ремонта внутри и снаружи помещения, для гидроизоляции",
+      "РЕЗИНОВАЯ КРАСКА (белая, голубая, шоколадная)",
+      "Акриловая полупрозрачная краска для наружных и внутренних работ. Расход: 120-250 г/м² в"
+    ],
     "path": "prices/kz/pl-storage.kz.prom.st-2026-01-05-a7517.yaml"
   },
   {
@@ -2090,6 +4018,23 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/490183_prajs_list_ot_01.01.26.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-2026-01-01-ca427.md",
+    "groups": [
+      "Блоки подвала (ФБС)",
+      "ФБС9-3-6т",
+      "ФБС9.4.6Т",
+      "ФБС9.5.6Т",
+      "ФБС9.6.6Т",
+      "ФБС12.4.3Т",
+      "ФБС12.5.3Т",
+      "ФБС12.6.3т",
+      "ФБС12.4.6Т",
+      "ФБС12.5.6Т",
+      "ФБС12.6.6т",
+      "ФБС24.3.6Т",
+      "ФБС24.4.6Т",
+      "ФБС24.5.6Т"
+    ],
     "path": "prices/kz/pl-storage.kz.prom.st-2026-01-01-ca427.yaml"
   },
   {
@@ -2103,6 +4048,23 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/476047_prajs_opt_iyul_2025_1.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-2025-01-81ec6.md",
+    "groups": [
+      "в комплекте с электроприводом Ру 10 Китай (подключение 380 вольт)",
+      "под электропривод Ру 16 Россия",
+      "электропривода Россия (подключение 380 вольт)",
+      "присоединение к трубопроводу: фланцевое",
+      "РОССИЯ",
+      "КИТАЙ Ру 16 в комплекте с электроприводом (подключение 380 вольт)",
+      "с электроприводом",
+      "ВОДА / ПАР LD РОССИЯ",
+      "ГАЗ LD РОССИЯ",
+      "кран шаровой испульзуется в качестве запорной трубопроводной арматуры",
+      "среда: вода, пар, газ; присоединение к трубопроводу: муфтовое (резьбовое)",
+      "клапаны (вентили) запорные латунные муфтовые Ру 16",
+      "клапаны (вентили) запорные чугунные Ру 16 Россия / Китай",
+      "клапан предназначен для установки на трубопроводах в качестве запорного устройства"
+    ],
     "path": "prices/kz/pl-storage.kz.prom.st-2025-01-81ec6.yaml"
   },
   {
@@ -2116,6 +4078,22 @@
     "access": "free",
     "url": "https://zvt.kz/sites/default/files/prays_zv_mart2024.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-too-zolotye-vorota-2024-bd472.md",
+    "groups": [
+      "ISOVER Теплый Дом плита (1170*610*100)",
+      "IZOFIBER Вент-Фасад 90 (50/100 мм)",
+      "IZOFIBER Вент-Фасад 80 (50/100 мм)",
+      "ПРОДАЖА СТРОИТЕЛЬНЫХ МАТЕРИАЛОВ",
+      "ТЕПЛОИЗОЛЯЦИОННЫЙ МАТЕРИАЛ ИЗ СТЕКЛОВОЛОКНА (РОССИЯ)",
+      "IZOFIBER Вент-Фасад 70 (50/100 мм)",
+      "ISOVER Теплый Дом плита (1170*610*50)",
+      "IZOFIBER ЭкоФасадСтандарт 100 (50/100 мм)",
+      "IZOFIBER ЭкоФасад-Оптима 110 (50/100 мм)",
+      "IZOFIBER ЭкоФасад-Декор Оптима 130 (50/100 мм)",
+      "IZOFIBER ЭкоФасадПроф 140 (50/100 мм)",
+      "IZOFIBER ЭкоФасад-Декор 120 (50/100 мм)",
+      "Паро-гидроизоляционные пленки (РОССИЯ)"
+    ],
     "path": "prices/kz/pl-too-zolotye-vorota-2024-bd472.yaml"
   },
   {
@@ -2129,6 +4107,20 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/389311_aktualnyj_prajs_nastennyh__itsionerov_06.03.2024.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-2024-03-06-75b77.md",
+    "groups": [
+      "OTEX OWM-07TI INVERTER",
+      "MIDEA AFI-08N8C3 INVERTER",
+      "OTEX OWM-09TI INVERTER",
+      "MIDEA MSAG-09HRN1",
+      "LG AP09RK INVERTER",
+      "OTEX OWM-12TI INVERTER",
+      "MIDEA MSAG-12HRN1",
+      "LG D12TT INVERTER",
+      "LG B12TS INVERTER",
+      "MIDEA FOREST MSAFA-18HRN8",
+      "ПРИ ЗАКАЗЕ БОЛЬШЕ 5-ТИ ЕДИНИЦ. ПРЕДУСМАТРИВАЕТСЯ ИНДИВИДУАЛЬНАЯ СКИДКА!!!!"
+    ],
     "path": "prices/kz/pl-storage.kz.prom.st-2024-03-06-75b77.yaml"
   },
   {
@@ -2142,6 +4134,23 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/266918_prajs_list_kaz_mega_vent_maj_2022.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-2022-cf628.md",
+    "groups": [
+      "ИНФОРМАЦИЯ ПО ПРАЙС-ЛИСТУ",
+      "INFORMATION",
+      " PRICES ARE INDICATED WITH VAT, KZT.",
+      " PICTURE OF THE PRODUCT IN PRICE LIST MAY DIFFER FROM ORIGINAL GOODS.",
+      "Вентиляционные решетки",
+      "Окраска порошковая, цвет белый (RAL 9016).",
+      "По заказу можно выбрать другой цвет окраски.",
+      "приточных или вытяжных вентиляционных",
+      "кондиционирования, вентиляции и отопления.",
+      "удаления воздуха системами вентиляции и",
+      "кондиционирования в помещениях любого",
+      "EGG-M",
+      "Переточная (дверная) решетка DG. Дугообразная (полукруглая) решетка КВО.",
+      "приточно-вытяжных системах вентиляции"
+    ],
     "path": "prices/kz/pl-storage.kz.prom.st-2022-cf628.yaml"
   },
   {
@@ -2155,6 +4164,10 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/200238_novyj_prajs_list_iyul_roz__etseptura_ot_28.07.20.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-2020-07-28-64ad3.md",
+    "groups": [
+      "на вибропрессованную тротуарную плитку (брусчатку)"
+    ],
     "path": "prices/kz/pl-storage.kz.prom.st-2020-07-28-64ad3.yaml"
   },
   {
@@ -2168,6 +4181,22 @@
     "access": "free",
     "url": "https://zvt.kz/sites/default/files/prays_list_zolotye_vorota_26_03_2019.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-too-zolotye-vorota-2019-03-26-a9d42.md",
+    "groups": [
+      "ISOVER Теплый Дом плита(1170*610*50)14 листов",
+      "ISOVER Тихий Дом (1170*610*50)14 листов",
+      "ТЕПЛОИЗОЛЯЦИОННЫЙ МАТЕРИАЛ ИЗ СТЕКЛОВОЛОКНА (РОССИЯ)",
+      "ПРОДАЖА СТРОИТЕЛЬНЫХ МАТЕРИАЛОВ",
+      "ИЗОВЕР МАСТЕР ТЕПЛЫХ СТЕН",
+      "ИЗОВЕР МАСТЕР АКУСТИКИ",
+      "ИЗОВЕР ВЕНТИ ОПТИМАЛ",
+      "ИЗОВЕР ФАСАД МАСТЕР (1000*600*50/100)",
+      "ИЗОВЕР КАРКАСНЫЙ ДОМ",
+      "ИЗОВЕР МАСТЕР ТЕПЛЫХ КРЫШ",
+      "СПАНЛАЙТ D",
+      "NEOSPAN А",
+      "ЭКОСПАН B"
+    ],
     "path": "prices/kz/pl-too-zolotye-vorota-2019-03-26-a9d42.yaml"
   },
   {
@@ -2181,6 +4210,23 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/115708_prajs_13.02.18g.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-2018-02-13-1fc5f.md",
+    "groups": [
+      "АКСЕССУАРЫ К РАДИАТОРАМ",
+      "АКСЕССУАРЫ К РАДИАТОРАМ КИТАЙ 2012",
+      "Кронштейн для радиатора анкерный завод Китай",
+      "Кронштейн для радиатора угловой (левый)",
+      "Кронштейн для радиатора угловой (правый)",
+      "Монтажный комплект 1/2 (с анкерными",
+      "Монтажный комплект 1/2 завод Китай",
+      "Монтажный комплект 3/4 (с анкерными",
+      "Монтажный комплект 3/4 завод Китай",
+      "Заглушка радиаторная д.25",
+      "Кронштейн анкерный радиаторный",
+      "Кронштейн для Польских радиаторов (2шт-пара)",
+      "Кронштейн радиаторный KINHIL левый заводской",
+      "Кронштейн радиаторный KINHIL правый заводской"
+    ],
     "path": "prices/kz/pl-storage.kz.prom.st-2018-02-13-1fc5f.yaml"
   },
   {
@@ -2194,6 +4240,23 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/72013_prajs.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-undated-e4616.md",
+    "groups": [
+      "КОММЕРЧЕСКОЕ ПРЕДЛОЖЕНИЕ",
+      "Налаженный контакт с поставщиками позволяет производить поставку под заказ пиломатериала любого",
+      "БРУС, ДОСКА ОБРЕЗНАЯ 1 СОРТ зел. (СОСНА)",
+      "БРУС, ДОСКА ОБРЕЗНАЯ 2-3 СОРТ (СОСНА)",
+      "БРУС 150х150,длина 6 м.",
+      "ДОСКА НЕОБРЕЗНАЯ 1СОРТ (СОСНА)",
+      "БРУС - изготовление под заказ по 100% предоплате.",
+      "БРУС 1 сорт зел.",
+      "БРУС 2-3 сорт",
+      "БРУС 70х50",
+      "БРУС 50х50",
+      "БРУС 50х40",
+      "БРУС 50х30",
+      "БРУС 50х200"
+    ],
     "path": "prices/kz/pl-storage.kz.prom.st-undated-e4616.yaml"
   },
   {
@@ -2207,6 +4270,18 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/216388_prajs_list_asfour.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-undated-31720.md",
+    "groups": [
+      "Египет (Люстры Asfour)",
+      "Wall bracket 40*20 Gold бра",
+      "Wall bracket 46*50 Gold/Grey бра",
+      "Wall bracket 64*62 Gold бра в бильярдные комнаты",
+      "БРА 34/3",
+      "БРА 535/2",
+      "БРА настенная Н40Q35",
+      "Люстра Q70H50",
+      "Люстра светильник настенный 20*30 2064/1/СМЛ"
+    ],
     "path": "prices/kz/pl-storage.kz.prom.st-undated-31720.yaml"
   },
   {
@@ -2220,6 +4295,23 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/464227_prais_qaztrub.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-undated-3a861.md",
+    "groups": [
+      "Труба д.20",
+      "Труба д.25",
+      "Труба д.32",
+      "Труба д.40",
+      "Труба д.50",
+      "Труба д.63",
+      "Труба д.75",
+      "Труба д.90",
+      "Труба д.110",
+      "Труба д.125",
+      "Труба д.140",
+      "Труба д.160",
+      "Труба д.180",
+      "Труба д.200"
+    ],
     "path": "prices/kz/pl-storage.kz.prom.st-undated-3a861.yaml"
   },
   {
@@ -2233,6 +4325,14 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/517110_maqcom_prajs_sentyabr_26.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-undated-4a2f0.md",
+    "groups": [
+      "MAQCOM",
+      "КОММЕРЧЕСКОЕ ПРЕДЛОЖЕНИЕ",
+      "Бутовый Камень",
+      "Щебеночно-песчано-гравийная смесь ЩПГС",
+      "ЩПЦС (Щеб.-песчано-цементная смесь)"
+    ],
     "path": "prices/kz/pl-storage.kz.prom.st-undated-4a2f0.yaml"
   },
   {
@@ -2246,6 +4346,14 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/518911_maqcom_prajs_oktyabr_26.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-undated-7268c.md",
+    "groups": [
+      "MAQCOM",
+      "КОММЕРЧЕСКОЕ ПРЕДЛОЖЕНИЕ",
+      "Бутовый Камень",
+      "Щебеночно-песчано-гравийная смесь ЩПГС",
+      "ЩПЦС (Щеб.-песчано-цементная смесь)"
+    ],
     "path": "prices/kz/pl-storage.kz.prom.st-undated-7268c.yaml"
   },
   {
@@ -2259,6 +4367,14 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/466462_maqcom_prajs_sentyabr_25.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-undated-b4422.md",
+    "groups": [
+      "MAQCOM",
+      "КОММЕРЧЕСКОЕ ПРЕДЛОЖЕНИЕ",
+      "Бутовый Камень",
+      "Щебеночно-песчано-гравийная смесь ЩПГС",
+      "ЩПЦС (Щеб.-песчано-цементная смесь)"
+    ],
     "path": "prices/kz/pl-storage.kz.prom.st-undated-b4422.yaml"
   },
   {
@@ -2272,6 +4388,23 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/337939_obschij_prajs_ts.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-undated-b83b8.md",
+    "groups": [
+      "ГРУНТОВКА ПО ДЕРЕВУ ЭПОКСИДНАЯ СМОЛА",
+      "СУПЕРГЛЯНЦЕВЫЙ",
+      "ЭМАЛЬ РАДИАТОРНАЯ",
+      "МОКРОГО КАМНЯ",
+      "БЕЗ ЗАПАХА",
+      "СУПЕРГЛЯНЦЕВАЯ",
+      "ВОДОСТОЙКАЯ",
+      "ВЫСОКОГЛЯНЦЕВЫЙ",
+      "ЭФФЕКТ",
+      "УНИВЕРСАЛЬНАЯ",
+      "ДЕРЕВУ ЛАТЕКСНАЯ",
+      "АЛКИДНО-УРУТАНОВЫЙ",
+      "ЛАК ПО КАМНЮ",
+      "ЭМАЛЬ АКРИЛОВАЯ"
+    ],
     "path": "prices/kz/pl-storage.kz.prom.st-undated-b83b8.yaml"
   },
   {
@@ -2285,6 +4418,23 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/206899_prajs_kontur_polipropilen.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-undated-e97f2.md",
+    "groups": [
+      "PPR Труба PN10 D20 КОНТУР",
+      "PPR Труба PN10 D25 КОНТУР",
+      "PPR Труба PN10 D32 КОНТУР",
+      "PPR Труба PN10 D40 КОНТУР",
+      "PPR Труба PN10 D50 КОНТУР",
+      "PPR Труба PN10 D63 КОНТУР",
+      "PPR Труба PN10 D75 КОНТУР",
+      "PPR Труба PN10 D90 КОНТУР",
+      "PPR Труба PN10 D110 КОНТУР",
+      "PPR Труба PN20 D20 КОНТУР",
+      "PPR Труба PN20 D25 КОНТУР",
+      "PPR Труба PN20 D32 КОНТУР",
+      "PPR Труба PN20 D40 КОНТУР",
+      "PPR Труба PN20 D50 КОНТУР"
+    ],
     "path": "prices/kz/pl-storage.kz.prom.st-undated-e97f2.yaml"
   },
   {
@@ -2298,6 +4448,23 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/191736_prajs_list_apk.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-undated-ea001.md",
+    "groups": [
+      "Услуги электромонтажа от АПК Энерго",
+      "Тепловизионное обследование электрооборудования",
+      "Измерение сопротивления изоляции кабелей и электрооборудования",
+      "Прозвонка электропроводок",
+      "Акт обследования электросети",
+      "Сопротивления кабельных линий",
+      "Технический отчет Профилактические испытания электрооборудования",
+      "Измерители сопротивления изоляции",
+      "Испытания электрооборудования",
+      "Профилактические испытания электрооборудования",
+      "Испытания диэлектрических перчаток",
+      "Ящик для инструментов",
+      "Средства индивидуальной защиты для электрика",
+      "Диэлектрические перчатки"
+    ],
     "path": "prices/kz/pl-storage.kz.prom.st-undated-ea001.yaml"
   },
   {
@@ -2311,6 +4478,23 @@
     "access": "free",
     "url": "https://vdbuildcorp.kz/sites/default/files/common/prays_list_2_0.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-vd-build-corp-undated-11b56.md",
+    "groups": [
+      "ТРУБЫ МЕТАЛЛОПРОКАТ",
+      "КИРПИЧ",
+      "КЕРАМИЧЕСКИЙ ПОЛНОТЕЛЫЙ/ПУСТОТЕЛЫЙ",
+      "Труба ф 15(21.3)",
+      "Труба ф 20(27)",
+      "Труба ф 25",
+      "Труба ф 32 (42)",
+      "Труба ф 40 (48)",
+      "Труба ф 50(60)",
+      "ТРУБА ВГП ГОСТ 3262‐75",
+      "САМОВЫВОЗ, ДОСТАВКА ТРАНСПОРТОМ/ВАГОНАМИ П",
+      "Труба ф 15",
+      "Труба ф 20",
+      "Труба ф 32"
+    ],
     "path": "prices/kz/pl-vd-build-corp-undated-11b56.yaml"
   },
   {
@@ -2324,6 +4508,22 @@
     "access": "free",
     "url": "https://spkkz.kz/sites/default/files/prays_spk_astana_1.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-spk-undated-81881.md",
+    "groups": [
+      "Катанка",
+      "Арматура 18",
+      "Арматура 28",
+      "Арматура 32",
+      "Арматура 16",
+      "Арматура 20",
+      "Арматура 22",
+      "Арматура 25",
+      "Труба Ø219",
+      "Труба Ø325",
+      "Труба Ø273",
+      "Труба Ø114",
+      "Труба Ø127"
+    ],
     "path": "prices/kz/pl-spk-undated-81881.yaml"
   },
   {
@@ -2337,6 +4537,13 @@
     "access": "free",
     "url": "https://stroykam.kz/files/price_stroykam.doc",
     "source_page": "https://stroykam.kz/",
+    "summary": "prices/summaries/pl-stroykam-undated-4cc7d.md",
+    "groups": [
+      "Щебень и гравий фракционированный, ГОСТ 8267-93",
+      "Щебень для балластного слоя железнодорожного пути, ГОСТ 7392-2014",
+      "Песок из отсевов дробления, ГОСТ 31424-2010",
+      "Смесь щебеночно-гравийно-песчаная, ГОСТ 25607-2009"
+    ],
     "path": "prices/kz/pl-stroykam-undated-4cc7d.yaml"
   },
   {
@@ -2350,6 +4557,22 @@
     "access": "free",
     "url": "https://zvt.kz/content/prays",
     "source_page": null,
+    "summary": "prices/summaries/pl-too-zolotye-vorota-html-38696.md",
+    "groups": [
+      "Способы оплаты:",
+      "Теплоизоляция (47)",
+      "Минераловатная плита Izowool (7)",
+      "Теплоплита (1)",
+      "Минераловатная плита IZOFIBER (10)",
+      "Минераловатная плита VETONIT (13)",
+      "Комплектующие материалы для теплоизоляции (14)",
+      "Пароизоляционные и гидро-ветрозащитные плёнки (19)",
+      "Ветро-влагозащитные плёнки (7)",
+      "Паро-гидроизоляционные плёнки (8)",
+      "Отражающие гидро-пароизоляционные плёнки (4)",
+      "Гидроизоляция (37)",
+      "ПВХ мембрана (10)"
+    ],
     "path": "prices/kz/pl-too-zolotye-vorota-html-38696.yaml"
   },
   {
@@ -2363,6 +4586,8 @@
     "access": "free",
     "url": "https://penetron.kz/wp-content/uploads/2022/05/%D0%BF%D1%80%D0%B0%D0%B8%CC%86%D1%81-2022.pdf",
     "source_page": "https://penetron.kz/",
+    "summary": "prices/summaries/pl-penetron.kz-2022-52d23.md",
+    "groups": [],
     "path": "prices/kz/pl-penetron.kz-2022-52d23.yaml"
   },
   {
@@ -2376,6 +4601,18 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/517398_prajs_dlya_klienta_op_ot_24.09.26.xlsx",
     "source_page": "https://almatyenergo.kz/price_lists",
+    "summary": "prices/summaries/pl-a-energo-2026-09-24-02d80.md",
+    "groups": [
+      "квт",
+      "квт муфты",
+      "ЗЭТАРУС",
+      "ЗЭТАРУС муфты",
+      "ЭРГ ОПТИМА",
+      "ЭРГ",
+      "протон",
+      "hoegert",
+      "Zkabel муфты"
+    ],
     "path": "prices/kz/pl-a-energo-2026-09-24-02d80.yaml"
   },
   {
@@ -2389,6 +4626,11 @@
     "access": "free",
     "url": "https://elcabtrade.kz/wp-content/uploads/2022/12/%D0%9F%D1%80%D0%B0%D0%B9%D1%81-%D0%AD%D0%BB%D0%9A%D0%B0%D0%B1%D0%A2%D1%80%D0%B5%D0%B9%D0%B4-12.12.2022.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-elkabtreyd-2022-12-12-55ed7.md",
+    "groups": [
+      "СИП-4 ГОСТ НЕ СШИВ. СВЕТОСТАБ. ПЭ",
+      "АВБШВ"
+    ],
     "path": "prices/kz/pl-elkabtreyd-2022-12-12-55ed7.yaml"
   },
   {
@@ -2402,6 +4644,18 @@
     "access": "free",
     "url": "https://storage.kz.prom.st/174780_prajs_list_na_kabelnye_lotki_2020.pdf",
     "source_page": "https://kazmegavent.satu.kz/price_lists",
+    "summary": "prices/summaries/pl-kaz-mega-vent-2020-7a5b8.md",
+    "groups": [
+      "КАБЕЛЬНЫЕ ЛОТКИ И КОМПЛЕКТУЮЩИЕ",
+      "на кабельные лотки и комплектующие.",
+      "Перфорированные кабельные лотки LNT (стандартного типа)",
+      "Перфорированные кабельные лотки LUT (усиленного типа)",
+      "ПОДВЕСНЫЕ ЭЛЕМЕНТЫ",
+      "РАЗМЕРЫ",
+      "Кабельные лотки лестничного типа KLL",
+      "Поворот горизонтальный лестничный 90° PGL",
+      "Напольный кабельный канал NKK"
+    ],
     "path": "prices/kz/pl-kaz-mega-vent-2020-7a5b8.yaml"
   },
   {
@@ -2415,6 +4669,13 @@
     "access": "free",
     "url": "https://almatyenergo.kz/price_lists",
     "source_page": null,
+    "summary": "prices/summaries/pl-a-energo-html-40b38.md",
+    "groups": [
+      "Кабельные муфты «НПП ЭРГ»",
+      "Кабельные муфты КВТ",
+      "Кабельные муфты Zkabel",
+      "Кабельные муфты НПП ЭРГ"
+    ],
     "path": "prices/kz/pl-a-energo-html-40b38.yaml"
   },
   {
@@ -2428,6 +4689,11 @@
     "access": "free",
     "url": "https://kazelektrokabel.kz/assets/uploads/price.xlsx",
     "source_page": "https://kazelektrokabel.kz/price-for-kabel.html",
+    "summary": "prices/summaries/pl-kazelektrokabel-undated-0b200.md",
+    "groups": [
+      "Лист2",
+      "Лист3"
+    ],
     "path": "prices/kz/pl-kazelektrokabel-undated-0b200.yaml"
   },
   {
@@ -2441,6 +4707,10 @@
     "access": "free",
     "url": "https://elcabtrade.kz/wp-content/uploads/2026/04/%D0%9F%D1%80%D0%B0%D0%B9%D1%81-%D0%AD%D0%BB%D0%9A%D0%B0%D0%B1%D0%A2%D1%80%D0%B5%D0%B9%D0%B4.pdf",
     "source_page": null,
+    "summary": "prices/summaries/pl-elkabtreyd-undated-35ffc.md",
+    "groups": [
+      "АВБШВ"
+    ],
     "path": "prices/kz/pl-elkabtreyd-undated-35ffc.yaml"
   }
 ]

@@ -11,3 +11,9 @@ checked: '2026-12-07'
 url: https://kaz-temir.kz/price-list/
 source_page: null
 notes: Страница со списком прайс-листов; проверена 2026-12-07 (HTTP 200).
+groups:
+- Заказать звонок
+- Задать вопрос специалисту
+- Отправить заявку на трубы
+- Ваша заявка отправлена
+summary: prices/summaries/pl-kaztemir-html-909da.md

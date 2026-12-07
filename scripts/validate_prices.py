@@ -43,7 +43,7 @@ CATEGORIES = {
 }
 REQUIRED = {
     "id", "supplier", "title", "category", "format", "date", "status",
-    "access", "jurisdiction", "checked", "url",
+    "access", "jurisdiction", "checked", "url", "summary", "groups",
 }
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9.\-]*$")
 DATE_RE = re.compile(r"^\d{4}(-\d{2}(-\d{2})?)?$")
@@ -81,6 +81,17 @@ def check_card(card: dict, path: Path) -> list[str]:
         errors.append(f"url не http(s): {card.get('url')!r}")
     if card.get("source_page") is not None and not is_url(card.get("source_page")):
         errors.append(f"source_page не http(s): {card.get('source_page')!r}")
+    summary = card.get("summary")
+    expected_summary = f"prices/summaries/{cid}.md"
+    if summary != expected_summary:
+        errors.append(f"summary должен быть {expected_summary!r}: {summary!r}")
+    elif not (ROOT / summary).is_file():
+        errors.append(f"summary-файл не найден: {summary}")
+    groups = card.get("groups")
+    if not isinstance(groups, list) or not all(isinstance(g, str) and g.strip() for g in groups):
+        errors.append(f"groups должен быть списком непустых строк: {groups!r}")
+    elif len(groups) != len({g.lower() for g in groups}):
+        errors.append("groups содержит повторы без учёта регистра")
     date = card.get("date")
     if date is not None and not (isinstance(date, str) and DATE_RE.match(date)):
         errors.append(f"date должен быть YYYY, YYYY-MM, YYYY-MM-DD или null: {date!r}")

@@ -49,7 +49,7 @@ python3 scripts/check_status.py --id sp-60.13330.2020
 
 ## Прайс-листы Казахстана
 
-[prices/README.md](prices/README.md) - каталог коммерческих и сметных прайс-листов: Dozor, SADI, ЖБИ, кровля, металлопрокат, трубы, электрика, отделка и другие. В карточке поставщик, дата, формат и прямая ссылка; PDF и таблицы в репозитории не хранятся. Архивные прайсы помечены отдельно.
+[prices/README.md](prices/README.md) - каталог коммерческих и сметных прайс-листов: Dozor, SADI, ЖБИ, кровля, металлопрокат, трубы, электрика, отделка и другие. В карточке поставщик, дата, формат и прямая ссылка; PDF и таблицы в репозитории не хранятся. У каждого прайса есть выжимка по группам товаров в `prices/summaries/`; если структуру файла распознать не удалось, это указано прямо. Архивные прайсы помечены отдельно.
 
 ```bash
 python3 scripts/validate_prices.py --links
@@ -131,7 +131,7 @@ See [docs/maintenance.md](docs/maintenance.md) for the maintenance rules and [do
 
 ## Kazakhstan price lists
 
-[prices/README.md](prices/README.md) catalogs supplier and estimate price lists: Dozor, SADI, concrete, roofing, steel, pipes, electrical, finishing and more. Each card stores the supplier, date, format and a direct link; PDFs and spreadsheets are not stored in the repository. Archived price lists are marked separately.
+[prices/README.md](prices/README.md) catalogs supplier and estimate price lists: Dozor, SADI, concrete, roofing, steel, pipes, electrical, finishing and more. Each card stores the supplier, date, format and a direct link; PDFs and spreadsheets are not stored in the repository. Every list has a product-group summary in `prices/summaries/`; when the file structure could not be extracted, the summary says so. Archived price lists are marked separately.
 
 ```bash
 python3 scripts/validate_prices.py --links

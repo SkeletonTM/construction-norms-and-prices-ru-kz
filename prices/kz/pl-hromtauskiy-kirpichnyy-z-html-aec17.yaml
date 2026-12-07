@@ -11,3 +11,10 @@ checked: '2026-12-07'
 url: https://hkz.satu.kz/price_lists
 source_page: null
 notes: Страница со списком прайс-листов; проверена 2026-12-07 (HTTP 200).
+groups:
+- Объекты из нашего кирпича
+- Керамический кирпич
+- Калькулятор расчета кирпича
+- Одинарный кирпич
+- Утолщенный кирпич
+summary: prices/summaries/pl-hromtauskiy-kirpichnyy-z-html-aec17.md

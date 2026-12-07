@@ -36,6 +36,17 @@ class PriceLists(unittest.TestCase):
         index = json.loads(index_path.read_text(encoding="utf-8"))
         self.assertEqual(len(index), len(cards))
         self.assertEqual({row["id"] for row in index}, set(cards))
+        self.assertTrue(all(row.get("summary") for row in index))
+        self.assertTrue(all(isinstance(row.get("groups"), list) for row in index))
+
+    def test_every_card_has_summary_file(self):
+        cards, errors = validate_prices.load_cards()
+        self.assertEqual(errors, [], f"ошибки схемы прайс-листов: {errors[:10]}")
+        broken = [
+            cid for cid, card in cards.items()
+            if not (ROOT / card["summary"]).is_file()
+        ]
+        self.assertEqual(broken, [], f"нет выжимки для карточек: {broken[:10]}")
 
 
 if __name__ == "__main__":

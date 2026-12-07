@@ -11,3 +11,9 @@ checked: '2026-12-07'
 url: https://almatyenergo.kz/price_lists
 source_page: null
 notes: Страница со списком прайс-листов; проверена 2026-12-07 (HTTP 200).
+groups:
+- Кабельные муфты «НПП ЭРГ»
+- Кабельные муфты КВТ
+- Кабельные муфты Zkabel
+- Кабельные муфты НПП ЭРГ
+summary: prices/summaries/pl-a-energo-html-40b38.md

@@ -11,3 +11,14 @@ checked: '2026-12-07'
 url: https://storage.kz.prom.st/517398_prajs_dlya_klienta_op_ot_24.09.26.xlsx
 source_page: https://almatyenergo.kz/price_lists
 notes: Ссылка проверена 2026-12-07 (HTTP 200).
+groups:
+- квт
+- квт муфты
+- ЗЭТАРУС
+- ЗЭТАРУС муфты
+- ЭРГ ОПТИМА
+- ЭРГ
+- протон
+- hoegert
+- Zkabel муфты
+summary: prices/summaries/pl-a-energo-2026-09-24-02d80.md

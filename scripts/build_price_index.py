@@ -71,6 +71,8 @@ def main() -> int:
                 "access": card.get("access"),
                 "url": card["url"],
                 "source_page": card.get("source_page"),
+                "summary": card.get("summary"),
+                "groups": card.get("groups", []),
                 "path": card["_path"],
             }
         )
@@ -88,7 +90,8 @@ def main() -> int:
         f"с ограниченным доступом: **{restricted}**.",
         "",
         "Ссылки ведут на первоисточники. PDF и таблицы в репозитории не хранятся. "
-        "Архивные прайсы помечены отдельно и не предназначены для текущих расчётов.",
+        "Архивные прайсы помечены отдельно и не предназначены для текущих расчётов. "
+        "Выжимки по группам - в `prices/summaries/`.",
         "",
     ]
 
@@ -100,8 +103,8 @@ def main() -> int:
         lines += [
             f"## {category} ({len(group)})",
             "",
-            "| Поставщик | Прайс-лист | Дата | Формат | Доступ | Карточка |",
-            "| --- | --- | --- | --- | --- | --- |",
+            "| Поставщик | Прайс-лист | Группы | Дата | Формат | Доступ | Карточка |",
+            "| --- | --- | --- | --- | --- | --- | --- |",
         ]
         for card in group:
             title = card["title"].replace("|", "\\|")
@@ -110,9 +113,13 @@ def main() -> int:
             fmt = FORMAT_LABEL.get(card["format"], card["format"].upper())
             access = ACCESS_LABEL.get(card.get("access"), cell(card.get("access")))
             status = " (архив)" if card.get("status") == "архив" else ""
+            groups = [str(g).replace("|", "\\|") for g in (card.get("groups") or [])]
+            groups_cell = "; ".join(groups[:3]) + (f"; +{len(groups) - 3}" if len(groups) > 3 else "")
+            if not groups_cell:
+                groups_cell = "-"
             lines.append(
-                f"| {cell(card['supplier'])} | [{title}](<{url}>){status} | {date} | {fmt} | {access} | "
-                f"[{card['id']}](kz/{card['id']}.yaml) |"
+                f"| {cell(card['supplier'])} | [{title}](<{url}>){status} | {groups_cell} | {date} | {fmt} | {access} | "
+                f"[карточка](kz/{card['id']}.yaml) · [выжимка](summaries/{card['id']}.md) |"
             )
         lines.append("")
 

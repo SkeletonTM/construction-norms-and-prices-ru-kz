@@ -11,3 +11,6 @@ checked: '2026-12-07'
 url: https://sadi.kz/Price/PriceOffers
 source_page: null
 notes: Страница со списком прайс-листов; проверена 2026-12-07 (HTTP 200).
+groups:
+- Канбан доска
+summary: prices/summaries/pl-sadi.kz-html-1a625.md

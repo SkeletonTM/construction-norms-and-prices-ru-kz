@@ -11,3 +11,7 @@ checked: '2026-12-07'
 url: https://hkz.kz/price.pdf
 source_page: null
 notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
+groups:
+- Кирпич
+- Марка кирпича
+summary: prices/summaries/pl-hromtauskiy-kirpichnyy-z-undated-386e8.md
