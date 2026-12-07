@@ -1,0 +1,19 @@
+id: pl-kazniisa-prg-1-5-2026-04-p2
+supplier: КазНИИСА / PRG
+title: Прейскурант № 1.5-2026.04 «Материалы, изделия и инженерное оборудование для
+  слаботочных систем» (часть 2)
+category: Сметные цены
+format: html
+date: 2026-04
+status: актуален
+access: restricted
+jurisdiction: kz
+checked: '2026-12-07'
+url: https://prg.kz/document/?doc_id=37389551
+source_page: null
+notes: 'Доступ ограничен подпиской PRG. Демо-страница содержит группу 541-802 «Продукция
+  по брендам»: Cominfo, Conteg.'
+groups:
+- Продукция Cominfo
+- Продукция Conteg
+summary: prices/summaries/pl-kazniisa-prg-1-5-2026-04-p2.md

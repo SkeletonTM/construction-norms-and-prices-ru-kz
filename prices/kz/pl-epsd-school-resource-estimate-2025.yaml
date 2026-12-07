@@ -1,0 +1,17 @@
+id: pl-epsd-school-resource-estimate-2025
+supplier: EPSD
+title: Сводная ведомость материальных ресурсов и оборудования (школа на 1200 мест,
+  Астана)
+category: Сметные цены
+format: pdf
+date: '2025'
+status: архив
+access: free
+jurisdiction: kz
+checked: '2026-12-07'
+url: https://epsd.kz/Modules/Banks/PsdDocuments/DownloadPublicFile/16095133?projectId=1227866&section=psd&type=psd
+source_page: null
+notes: Проектная сметная ведомость, а не прайс-лист; 125 страниц, цены 2025 года.
+  Для текущих расчётов не использовать.
+groups: []
+summary: prices/summaries/pl-epsd-school-resource-estimate-2025.md

@@ -2954,6 +2954,44 @@
     "path": "prices/kz/pl-kazniisa-prg-html-1286e.yaml"
   },
   {
+    "id": "pl-kazniisa-prg-1-5-2026-04-p1",
+    "supplier": "КазНИИСА / PRG",
+    "title": "Прейскурант № 1.5-2026.04 «Материалы, изделия и инженерное оборудование для слаботочных систем» (часть 1)",
+    "category": "Сметные цены",
+    "format": "html",
+    "date": "2026-04",
+    "status": "актуален",
+    "access": "restricted",
+    "url": "https://prg.kz/document/?doc_id=32655031",
+    "source_page": null,
+    "summary": "prices/summaries/pl-kazniisa-prg-1-5-2026-04-p1.md",
+    "groups": [
+      "Раздел 248. Материалы и изделия слаботочных систем",
+      "Раздел 274. Материалы и изделия для инженерных систем",
+      "Раздел 518. Оборудование и устройства коммуникационные связи, радиовещания и телевидения",
+      "Раздел 541. Оборудование инженерное"
+    ],
+    "path": "prices/kz/pl-kazniisa-prg-1-5-2026-04-p1.yaml"
+  },
+  {
+    "id": "pl-kazniisa-prg-1-5-2026-04-p2",
+    "supplier": "КазНИИСА / PRG",
+    "title": "Прейскурант № 1.5-2026.04 «Материалы, изделия и инженерное оборудование для слаботочных систем» (часть 2)",
+    "category": "Сметные цены",
+    "format": "html",
+    "date": "2026-04",
+    "status": "актуален",
+    "access": "restricted",
+    "url": "https://prg.kz/document/?doc_id=37389551",
+    "source_page": null,
+    "summary": "prices/summaries/pl-kazniisa-prg-1-5-2026-04-p2.md",
+    "groups": [
+      "Продукция Cominfo",
+      "Продукция Conteg"
+    ],
+    "path": "prices/kz/pl-kazniisa-prg-1-5-2026-04-p2.yaml"
+  },
+  {
     "id": "pl-kazniisa-prg-html-43e68",
     "supplier": "КазНИИСА / PRG",
     "title": "Прейскурант № 1.2-2026.03 «Строительные материалы, изделия и конструкции»",
@@ -2995,6 +3033,21 @@
       "Определение мест повреждения кабеля"
     ],
     "path": "prices/kz/pl-astrec-2025-46132.yaml"
+  },
+  {
+    "id": "pl-epsd-school-resource-estimate-2025",
+    "supplier": "EPSD",
+    "title": "Сводная ведомость материальных ресурсов и оборудования (школа на 1200 мест, Астана)",
+    "category": "Сметные цены",
+    "format": "pdf",
+    "date": "2025",
+    "status": "архив",
+    "access": "free",
+    "url": "https://epsd.kz/Modules/Banks/PsdDocuments/DownloadPublicFile/16095133?projectId=1227866&section=psd&type=psd",
+    "source_page": null,
+    "summary": "prices/summaries/pl-epsd-school-resource-estimate-2025.md",
+    "groups": [],
+    "path": "prices/kz/pl-epsd-school-resource-estimate-2025.yaml"
   },
   {
     "id": "pl-storage.kz.prom.st-2026-8425d",

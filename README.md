@@ -56,6 +56,8 @@ python3 scripts/validate_prices.py --links
 python3 scripts/build_price_index.py
 ```
 
+Рыночные ссылки и цены, на которых построен текущий КП, - в [docs/kp-price-references.md](docs/kp-price-references.md). Это не карточки прайс-листов: точечные товарные страницы в каталог не добавляются.
+
 Схема карточки прайс-листа - в [prices/_schema.md](prices/_schema.md). Цены меняются: перед расчётом открывайте первоисточник и проверяйте дату.
 
 ## Как добавить документ
