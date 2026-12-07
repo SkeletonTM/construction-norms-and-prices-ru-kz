@@ -1,7 +1,7 @@
 id: pl-storage.kz.prom.st-2018-02-13-1fc5f
 supplier: KZ.prom.st
 title: Прайс-лист KZ.prom.st
-category: Стройматериалы
+category: Инженерные системы
 format: pdf
 date: '2018-02-13'
 status: архив
@@ -13,5 +13,12 @@ source_page: null
 notes: Архивная цена из имени файла; не для текущих расчётов. Ссылка проверена 2026-12-07
   (HTTP 200).
 groups:
+- Радиаторы
 - Аксессуары к радиаторам
+- Запорная арматура
+- Регулирующая арматура
+- Манометры
+- Баки из полиэтилена
+- Бассейны
+- Аксессуары для ухода за водой
 summary: prices/summaries/pl-storage.kz.prom.st-2018-02-13-1fc5f.md

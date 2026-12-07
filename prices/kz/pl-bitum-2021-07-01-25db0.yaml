@@ -1,7 +1,7 @@
 id: pl-bitum-2021-07-01-25db0
 supplier: Bitum
 title: Прайс-лист Bitum (Павлодар)
-category: Разное
+category: Кровля и фасад
 format: pdf
 date: '2021-07-01'
 status: архив
@@ -13,5 +13,8 @@ source_page: http://bitum.kz/
 notes: Архивная цена из имени файла; не для текущих расчётов. Ссылка проверена 2026-12-07
   (HTTP 200).
 groups:
-- Ст-холст
+- Стеклохолст и стеклоткань
+- Битум и праймер
+- Битумная мастика
+- Рулонные кровельные материалы «Рукан»
 summary: prices/summaries/pl-bitum-2021-07-01-25db0.md

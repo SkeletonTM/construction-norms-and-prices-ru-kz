@@ -1,7 +1,7 @@
 id: pl-storage.kz.prom.st-2026-83c1f
 supplier: KZ.prom.st
 title: Прайс-лист KZ.prom.st (2026)
-category: Стройматериалы
+category: Инженерные системы
 format: pdf
 date: '2026'
 status: актуален
@@ -13,4 +13,5 @@ source_page: null
 notes: Ссылка проверена 2026-12-07 (HTTP 200).
 groups:
 - Трубы асбестоцементные
+- Люки чугунные и полимерные
 summary: prices/summaries/pl-storage.kz.prom.st-2026-83c1f.md

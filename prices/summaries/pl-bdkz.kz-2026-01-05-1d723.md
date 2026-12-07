@@ -1,7 +1,7 @@
 # Прайс-лист БДКЗ - выжимка
 
 - Поставщик: БДКЗ
-- Категория: Разное
+- Категория: Стройматериалы
 - Дата: 2026-01-05
 - Формат: PDF
 - Источник: [https://bdkz.kz/assets/files/prajs-belyj-dom-05.01.2026(1).pdf](https://bdkz.kz/assets/files/prajs-belyj-dom-05.01.2026(1).pdf)

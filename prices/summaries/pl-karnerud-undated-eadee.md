@@ -1,7 +1,7 @@
 # Прайс-лист Karnerud - выжимка
 
 - Поставщик: Karnerud
-- Категория: Разное
+- Категория: Стройматериалы
 - Дата: не указана
 - Формат: DOC
 - Источник: [https://karnerud.kz/files/price_karagandanerud.doc](https://karnerud.kz/files/price_karagandanerud.doc)
@@ -11,6 +11,8 @@
 ## Группы
 
 - Щебень и гравий
+- Щебень для балласта
+- Песок
 - Песчано-гравийная смесь
 
 ## Что внутри

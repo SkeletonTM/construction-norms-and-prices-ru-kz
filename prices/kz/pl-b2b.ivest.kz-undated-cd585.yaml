@@ -1,7 +1,7 @@
 id: pl-b2b.ivest.kz-undated-cd585
 supplier: b2b.ivest.kz
 title: Прайс-лист b2b.ivest.kz
-category: Разное
+category: Инструмент и крепёж
 format: pdf
 date: null
 status: актуален
@@ -12,9 +12,12 @@ url: https://b2b.ivest.kz/downloads/bz/prices/20130717153410895.pdf
 source_page: null
 notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
 groups:
-- Крепёж для профиля и дерева
+- Биты и насадки
+- Заклёпки и дюбели
+- Крепёж для пустотелых материалов
+- Анкеры и химические анкеры
 - Крепёж для сантехники
-- Крепёж для кабеля
-- Профиль и комплектующие для гипсокартона
+- Кровельные саморезы и конфирматы
+- Профиль для гипсокартона
 - Строительная сетка и лента
 summary: prices/summaries/pl-b2b.ivest.kz-undated-cd585.md

@@ -50,7 +50,8 @@
       "Железобетонные изделия",
       "ФБС",
       "Кольца колодцев",
-      "Лотки арычные"
+      "Лотки арычные",
+      "Инертные материалы"
     ],
     "path": "prices/kz/pl-kazbeton-1-2025-7f5d0.yaml"
   },
@@ -180,8 +181,14 @@
     "source_page": null,
     "summary": "prices/summaries/pl-ver-undated-9dd37.md",
     "groups": [
-      "Теплоизоляция",
-      "Изоляционные плёнки"
+      "Минераловатные маты и плиты",
+      "XPS",
+      "Стеклоткани",
+      "Плёнки",
+      "Мягкая кровля",
+      "Мастики и праймеры",
+      "Радиаторы",
+      "Сайдинг и водосточные системы"
     ],
     "path": "prices/kz/pl-ver-undated-9dd37.yaml"
   },
@@ -239,6 +246,24 @@
     "path": "prices/kz/pl-volokno-html-950ce.yaml"
   },
   {
+    "id": "pl-storage.kz.prom.st-2026-83c1f",
+    "supplier": "KZ.prom.st",
+    "title": "Прайс-лист KZ.prom.st (2026)",
+    "category": "Инженерные системы",
+    "format": "pdf",
+    "date": "2026",
+    "status": "актуален",
+    "access": "free",
+    "url": "https://storage.kz.prom.st/485383_prajs_astana2_05.01.2026.pdf",
+    "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-2026-83c1f.md",
+    "groups": [
+      "Трубы асбестоцементные",
+      "Люки чугунные и полимерные"
+    ],
+    "path": "prices/kz/pl-storage.kz.prom.st-2026-83c1f.yaml"
+  },
+  {
     "id": "pl-dozor-2026-08-28-19083",
     "supplier": "Dozor",
     "title": "Прайс-лист акционных цен Dozor",
@@ -287,6 +312,30 @@
     "path": "prices/kz/pl-dozor-2026-08-28-b6e18.yaml"
   },
   {
+    "id": "pl-storage.kz.prom.st-2026-03-15-feded",
+    "supplier": "KZ.prom.st",
+    "title": "Прайс-лист KZ.prom.st",
+    "category": "Инженерные системы",
+    "format": "pdf",
+    "date": "2026-03-15",
+    "status": "актуален",
+    "access": "free",
+    "url": "https://storage.kz.prom.st/489092_prajs_list_yunajted_termo_ot_15.03.2026_goda..pdf",
+    "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-2026-03-15-feded.md",
+    "groups": [
+      "Полипропиленовые трубы и фитинги",
+      "Шаровые краны",
+      "Инструмент",
+      "Радиаторы",
+      "Арматура",
+      "Теплоизоляция",
+      "Коллекторы и тёплый пол",
+      "Герметики"
+    ],
+    "path": "prices/kz/pl-storage.kz.prom.st-2026-03-15-feded.yaml"
+  },
+  {
     "id": "pl-kelet-2026-03-10-f4933",
     "supplier": "Kelet",
     "title": "ПРАЙС-ЛИСТ от 10.03.2026 г. СКВАЖИННЫЕ НАСОСЫ ЭЦВ",
@@ -304,6 +353,222 @@
       "Провод для насосов"
     ],
     "path": "prices/kz/pl-kelet-2026-03-10-f4933.yaml"
+  },
+  {
+    "id": "pl-kpt-2020-9aa60",
+    "supplier": "КПТ",
+    "title": "Прайс-лист КПТ (2020)",
+    "category": "Инженерные системы",
+    "format": "xls",
+    "date": "2020",
+    "status": "архив",
+    "access": "free",
+    "url": "https://storage.kz.prom.st/191001_prajs_list_2020g..xls",
+    "source_page": "https://kpt.satu.kz/price_lists",
+    "summary": "prices/summaries/pl-kpt-2020-9aa60.md",
+    "groups": [
+      "Сантехника",
+      "Радиаторы отопления",
+      "Насосы",
+      "Запорная арматура",
+      "Фитинги",
+      "Теплоизоляция",
+      "Санфаянс и мебель для ванной",
+      "Инструмент и крепёж"
+    ],
+    "path": "prices/kz/pl-kpt-2020-9aa60.yaml"
+  },
+  {
+    "id": "pl-kpt-2019-4127e",
+    "supplier": "КПТ",
+    "title": "Прайс-лист КПТ",
+    "category": "Инженерные системы",
+    "format": "xls",
+    "date": "2019",
+    "status": "архив",
+    "access": "free",
+    "url": "https://storage.kz.prom.st/140558_prjs_list_2019_yanvar.xls",
+    "source_page": "https://kpt.satu.kz/price_lists",
+    "summary": "prices/summaries/pl-kpt-2019-4127e.md",
+    "groups": [
+      "Сантехника",
+      "Радиаторы отопления",
+      "Насосы",
+      "Запорная арматура",
+      "Фитинги",
+      "Теплоизоляция",
+      "Санфаянс и мебель для ванной",
+      "Инструмент и крепёж"
+    ],
+    "path": "prices/kz/pl-kpt-2019-4127e.yaml"
+  },
+  {
+    "id": "pl-storage.kz.prom.st-2018-02-13-1fc5f",
+    "supplier": "KZ.prom.st",
+    "title": "Прайс-лист KZ.prom.st",
+    "category": "Инженерные системы",
+    "format": "pdf",
+    "date": "2018-02-13",
+    "status": "архив",
+    "access": "free",
+    "url": "https://storage.kz.prom.st/115708_prajs_13.02.18g.pdf",
+    "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-2018-02-13-1fc5f.md",
+    "groups": [
+      "Радиаторы",
+      "Аксессуары к радиаторам",
+      "Запорная арматура",
+      "Регулирующая арматура",
+      "Манометры",
+      "Баки из полиэтилена",
+      "Бассейны",
+      "Аксессуары для ухода за водой"
+    ],
+    "path": "prices/kz/pl-storage.kz.prom.st-2018-02-13-1fc5f.yaml"
+  },
+  {
+    "id": "pl-kpt-2017-e4288",
+    "supplier": "КПТ",
+    "title": "Прайс-лист КПТ",
+    "category": "Инженерные системы",
+    "format": "xls",
+    "date": "2017",
+    "status": "архив",
+    "access": "free",
+    "url": "https://storage.kz.prom.st/91134_prajs_yanvar_2017_g..xls",
+    "source_page": "https://kpt.satu.kz/price_lists",
+    "summary": "prices/summaries/pl-kpt-2017-e4288.md",
+    "groups": [
+      "Сантехника",
+      "Радиаторы отопления",
+      "Насосы",
+      "Запорная арматура",
+      "Фитинги",
+      "Теплоизоляция",
+      "Санфаянс и мебель для ванной",
+      "Инструмент и крепёж"
+    ],
+    "path": "prices/kz/pl-kpt-2017-e4288.yaml"
+  },
+  {
+    "id": "pl-kpt-2016-270ca",
+    "supplier": "КПТ",
+    "title": "Прайс-лист КПТ",
+    "category": "Инженерные системы",
+    "format": "xls",
+    "date": "2016",
+    "status": "архив",
+    "access": "free",
+    "url": "https://storage.kz.prom.st/76182_prajs_aprel.xls",
+    "source_page": "https://kpt.satu.kz/price_lists",
+    "summary": "prices/summaries/pl-kpt-2016-270ca.md",
+    "groups": [
+      "Сантехника",
+      "Радиаторы отопления",
+      "Насосы",
+      "Запорная арматура",
+      "Фитинги",
+      "Теплоизоляция",
+      "Санфаянс и мебель для ванной",
+      "Инструмент и крепёж"
+    ],
+    "path": "prices/kz/pl-kpt-2016-270ca.yaml"
+  },
+  {
+    "id": "pl-kpt-2016-5bb04",
+    "supplier": "КПТ",
+    "title": "Прайс-лист КПТ",
+    "category": "Инженерные системы",
+    "format": "xls",
+    "date": "2016",
+    "status": "архив",
+    "access": "free",
+    "url": "https://storage.kz.prom.st/80740_prajs_iyun.xls",
+    "source_page": "https://kpt.satu.kz/price_lists",
+    "summary": "prices/summaries/pl-kpt-2016-5bb04.md",
+    "groups": [
+      "Сантехника",
+      "Радиаторы отопления",
+      "Насосы",
+      "Запорная арматура",
+      "Фитинги",
+      "Теплоизоляция",
+      "Санфаянс и мебель для ванной",
+      "Инструмент и крепёж"
+    ],
+    "path": "prices/kz/pl-kpt-2016-5bb04.yaml"
+  },
+  {
+    "id": "pl-kpt-2016-6a3e1",
+    "supplier": "КПТ",
+    "title": "Прайс-лист КПТ",
+    "category": "Инженерные системы",
+    "format": "xls",
+    "date": "2016",
+    "status": "архив",
+    "access": "free",
+    "url": "https://storage.kz.prom.st/74992_obschij_prajs_2016_g..xls",
+    "source_page": "https://kpt.satu.kz/price_lists",
+    "summary": "prices/summaries/pl-kpt-2016-6a3e1.md",
+    "groups": [
+      "Сантехника",
+      "Радиаторы отопления",
+      "Насосы",
+      "Запорная арматура",
+      "Фитинги",
+      "Теплоизоляция",
+      "Санфаянс и мебель для ванной",
+      "Инструмент и крепёж"
+    ],
+    "path": "prices/kz/pl-kpt-2016-6a3e1.yaml"
+  },
+  {
+    "id": "pl-kpt-2016-edab9",
+    "supplier": "КПТ",
+    "title": "Прайс-лист КПТ",
+    "category": "Инженерные системы",
+    "format": "xls",
+    "date": "2016",
+    "status": "архив",
+    "access": "free",
+    "url": "https://storage.kz.prom.st/86373_prajs_sentyabr.xls",
+    "source_page": "https://kpt.satu.kz/price_lists",
+    "summary": "prices/summaries/pl-kpt-2016-edab9.md",
+    "groups": [
+      "Сантехника",
+      "Радиаторы отопления",
+      "Насосы",
+      "Запорная арматура",
+      "Фитинги",
+      "Теплоизоляция",
+      "Санфаянс и мебель для ванной",
+      "Инструмент и крепёж"
+    ],
+    "path": "prices/kz/pl-kpt-2016-edab9.yaml"
+  },
+  {
+    "id": "pl-kpt-2014-840f2",
+    "supplier": "КПТ",
+    "title": "Прайс-лист КПТ",
+    "category": "Инженерные системы",
+    "format": "xls",
+    "date": "2014",
+    "status": "архив",
+    "access": "free",
+    "url": "https://storage.kz.prom.st/41213_prajs_list_na_01032014_god.xls",
+    "source_page": "https://kpt.satu.kz/price_lists",
+    "summary": "prices/summaries/pl-kpt-2014-840f2.md",
+    "groups": [
+      "Сантехника",
+      "Радиаторы отопления",
+      "Насосы",
+      "Запорная арматура",
+      "Фитинги",
+      "Теплоизоляция",
+      "Санфаянс и мебель для ванной",
+      "Инструмент и крепёж"
+    ],
+    "path": "prices/kz/pl-kpt-2014-840f2.yaml"
   },
   {
     "id": "pl-calpeda-kazahstan-undated-540ea",
@@ -387,6 +652,30 @@
     "path": "prices/kz/pl-uds-undated-f58e5.yaml"
   },
   {
+    "id": "pl-b2b.ivest.kz-undated-cd585",
+    "supplier": "b2b.ivest.kz",
+    "title": "Прайс-лист b2b.ivest.kz",
+    "category": "Инструмент и крепёж",
+    "format": "pdf",
+    "date": null,
+    "status": "актуален",
+    "access": "free",
+    "url": "https://b2b.ivest.kz/downloads/bz/prices/20130717153410895.pdf",
+    "source_page": null,
+    "summary": "prices/summaries/pl-b2b.ivest.kz-undated-cd585.md",
+    "groups": [
+      "Биты и насадки",
+      "Заклёпки и дюбели",
+      "Крепёж для пустотелых материалов",
+      "Анкеры и химические анкеры",
+      "Крепёж для сантехники",
+      "Кровельные саморезы и конфирматы",
+      "Профиль для гипсокартона",
+      "Строительная сетка и лента"
+    ],
+    "path": "prices/kz/pl-b2b.ivest.kz-undated-cd585.yaml"
+  },
+  {
     "id": "pl-pilous-mim.kz-undated-03a39",
     "supplier": "pilous-mim.kz",
     "title": "Прайс-лист на Инструмент",
@@ -400,13 +689,13 @@
     "summary": "prices/summaries/pl-pilous-mim.kz-undated-03a39.md",
     "groups": [
       "Железнодорожный инструмент",
-      "Отрезной круг",
-      "Измерительный инструмент",
       "Садовый инструмент",
-      "Точильный камень",
       "Абразивный инструмент",
-      "Буры по бетону",
-      "Наконечники для инструмента"
+      "Слесарный инструмент",
+      "Измерительный инструмент",
+      "Свёрла и метчики",
+      "Ключи и отвёртки",
+      "Точильные камни"
     ],
     "path": "prices/kz/pl-pilous-mim.kz-undated-03a39.yaml"
   },
@@ -498,6 +787,30 @@
     "path": "prices/kz/pl-hromtauskiy-kirpichnyy-z-html-aec17.yaml"
   },
   {
+    "id": "pl-storage.kz.prom.st-2026-034ca",
+    "supplier": "KZ.prom.st",
+    "title": "ДОБОРНЫЕ ЭЛЕМЕНТЫ КРОВЛИ",
+    "category": "Кровля и фасад",
+    "format": "pdf",
+    "date": "2026",
+    "status": "актуален",
+    "access": "free",
+    "url": "https://storage.kz.prom.st/497065_roznichnyy_prays_ot_2026.pdf",
+    "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-2026-034ca.md",
+    "groups": [
+      "Металлочерепица",
+      "Доборные элементы",
+      "Профлист",
+      "Сайдинг",
+      "Металлосайдинг",
+      "Штрипс",
+      "Корабельная доска",
+      "Панели"
+    ],
+    "path": "prices/kz/pl-storage.kz.prom.st-2026-034ca.yaml"
+  },
+  {
     "id": "pl-sip-home-2026-dd858",
     "supplier": "SIP Home",
     "title": "Прайс-лист на SIP-панели 1 февраля 2026 г.",
@@ -586,6 +899,30 @@
     "path": "prices/kz/pl-utpk-2026-e80ba.yaml"
   },
   {
+    "id": "pl-storage.kz.prom.st-2026-04-21-429b3",
+    "supplier": "KZ.prom.st",
+    "title": "Паро-гидроизоляция (70м2) \"Изоспан C\"",
+    "category": "Кровля и фасад",
+    "format": "pdf",
+    "date": "2026-04-21",
+    "status": "актуален",
+    "access": "free",
+    "url": "https://storage.kz.prom.st/497975_prays_list_alma_profile_21.04.2026.pdf",
+    "source_page": null,
+    "summary": "prices/summaries/pl-storage.kz.prom.st-2026-04-21-429b3.md",
+    "groups": [
+      "Металлочерепица",
+      "Доборные элементы",
+      "Паро-гидроизоляция",
+      "Снегодержатели",
+      "Крепёж",
+      "Водосточные системы",
+      "Сайдинг и фасадные панели",
+      "Гибкая черепица и профнастил"
+    ],
+    "path": "prices/kz/pl-storage.kz.prom.st-2026-04-21-429b3.yaml"
+  },
+  {
     "id": "pl-trt-2026-02-6115d",
     "supplier": "TRT",
     "title": "ПРАЙС ЛИСТ (на продукцию из оцинкованной",
@@ -639,7 +976,11 @@
       "Металлочерепица",
       "Доборные элементы",
       "Профлист",
-      "Лист плоский"
+      "Сайдинг",
+      "Металлосайдинг",
+      "Штрипс",
+      "Корабельная доска",
+      "Панели"
     ],
     "path": "prices/kz/pl-trt-2026-02-a210b.yaml"
   },
@@ -657,7 +998,13 @@
     "summary": "prices/summaries/pl-trt-2025-08-01-b09cb.md",
     "groups": [
       "Профлист",
-      "Лист плоский"
+      "Лист плоский",
+      "Доборные элементы",
+      "Профиль для ГКЛ",
+      "Крепёж для профиля",
+      "Подвес прямой",
+      "Профиль для вентфасада",
+      "Штрипс"
     ],
     "path": "prices/kz/pl-trt-2025-08-01-b09cb.yaml"
   },
@@ -675,7 +1022,13 @@
     "summary": "prices/summaries/pl-trt-2025-06-20-10994.md",
     "groups": [
       "Профлист",
-      "Лист плоский"
+      "Лист плоский",
+      "Металлочерепица",
+      "Доборные элементы",
+      "Сайдинг",
+      "Металлосайдинг",
+      "Доборные элементы сайдинга",
+      "Нестандартный гнутый элемент"
     ],
     "path": "prices/kz/pl-trt-2025-06-20-10994.yaml"
   },
@@ -699,6 +1052,26 @@
       "Фиброцементная плита «Скальный камень»"
     ],
     "path": "prices/kz/pl-fibrosiding-2024-01-01-e4fb1.yaml"
+  },
+  {
+    "id": "pl-bitum-2021-07-01-25db0",
+    "supplier": "Bitum",
+    "title": "Прайс-лист Bitum (Павлодар)",
+    "category": "Кровля и фасад",
+    "format": "pdf",
+    "date": "2021-07-01",
+    "status": "архив",
+    "access": "free",
+    "url": "http://bitum.kz/wp-content/uploads/2021/08/%D0%9F%D1%80%D0%B0%D0%B9%D1%81-%D0%9F%D0%A1%D0%91-1.07.21-%D0%B3.PVL_.pdf",
+    "source_page": "http://bitum.kz/",
+    "summary": "prices/summaries/pl-bitum-2021-07-01-25db0.md",
+    "groups": [
+      "Стеклохолст и стеклоткань",
+      "Битум и праймер",
+      "Битумная мастика",
+      "Рулонные кровельные материалы «Рукан»"
+    ],
+    "path": "prices/kz/pl-bitum-2021-07-01-25db0.yaml"
   },
   {
     "id": "pl-fibrosiding-undated-1e35a",
@@ -1349,25 +1722,6 @@
     "path": "prices/kz/pl-sda-2026-11-30-f5408.yaml"
   },
   {
-    "id": "pl-aa01-2026-11-09-80b55",
-    "supplier": "AA01",
-    "title": "Prajs almaty 09.11.2026",
-    "category": "Металлопрокат",
-    "format": "pdf",
-    "date": "2026-11-09",
-    "status": "актуален",
-    "access": "free",
-    "url": "http://aa01.kz/wp-content/uploads/2026/11/prajs-almaty-09.11.2026.pdf",
-    "source_page": null,
-    "summary": "prices/summaries/pl-aa01-2026-11-09-80b55.md",
-    "groups": [
-      "Трубы асбестоцементные",
-      "Трубы чугунные",
-      "Трубы ВЧШГ"
-    ],
-    "path": "prices/kz/pl-aa01-2026-11-09-80b55.yaml"
-  },
-  {
     "id": "pl-kaztemirkontrakt-2026-10-30-2f785",
     "supplier": "КазТемирКонтракт",
     "title": "Прайс-лист КазТемирКонтракт (2026-10-30)",
@@ -1536,174 +1890,6 @@
     "path": "prices/kz/pl-torgstroy-2021-12-01-e8ff0.yaml"
   },
   {
-    "id": "pl-kpt-2020-9aa60",
-    "supplier": "КПТ",
-    "title": "Прайс-лист КПТ (2020)",
-    "category": "Металлопрокат",
-    "format": "xls",
-    "date": "2020",
-    "status": "архив",
-    "access": "free",
-    "url": "https://storage.kz.prom.st/191001_prajs_list_2020g..xls",
-    "source_page": "https://kpt.satu.kz/price_lists",
-    "summary": "prices/summaries/pl-kpt-2020-9aa60.md",
-    "groups": [
-      "Сантехника",
-      "Арматура терморегулирующая",
-      "Арматура регулирующая и предохранительная",
-      "Радиаторные вентили",
-      "Патрубки"
-    ],
-    "path": "prices/kz/pl-kpt-2020-9aa60.yaml"
-  },
-  {
-    "id": "pl-kpt-2019-4127e",
-    "supplier": "КПТ",
-    "title": "Прайс-лист КПТ",
-    "category": "Металлопрокат",
-    "format": "xls",
-    "date": "2019",
-    "status": "архив",
-    "access": "free",
-    "url": "https://storage.kz.prom.st/140558_prjs_list_2019_yanvar.xls",
-    "source_page": "https://kpt.satu.kz/price_lists",
-    "summary": "prices/summaries/pl-kpt-2019-4127e.md",
-    "groups": [
-      "Сантехника",
-      "Арматура терморегулирующая",
-      "Арматура регулирующая и предохранительная",
-      "Радиаторные вентили",
-      "Патрубки"
-    ],
-    "path": "prices/kz/pl-kpt-2019-4127e.yaml"
-  },
-  {
-    "id": "pl-kpt-2017-e4288",
-    "supplier": "КПТ",
-    "title": "Прайс-лист КПТ",
-    "category": "Металлопрокат",
-    "format": "xls",
-    "date": "2017",
-    "status": "архив",
-    "access": "free",
-    "url": "https://storage.kz.prom.st/91134_prajs_yanvar_2017_g..xls",
-    "source_page": "https://kpt.satu.kz/price_lists",
-    "summary": "prices/summaries/pl-kpt-2017-e4288.md",
-    "groups": [
-      "Сантехника",
-      "Арматура терморегулирующая",
-      "Арматура регулирующая и предохранительная",
-      "Радиаторные вентили",
-      "Патрубки"
-    ],
-    "path": "prices/kz/pl-kpt-2017-e4288.yaml"
-  },
-  {
-    "id": "pl-kpt-2016-270ca",
-    "supplier": "КПТ",
-    "title": "Прайс-лист КПТ",
-    "category": "Металлопрокат",
-    "format": "xls",
-    "date": "2016",
-    "status": "архив",
-    "access": "free",
-    "url": "https://storage.kz.prom.st/76182_prajs_aprel.xls",
-    "source_page": "https://kpt.satu.kz/price_lists",
-    "summary": "prices/summaries/pl-kpt-2016-270ca.md",
-    "groups": [
-      "Сантехника",
-      "Арматура терморегулирующая",
-      "Арматура регулирующая и предохранительная",
-      "Радиаторные вентили",
-      "Патрубки"
-    ],
-    "path": "prices/kz/pl-kpt-2016-270ca.yaml"
-  },
-  {
-    "id": "pl-kpt-2016-5bb04",
-    "supplier": "КПТ",
-    "title": "Прайс-лист КПТ",
-    "category": "Металлопрокат",
-    "format": "xls",
-    "date": "2016",
-    "status": "архив",
-    "access": "free",
-    "url": "https://storage.kz.prom.st/80740_prajs_iyun.xls",
-    "source_page": "https://kpt.satu.kz/price_lists",
-    "summary": "prices/summaries/pl-kpt-2016-5bb04.md",
-    "groups": [
-      "Сантехника",
-      "Арматура терморегулирующая",
-      "Арматура регулирующая и предохранительная",
-      "Радиаторные вентили",
-      "Патрубки"
-    ],
-    "path": "prices/kz/pl-kpt-2016-5bb04.yaml"
-  },
-  {
-    "id": "pl-kpt-2016-6a3e1",
-    "supplier": "КПТ",
-    "title": "Прайс-лист КПТ",
-    "category": "Металлопрокат",
-    "format": "xls",
-    "date": "2016",
-    "status": "архив",
-    "access": "free",
-    "url": "https://storage.kz.prom.st/74992_obschij_prajs_2016_g..xls",
-    "source_page": "https://kpt.satu.kz/price_lists",
-    "summary": "prices/summaries/pl-kpt-2016-6a3e1.md",
-    "groups": [
-      "Сантехника",
-      "Арматура терморегулирующая",
-      "Арматура регулирующая и предохранительная",
-      "Радиаторные вентили",
-      "Патрубки"
-    ],
-    "path": "prices/kz/pl-kpt-2016-6a3e1.yaml"
-  },
-  {
-    "id": "pl-kpt-2016-edab9",
-    "supplier": "КПТ",
-    "title": "Прайс-лист КПТ",
-    "category": "Металлопрокат",
-    "format": "xls",
-    "date": "2016",
-    "status": "архив",
-    "access": "free",
-    "url": "https://storage.kz.prom.st/86373_prajs_sentyabr.xls",
-    "source_page": "https://kpt.satu.kz/price_lists",
-    "summary": "prices/summaries/pl-kpt-2016-edab9.md",
-    "groups": [
-      "Сантехника",
-      "Арматура терморегулирующая",
-      "Арматура регулирующая и предохранительная",
-      "Радиаторные вентили",
-      "Патрубки"
-    ],
-    "path": "prices/kz/pl-kpt-2016-edab9.yaml"
-  },
-  {
-    "id": "pl-kpt-2014-840f2",
-    "supplier": "КПТ",
-    "title": "Прайс-лист КПТ",
-    "category": "Металлопрокат",
-    "format": "xls",
-    "date": "2014",
-    "status": "архив",
-    "access": "free",
-    "url": "https://storage.kz.prom.st/41213_prajs_list_na_01032014_god.xls",
-    "source_page": "https://kpt.satu.kz/price_lists",
-    "summary": "prices/summaries/pl-kpt-2014-840f2.md",
-    "groups": [
-      "Сантехника",
-      "Арматура терморегулирующая",
-      "Арматура регулирующая и предохранительная",
-      "Радиаторные вентили",
-      "Патрубки"
-    ],
-    "path": "prices/kz/pl-kpt-2014-840f2.yaml"
-  },
-  {
     "id": "pl-darmetall-undated-16bcb",
     "supplier": "Darmetall",
     "title": "Прайс-лист Darmetall",
@@ -1758,7 +1944,9 @@
     "source_page": null,
     "summary": "prices/summaries/pl-kazmet-terminal-undated-ad613.md",
     "groups": [
-      "Труба профильная"
+      "Листы горячекатаные",
+      "Труба профильная",
+      "Профлист оцинкованный"
     ],
     "path": "prices/kz/pl-kazmet-terminal-undated-ad613.yaml"
   },
@@ -2088,6 +2276,30 @@
     "path": "prices/kz/pl-mansurov-2026-12-02-381c7.yaml"
   },
   {
+    "id": "pl-aa01-2026-11-09-80b55",
+    "supplier": "AA01",
+    "title": "Prajs almaty 09.11.2026",
+    "category": "Разное",
+    "format": "pdf",
+    "date": "2026-11-09",
+    "status": "актуален",
+    "access": "free",
+    "url": "http://aa01.kz/wp-content/uploads/2026/11/prajs-almaty-09.11.2026.pdf",
+    "source_page": null,
+    "summary": "prices/summaries/pl-aa01-2026-11-09-80b55.md",
+    "groups": [
+      "Трубы асбестоцементные",
+      "Трубы чугунные и ВЧШГ",
+      "Чугунные фитинги",
+      "ЖБИ: лотки, кольца и плиты",
+      "Люки и дождеприёмники",
+      "Запорная арматура",
+      "Фланцы и метизы",
+      "Счётчики и манометры"
+    ],
+    "path": "prices/kz/pl-aa01-2026-11-09-80b55.yaml"
+  },
+  {
     "id": "pl-beom-2026-10-06-5cb20",
     "supplier": "BEOM",
     "title": "Прайс-лист BEOM",
@@ -2189,23 +2401,6 @@
     "path": "prices/kz/pl-ma-metall-2026-03-30-3c726.yaml"
   },
   {
-    "id": "pl-bdkz.kz-2026-01-05-1d723",
-    "supplier": "БДКЗ",
-    "title": "Прайс-лист БДКЗ",
-    "category": "Разное",
-    "format": "pdf",
-    "date": "2026-01-05",
-    "status": "актуален",
-    "access": "free",
-    "url": "https://bdkz.kz/assets/files/prajs-belyj-dom-05.01.2026(1).pdf",
-    "source_page": "https://bdkz.kz/price",
-    "summary": "prices/summaries/pl-bdkz.kz-2026-01-05-1d723.md",
-    "groups": [
-      "Краски и эмали"
-    ],
-    "path": "prices/kz/pl-bdkz.kz-2026-01-05-1d723.yaml"
-  },
-  {
     "id": "pl-etc-contact.kz-2024-08-05-d238a",
     "supplier": "Etc Contact",
     "title": "Прайс-лист Etc Contact",
@@ -2280,23 +2475,6 @@
       "Мастика гидроизоляционная"
     ],
     "path": "prices/kz/pl-bitum-2021-08-01-9e29a.yaml"
-  },
-  {
-    "id": "pl-bitum-2021-07-01-25db0",
-    "supplier": "Bitum",
-    "title": "Прайс-лист Bitum (Павлодар)",
-    "category": "Разное",
-    "format": "pdf",
-    "date": "2021-07-01",
-    "status": "архив",
-    "access": "free",
-    "url": "http://bitum.kz/wp-content/uploads/2021/08/%D0%9F%D1%80%D0%B0%D0%B9%D1%81-%D0%9F%D0%A1%D0%91-1.07.21-%D0%B3.PVL_.pdf",
-    "source_page": "http://bitum.kz/",
-    "summary": "prices/summaries/pl-bitum-2021-07-01-25db0.md",
-    "groups": [
-      "Ст-холст"
-    ],
-    "path": "prices/kz/pl-bitum-2021-07-01-25db0.yaml"
   },
   {
     "id": "pl-infopark.kz-2014-7089b",
@@ -2449,25 +2627,6 @@
     "path": "prices/kz/pl-arriane-trade-undated-d230b.yaml"
   },
   {
-    "id": "pl-iek-kazahstan-html-a3cde",
-    "supplier": "IEK Казахстан",
-    "title": "Прайс-лист IEK",
-    "category": "Разное",
-    "format": "html",
-    "date": null,
-    "status": "актуален",
-    "access": "free",
-    "url": "https://iek.kz/products/price/",
-    "source_page": null,
-    "summary": "prices/summaries/pl-iek-kazahstan-html-a3cde.md",
-    "groups": [
-      "Аварийное освещение",
-      "Электроустановочные изделия",
-      "Огнестойкие кабельные линии"
-    ],
-    "path": "prices/kz/pl-iek-kazahstan-html-a3cde.yaml"
-  },
-  {
     "id": "pl-kds-undated-291b7",
     "supplier": "KDS",
     "title": "Прайс-лист «Каталог»",
@@ -2485,48 +2644,6 @@
       "Прачечная"
     ],
     "path": "prices/kz/pl-kds-undated-291b7.yaml"
-  },
-  {
-    "id": "pl-karnerud-undated-eadee",
-    "supplier": "Karnerud",
-    "title": "Прайс-лист Karnerud",
-    "category": "Разное",
-    "format": "doc",
-    "date": null,
-    "status": "актуален",
-    "access": "free",
-    "url": "https://karnerud.kz/files/price_karagandanerud.doc",
-    "source_page": "https://karnerud.kz/index.php?mod=price",
-    "summary": "prices/summaries/pl-karnerud-undated-eadee.md",
-    "groups": [
-      "Щебень и гравий",
-      "Песчано-гравийная смесь"
-    ],
-    "path": "prices/kz/pl-karnerud-undated-eadee.yaml"
-  },
-  {
-    "id": "pl-mansurov-html-a57a8",
-    "supplier": "Mansurov",
-    "title": "Прайс-лист TDM",
-    "category": "Разное",
-    "format": "html",
-    "date": null,
-    "status": "актуален",
-    "access": "free",
-    "url": "https://mansurov.kz/prays",
-    "source_page": null,
-    "summary": "prices/summaries/pl-mansurov-html-a57a8.md",
-    "groups": [
-      "Асбестоцементные трубы",
-      "Муфты TDM",
-      "Минеральная вата",
-      "Гипсовая штукатурка",
-      "Клей плиточный",
-      "Ламинат",
-      "Фанера для опалубки",
-      "Теплоизоляция Пеноплэкс"
-    ],
-    "path": "prices/kz/pl-mansurov-html-a57a8.yaml"
   },
   {
     "id": "pl-pipe-plast.kz-undated-d6013",
@@ -2717,27 +2834,6 @@
     "path": "prices/kz/pl-almacom.kz-undated-c6a29.yaml"
   },
   {
-    "id": "pl-b2b.ivest.kz-undated-cd585",
-    "supplier": "b2b.ivest.kz",
-    "title": "Прайс-лист b2b.ivest.kz",
-    "category": "Разное",
-    "format": "pdf",
-    "date": null,
-    "status": "актуален",
-    "access": "free",
-    "url": "https://b2b.ivest.kz/downloads/bz/prices/20130717153410895.pdf",
-    "source_page": null,
-    "summary": "prices/summaries/pl-b2b.ivest.kz-undated-cd585.md",
-    "groups": [
-      "Крепёж для профиля и дерева",
-      "Крепёж для сантехники",
-      "Крепёж для кабеля",
-      "Профиль и комплектующие для гипсокартона",
-      "Строительная сетка и лента"
-    ],
-    "path": "prices/kz/pl-b2b.ivest.kz-undated-cd585.yaml"
-  },
-  {
     "id": "pl-bolty.kz-undated-6d387",
     "supplier": "bolty.kz",
     "title": "Прайс-лист bolty.kz",
@@ -2901,25 +2997,6 @@
     "path": "prices/kz/pl-astrec-2025-46132.yaml"
   },
   {
-    "id": "pl-storage.kz.prom.st-2026-034ca",
-    "supplier": "KZ.prom.st",
-    "title": "ДОБОРНЫЕ ЭЛЕМЕНТЫ КРОВЛИ",
-    "category": "Стройматериалы",
-    "format": "pdf",
-    "date": "2026",
-    "status": "актуален",
-    "access": "free",
-    "url": "https://storage.kz.prom.st/497065_roznichnyy_prays_ot_2026.pdf",
-    "source_page": null,
-    "summary": "prices/summaries/pl-storage.kz.prom.st-2026-034ca.md",
-    "groups": [
-      "Металлочерепица",
-      "Доборные элементы",
-      "Профлист"
-    ],
-    "path": "prices/kz/pl-storage.kz.prom.st-2026-034ca.yaml"
-  },
-  {
     "id": "pl-storage.kz.prom.st-2026-8425d",
     "supplier": "KZ.prom.st",
     "title": "Прайс лист на изделия из пенополистирола",
@@ -2935,23 +3012,6 @@
       "Плиты пенополистирольные"
     ],
     "path": "prices/kz/pl-storage.kz.prom.st-2026-8425d.yaml"
-  },
-  {
-    "id": "pl-storage.kz.prom.st-2026-83c1f",
-    "supplier": "KZ.prom.st",
-    "title": "Прайс-лист KZ.prom.st (2026)",
-    "category": "Стройматериалы",
-    "format": "pdf",
-    "date": "2026",
-    "status": "актуален",
-    "access": "free",
-    "url": "https://storage.kz.prom.st/485383_prajs_astana2_05.01.2026.pdf",
-    "source_page": null,
-    "summary": "prices/summaries/pl-storage.kz.prom.st-2026-83c1f.md",
-    "groups": [
-      "Трубы асбестоцементные"
-    ],
-    "path": "prices/kz/pl-storage.kz.prom.st-2026-83c1f.yaml"
   },
   {
     "id": "pl-storage.kz.prom.st-2026-bd5e1",
@@ -2984,8 +3044,14 @@
     "source_page": "https://zvt.kz/content/prays",
     "summary": "prices/summaries/pl-too-zolotye-vorota-2026-ff7f2.md",
     "groups": [
-      "Теплоизоляция ISOVER/IZOFIBER/VETONIT",
-      "Паро-гидроизоляционные плёнки"
+      "Минеральная вата",
+      "Стекловолокно",
+      "Пеноплэкс",
+      "Цемент",
+      "OSB-плиты",
+      "Монтажная пена TYTAN",
+      "Битумная гидроизоляция",
+      "Комплектующие материалы"
     ],
     "path": "prices/kz/pl-too-zolotye-vorota-2026-ff7f2.yaml"
   },
@@ -3002,8 +3068,14 @@
     "source_page": null,
     "summary": "prices/summaries/pl-too-zolotye-vorota-2026-3933f.md",
     "groups": [
-      "Теплоизоляция ISOVER/IZOFIBER/VETONIT",
-      "Паро-гидроизоляционные плёнки"
+      "Минеральная вата",
+      "Стекловолокно",
+      "Пеноплэкс",
+      "Цемент",
+      "OSB-плиты",
+      "Монтажная пена TYTAN",
+      "Битумная гидроизоляция",
+      "Комплектующие материалы"
     ],
     "path": "prices/kz/pl-too-zolotye-vorota-2026-3933f.yaml"
   },
@@ -3043,48 +3115,6 @@
     "path": "prices/kz/pl-storage.kz.prom.st-2026-05-13-d9256.yaml"
   },
   {
-    "id": "pl-storage.kz.prom.st-2026-04-21-429b3",
-    "supplier": "KZ.prom.st",
-    "title": "Паро-гидроизоляция (70м2) \"Изоспан C\"",
-    "category": "Стройматериалы",
-    "format": "pdf",
-    "date": "2026-04-21",
-    "status": "актуален",
-    "access": "free",
-    "url": "https://storage.kz.prom.st/497975_prays_list_alma_profile_21.04.2026.pdf",
-    "source_page": null,
-    "summary": "prices/summaries/pl-storage.kz.prom.st-2026-04-21-429b3.md",
-    "groups": [
-      "Металлочерепица",
-      "Доборные элементы",
-      "Паро-гидроизоляция",
-      "Снегодержатели",
-      "Крепёж"
-    ],
-    "path": "prices/kz/pl-storage.kz.prom.st-2026-04-21-429b3.yaml"
-  },
-  {
-    "id": "pl-storage.kz.prom.st-2026-03-15-feded",
-    "supplier": "KZ.prom.st",
-    "title": "Прайс-лист KZ.prom.st",
-    "category": "Стройматериалы",
-    "format": "pdf",
-    "date": "2026-03-15",
-    "status": "актуален",
-    "access": "free",
-    "url": "https://storage.kz.prom.st/489092_prajs_list_yunajted_termo_ot_15.03.2026_goda..pdf",
-    "source_page": null,
-    "summary": "prices/summaries/pl-storage.kz.prom.st-2026-03-15-feded.md",
-    "groups": [
-      "Полипропиленовые трубы и фитинги",
-      "Герметики",
-      "Радиаторы",
-      "Арматура",
-      "Теплоизоляция"
-    ],
-    "path": "prices/kz/pl-storage.kz.prom.st-2026-03-15-feded.yaml"
-  },
-  {
     "id": "pl-storage.kz.prom.st-2026-01-13-dde2e",
     "supplier": "KZ.prom.st",
     "title": "Воздуховод прямоугольный из оцинкованной стали",
@@ -3119,6 +3149,23 @@
     "path": "prices/kz/pl-storage.kz.prom.st-2026-01-05-a7517.yaml"
   },
   {
+    "id": "pl-bdkz.kz-2026-01-05-1d723",
+    "supplier": "БДКЗ",
+    "title": "Прайс-лист БДКЗ",
+    "category": "Стройматериалы",
+    "format": "pdf",
+    "date": "2026-01-05",
+    "status": "актуален",
+    "access": "free",
+    "url": "https://bdkz.kz/assets/files/prajs-belyj-dom-05.01.2026(1).pdf",
+    "source_page": "https://bdkz.kz/price",
+    "summary": "prices/summaries/pl-bdkz.kz-2026-01-05-1d723.md",
+    "groups": [
+      "Краски и эмали"
+    ],
+    "path": "prices/kz/pl-bdkz.kz-2026-01-05-1d723.yaml"
+  },
+  {
     "id": "pl-storage.kz.prom.st-2026-01-01-ca427",
     "supplier": "KZ.prom.st",
     "title": "ПРАЙС - ЛИСТ",
@@ -3131,7 +3178,13 @@
     "source_page": null,
     "summary": "prices/summaries/pl-storage.kz.prom.st-2026-01-01-ca427.md",
     "groups": [
-      "Фундаментные блоки ФБС"
+      "ФБС",
+      "Плиты перекрытия",
+      "Плоские плиты",
+      "Карнизные плиты",
+      "Заборные плиты",
+      "Ригеля",
+      "Плиты покрытия"
     ],
     "path": "prices/kz/pl-storage.kz.prom.st-2026-01-01-ca427.yaml"
   },
@@ -3165,8 +3218,14 @@
     "source_page": null,
     "summary": "prices/summaries/pl-too-zolotye-vorota-2024-bd472.md",
     "groups": [
-      "Теплоизоляция ISOVER/IZOFIBER/VETONIT",
-      "Паро-гидроизоляционные плёнки"
+      "Минеральная вата",
+      "Стекловолокно",
+      "Пеноплэкс",
+      "Цемент",
+      "OSB-плиты",
+      "Монтажная пена TYTAN",
+      "Битумная гидроизоляция",
+      "Комплектующие материалы"
     ],
     "path": "prices/kz/pl-too-zolotye-vorota-2024-bd472.yaml"
   },
@@ -3234,27 +3293,16 @@
     "source_page": null,
     "summary": "prices/summaries/pl-too-zolotye-vorota-2019-03-26-a9d42.md",
     "groups": [
-      "Теплоизоляция ISOVER/IZOFIBER/VETONIT",
-      "Паро-гидроизоляционные плёнки"
+      "Минеральная вата",
+      "Стекловолокно",
+      "Пеноплэкс",
+      "Цемент",
+      "OSB-плиты",
+      "Монтажная пена TYTAN",
+      "Битумная гидроизоляция",
+      "Водосточные системы"
     ],
     "path": "prices/kz/pl-too-zolotye-vorota-2019-03-26-a9d42.yaml"
-  },
-  {
-    "id": "pl-storage.kz.prom.st-2018-02-13-1fc5f",
-    "supplier": "KZ.prom.st",
-    "title": "Прайс-лист KZ.prom.st",
-    "category": "Стройматериалы",
-    "format": "pdf",
-    "date": "2018-02-13",
-    "status": "архив",
-    "access": "free",
-    "url": "https://storage.kz.prom.st/115708_prajs_13.02.18g.pdf",
-    "source_page": null,
-    "summary": "prices/summaries/pl-storage.kz.prom.st-2018-02-13-1fc5f.md",
-    "groups": [
-      "Аксессуары к радиаторам"
-    ],
-    "path": "prices/kz/pl-storage.kz.prom.st-2018-02-13-1fc5f.yaml"
   },
   {
     "id": "pl-storage.kz.prom.st-undated-e4616",
@@ -3420,6 +3468,50 @@
     "path": "prices/kz/pl-storage.kz.prom.st-undated-ea001.yaml"
   },
   {
+    "id": "pl-karnerud-undated-eadee",
+    "supplier": "Karnerud",
+    "title": "Прайс-лист Karnerud",
+    "category": "Стройматериалы",
+    "format": "doc",
+    "date": null,
+    "status": "актуален",
+    "access": "free",
+    "url": "https://karnerud.kz/files/price_karagandanerud.doc",
+    "source_page": "https://karnerud.kz/index.php?mod=price",
+    "summary": "prices/summaries/pl-karnerud-undated-eadee.md",
+    "groups": [
+      "Щебень и гравий",
+      "Щебень для балласта",
+      "Песок",
+      "Песчано-гравийная смесь"
+    ],
+    "path": "prices/kz/pl-karnerud-undated-eadee.yaml"
+  },
+  {
+    "id": "pl-mansurov-html-a57a8",
+    "supplier": "Mansurov",
+    "title": "Прайс-лист TDM",
+    "category": "Стройматериалы",
+    "format": "html",
+    "date": null,
+    "status": "актуален",
+    "access": "free",
+    "url": "https://mansurov.kz/prays",
+    "source_page": null,
+    "summary": "prices/summaries/pl-mansurov-html-a57a8.md",
+    "groups": [
+      "Асбестоцементные трубы",
+      "Минеральная вата и стекловата",
+      "Пеноплэкс",
+      "Гипсокартон и штукатурка",
+      "Профиль для гипсокартона",
+      "Клей плиточный",
+      "Ламинат и фанера",
+      "Металл, сетка и проволока"
+    ],
+    "path": "prices/kz/pl-mansurov-html-a57a8.yaml"
+  },
+  {
     "id": "pl-vd-build-corp-undated-11b56",
     "supplier": "VD Build Corp",
     "title": "Прайс-лист VD Build Corp",
@@ -3432,8 +3524,8 @@
     "source_page": null,
     "summary": "prices/summaries/pl-vd-build-corp-undated-11b56.md",
     "groups": [
-      "Трубы",
-      "Кирпич"
+      "Кирпич",
+      "Листовой прокат"
     ],
     "path": "prices/kz/pl-vd-build-corp-undated-11b56.yaml"
   },
@@ -3489,8 +3581,14 @@
     "source_page": null,
     "summary": "prices/summaries/pl-too-zolotye-vorota-html-38696.md",
     "groups": [
-      "Теплоизоляция ISOVER/IZOFIBER/VETONIT",
-      "Паро-гидроизоляционные плёнки"
+      "Минеральная вата",
+      "Стекловата",
+      "Пеноплэкс",
+      "Цемент",
+      "OSB-плиты",
+      "Паро-гидроизоляционные плёнки",
+      "Гидроизоляция",
+      "Гипсокартон и комплектующие"
     ],
     "path": "prices/kz/pl-too-zolotye-vorota-html-38696.yaml"
   },
@@ -3544,7 +3642,11 @@
     "source_page": null,
     "summary": "prices/summaries/pl-elkabtreyd-2022-12-12-55ed7.md",
     "groups": [
-      "СИП-4 ГОСТ НЕ СШИВ. СВЕТОСТАБ. ПЭ",
+      "АВВГ",
+      "ВВГ/ВВГнг",
+      "ВБШв/ВБШВ нг",
+      "СИП-3",
+      "СИП-4",
       "АВБШВ"
     ],
     "path": "prices/kz/pl-elkabtreyd-2022-12-12-55ed7.yaml"
@@ -3563,9 +3665,34 @@
     "summary": "prices/summaries/pl-kaz-mega-vent-2020-7a5b8.md",
     "groups": [
       "Кабельные лотки",
-      "Комплектующие для кабельных лотков"
+      "Комплектующие для кабельных лотков",
+      "Подвесные элементы"
     ],
     "path": "prices/kz/pl-kaz-mega-vent-2020-7a5b8.yaml"
+  },
+  {
+    "id": "pl-iek-kazahstan-html-a3cde",
+    "supplier": "IEK Казахстан",
+    "title": "Прайс-лист IEK",
+    "category": "Электрика",
+    "format": "html",
+    "date": null,
+    "status": "актуален",
+    "access": "free",
+    "url": "https://iek.kz/products/price/",
+    "source_page": null,
+    "summary": "prices/summaries/pl-iek-kazahstan-html-a3cde.md",
+    "groups": [
+      "ACB ARMAT",
+      "ACB MASTER",
+      "FORMAT",
+      "FORMAT PRO",
+      "KREPTA",
+      "TITAN",
+      "LEDEL",
+      "FEREKS"
+    ],
+    "path": "prices/kz/pl-iek-kazahstan-html-a3cde.yaml"
   },
   {
     "id": "pl-a-energo-html-40b38",
@@ -3624,7 +3751,10 @@
     "source_page": null,
     "summary": "prices/summaries/pl-elkabtreyd-undated-35ffc.md",
     "groups": [
-      "АВБШВ"
+      "АСБл",
+      "АПвПу",
+      "АВБШВ",
+      "АВВГ"
     ],
     "path": "prices/kz/pl-elkabtreyd-undated-35ffc.yaml"
   }

@@ -1,7 +1,7 @@
 id: pl-karnerud-undated-eadee
 supplier: Karnerud
 title: Прайс-лист Karnerud
-category: Разное
+category: Стройматериалы
 format: doc
 date: null
 status: актуален
@@ -13,5 +13,7 @@ source_page: https://karnerud.kz/index.php?mod=price
 notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
 groups:
 - Щебень и гравий
+- Щебень для балласта
+- Песок
 - Песчано-гравийная смесь
 summary: prices/summaries/pl-karnerud-undated-eadee.md

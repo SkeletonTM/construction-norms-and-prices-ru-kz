@@ -1,7 +1,7 @@
 id: pl-iek-kazahstan-html-a3cde
 supplier: IEK Казахстан
 title: Прайс-лист IEK
-category: Разное
+category: Электрика
 format: html
 date: null
 status: актуален
@@ -12,7 +12,12 @@ url: https://iek.kz/products/price/
 source_page: null
 notes: Страница со списком прайс-листов; проверена 2026-12-07 (HTTP 200).
 groups:
-- Аварийное освещение
-- Электроустановочные изделия
-- Огнестойкие кабельные линии
+- ACB ARMAT
+- ACB MASTER
+- FORMAT
+- FORMAT PRO
+- KREPTA
+- TITAN
+- LEDEL
+- FEREKS
 summary: prices/summaries/pl-iek-kazahstan-html-a3cde.md
