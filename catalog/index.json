@@ -613,6 +613,21 @@
     "path": "catalog/kz/sn-rk-3.02-17-2013.yaml"
   },
   {
+    "id": "st-rk-3981-2024",
+    "kind": "СТ РК",
+    "number": "3981-2024",
+    "title": "Безопасность в чрезвычайных ситуациях. Мобильные защитные сооружения. Основные требования",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "gochs"
+    ],
+    "edition": null,
+    "introduced": "2025-08-01",
+    "superseded_by": null,
+    "path": "catalog/kz/st-rk-3981-2024.yaml"
+  },
+  {
     "id": "st-rk-3982-2024",
     "kind": "СТ РК",
     "number": "3982-2024",
@@ -4557,6 +4572,21 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/prikaz-mvd-rk-190-2015.yaml"
+  },
+  {
+    "id": "prikaz-mchs-rk-265-2014",
+    "kind": "Приказ",
+    "number": "265",
+    "title": "Об утверждении Правил постановки на учет и снятия с учета защитных сооружений гражданской обороны",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "gochs"
+    ],
+    "edition": "с изменениями по состоянию на 19.07.2026",
+    "introduced": "2014-07-11",
+    "superseded_by": null,
+    "path": "catalog/kz/prikaz-mchs-rk-265-2014.yaml"
   },
   {
     "id": "prikaz-mps-rk-240-2026",
@@ -11605,6 +11635,36 @@
     "introduced": "2017-07-01",
     "superseded_by": null,
     "path": "catalog/ru/sp-42.13330.2016.yaml"
+  },
+  {
+    "id": "gost-42.4.12-2024",
+    "kind": "ГОСТ",
+    "number": "42.4.12-2024",
+    "title": "Гражданская оборона. Инженерно-техническое оборудование защитных сооружений гражданской обороны. Вентиляторы электроручные. Общие технические требования. Методы испытаний",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "gochs"
+    ],
+    "edition": null,
+    "introduced": "2024-12-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-42.4.12-2024.yaml"
+  },
+  {
+    "id": "gost-42.4.13-2024",
+    "kind": "ГОСТ",
+    "number": "42.4.13-2024",
+    "title": "Гражданская оборона. Инженерно-техническое оборудование защитных сооружений гражданской обороны. Заглушки регулирующие. Общие технические требования. Методы испытаний",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "gochs"
+    ],
+    "edition": null,
+    "introduced": "2024-12-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-42.4.13-2024.yaml"
   },
   {
     "id": "sp-64.13330.2017",
