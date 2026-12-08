@@ -1,0 +1,23 @@
+id: postanovlenie-pravitelstva-rk-305-2021
+kind: Постановление
+number: '305'
+title: Об утверждении требований к организации антитеррористической защиты объектов,
+  уязвимых в террористическом отношении
+jurisdiction: kz
+status: действует
+scope:
+- os
+edition: с изменениями и дополнениями по состоянию на 25.04.2026
+introduced: '2021-05-25'
+supersedes:
+- postanovlenie-pravitelstva-rk-191-2015
+notes: Ограждение, КПП, СКУД, видеонаблюдение и освещение периметра. Основной действующий
+  документ по антитеррору.
+updated: '2026-12-08'
+source_checked: '2026-12-08'
+sources:
+- url: https://adilet.zan.kz/rus/docs/P2100000305
+  kind: текст
+- url: https://prg.kz/document/?doc_id=36723888
+  kind: статус
+summary: docs/summaries/postanovlenie-pravitelstva-rk-305-2021.md

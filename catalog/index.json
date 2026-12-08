@@ -4469,6 +4469,21 @@
     "path": "catalog/kz/sp-rk-1.04-111-2021.yaml"
   },
   {
+    "id": "prikaz-mvd-rk-732-2014",
+    "kind": "Приказ",
+    "number": "732",
+    "title": "Об утверждении Инструкции по содержанию и объемам инженерно-технических мероприятий гражданской обороны",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "gochs"
+    ],
+    "edition": "с изменениями от 15.08.2025 № 323",
+    "introduced": null,
+    "superseded_by": null,
+    "path": "catalog/kz/prikaz-mvd-rk-732-2014.yaml"
+  },
+  {
     "id": "prikaz-mps-rk-240-2026",
     "kind": "Приказ",
     "number": 240,
@@ -4483,6 +4498,37 @@
     "introduced": "2026-07-01",
     "superseded_by": null,
     "path": "catalog/kz/prikaz-mps-rk-240-2026.yaml"
+  },
+  {
+    "id": "prikaz-knb-rk-69-ke-2020",
+    "kind": "Приказ",
+    "number": "69-қе",
+    "title": "Об утверждении Правил функционирования Национальной системы видеомониторинга",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "os",
+      "ss"
+    ],
+    "edition": null,
+    "introduced": null,
+    "superseded_by": null,
+    "path": "catalog/kz/prikaz-knb-rk-69-ke-2020.yaml"
+  },
+  {
+    "id": "postanovlenie-pravitelstva-rk-305-2021",
+    "kind": "Постановление",
+    "number": "305",
+    "title": "Об утверждении требований к организации антитеррористической защиты объектов, уязвимых в террористическом отношении",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "os"
+    ],
+    "edition": "с изменениями и дополнениями по состоянию на 25.04.2026",
+    "introduced": "2021-05-25",
+    "superseded_by": null,
+    "path": "catalog/kz/postanovlenie-pravitelstva-rk-305-2021.yaml"
   },
   {
     "id": "gost-6810-2002",
@@ -10161,6 +10207,21 @@
     "path": "catalog/kz/sn-rk-4.04-04-2019.yaml"
   },
   {
+    "id": "postanovlenie-pravitelstva-rk-191-2015",
+    "kind": "Постановление",
+    "number": "191",
+    "title": "Об утверждении требований к системе антитеррористической защиты объектов, уязвимых в террористическом отношении",
+    "jurisdiction": "kz",
+    "status": "заменён",
+    "scope": [
+      "os"
+    ],
+    "edition": null,
+    "introduced": null,
+    "superseded_by": "postanovlenie-pravitelstva-rk-305-2021",
+    "path": "catalog/kz/postanovlenie-pravitelstva-rk-191-2015.yaml"
+  },
+  {
     "id": "sp-rk-2.02-102-2012",
     "kind": "СП РК",
     "number": "2.02-102-2012",
@@ -11237,6 +11298,37 @@
     "path": "catalog/ru/sp-44.13330.2011.yaml"
   },
   {
+    "id": "gost-r-22.1.12-2005",
+    "kind": "ГОСТ Р",
+    "number": "22.1.12-2005",
+    "title": "Безопасность в чрезвычайных ситуациях. Структурированная система мониторинга и управления инженерными системами зданий и сооружений. Общие требования",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "gochs",
+      "avtomatika"
+    ],
+    "edition": "с Изменением № 1",
+    "introduced": "2005-09-15",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-r-22.1.12-2005.yaml"
+  },
+  {
+    "id": "gost-r-22.0.02-2016",
+    "kind": "ГОСТ Р",
+    "number": "22.0.02-2016",
+    "title": "Безопасность в чрезвычайных ситуациях. Термины и определения",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "gochs"
+    ],
+    "edition": "переиздание 2019 года",
+    "introduced": "2017-01-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-r-22.0.02-2016.yaml"
+  },
+  {
     "id": "sp-63.13330.2018",
     "kind": "СП",
     "number": "63.13330.2018",
@@ -11624,6 +11716,21 @@
     "introduced": "2013-01-01",
     "superseded_by": null,
     "path": "catalog/ru/sp-116.13330.2012.yaml"
+  },
+  {
+    "id": "sp-165.1325800.2014",
+    "kind": "СП",
+    "number": "165.1325800.2014",
+    "title": "Инженерно-технические мероприятия по гражданской обороне",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "gochs"
+    ],
+    "edition": "с Изменениями № 1-3",
+    "introduced": "2014-12-01",
+    "superseded_by": null,
+    "path": "catalog/ru/sp-165.1325800.2014.yaml"
   },
   {
     "id": "sp-47.13330.2016",
@@ -12025,6 +12132,21 @@
     "introduced": "2011-05-20",
     "superseded_by": null,
     "path": "catalog/ru/sp-29.13330.2011.yaml"
+  },
+  {
+    "id": "pue-7-2.3",
+    "kind": "ПУЭ",
+    "number": "2.3",
+    "title": "Правила устройства электроустановок. Глава 2.3. Кабельные линии напряжением до 220 кВ",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "elektro"
+    ],
+    "edition": "7-е издание, глава 2.3",
+    "introduced": null,
+    "superseded_by": null,
+    "path": "catalog/ru/pue-7-2.3.yaml"
   },
   {
     "id": "sp-56.13330.2011",
@@ -13035,5 +13157,20 @@
     "introduced": "2013-07-01",
     "superseded_by": "sp-50.13330.2024",
     "path": "catalog/ru/sp-50.13330.2012.yaml"
+  },
+  {
+    "id": "r-78.36.008-99",
+    "kind": "Р",
+    "number": "78.36.008-99",
+    "title": "Проектирование и монтаж систем охранного телевидения и домофонов. Рекомендации",
+    "jurisdiction": "ru",
+    "status": "отменён",
+    "scope": [
+      "os"
+    ],
+    "edition": null,
+    "introduced": null,
+    "superseded_by": null,
+    "path": "catalog/ru/r-78.36.008-99.yaml"
   }
 ]

@@ -1,0 +1,20 @@
+id: prikaz-mvd-rk-732-2014
+kind: Приказ
+number: '732'
+title: Об утверждении Инструкции по содержанию и объемам инженерно-технических мероприятий
+  гражданской обороны
+jurisdiction: kz
+status: действует
+scope:
+- gochs
+edition: с изменениями от 15.08.2025 № 323
+notes: 'ИТМ ГО: оповещение, связь, укрытия, светомаскировка. Видеонаблюдение документ
+  не регулирует. Действует в редакции 2025 года.'
+updated: '2026-12-08'
+source_checked: '2026-12-08'
+sources:
+- url: https://adilet.zan.kz/rus/docs/V14C0009922
+  kind: текст
+- url: https://adilet.zan.kz/rus/docs/V2500036653
+  kind: приказ
+summary: docs/summaries/prikaz-mvd-rk-732-2014.md

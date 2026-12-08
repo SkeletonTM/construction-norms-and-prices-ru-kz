@@ -1,0 +1,19 @@
+id: prikaz-knb-rk-69-ke-2020
+kind: Приказ
+number: 69-қе
+title: Об утверждении Правил функционирования Национальной системы видеомониторинга
+jurisdiction: kz
+status: действует
+scope:
+- os
+- ss
+notes: 'Подключение СВН к НСВМ: технические условия, срок до 12 месяцев, хранение
+  30 суток. Готовится новая редакция приказом № 132/ҚЕ от 28.10.2026.'
+updated: '2026-12-08'
+source_checked: '2026-12-08'
+sources:
+- url: https://adilet.zan.kz/rus/docs/V2000021693
+  kind: текст
+- url: https://adilet.zan.kz/rus/docs/V2600040256
+  kind: приказ
+summary: docs/summaries/prikaz-knb-rk-69-ke-2020.md

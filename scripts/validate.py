@@ -16,13 +16,13 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG = ROOT / "catalog"
 
-KINDS = {"ГОСТ", "ГОСТ Р", "СНиП", "СНиП РК", "СП", "СН РК", "СП РК", "СЦП РК", "НТП РК", "НДЦС РК", "РДС РК", "СТ РК", "СТО НОСТРОЙ", "Приказ"}
+KINDS = {"ГОСТ", "ГОСТ Р", "СНиП", "СНиП РК", "СП", "СН РК", "СП РК", "СЦП РК", "НТП РК", "НДЦС РК", "РДС РК", "СТ РК", "СТО НОСТРОЙ", "Приказ", "Постановление", "Р", "ПУЭ"}
 STATUSES = {"действует", "частично_действует", "заменён", "отменён", "не_введён", "не_проверено"}
 SCOPES = {
     "ov", "vk", "teplo", "pozh", "ps", "os", "skud",
     "ss", "avtomatika", "elektro", "ar", "obshchie",
     "gaz", "naruzh", "osnovaniya", "konstrukcii", "inzashchita",
-    "organizaciya", "dostupnost", "grafo", "special",
+    "organizaciya", "dostupnost", "grafo", "special", "gochs",
 }
 SOURCE_KINDS = {"текст", "статус", "магазин", "приказ"}
 JURISDICTIONS = {"ru", "kz", "both"}

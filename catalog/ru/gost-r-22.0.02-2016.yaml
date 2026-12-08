@@ -1,0 +1,17 @@
+id: gost-r-22.0.02-2016
+kind: ГОСТ Р
+number: 22.0.02-2016
+title: Безопасность в чрезвычайных ситуациях. Термины и определения
+jurisdiction: ru
+status: действует
+scope:
+- gochs
+introduced: '2017-01-01'
+edition: переиздание 2019 года
+notes: Терминологическая база ЧС; заменяет ГОСТ Р 22.0.02-94. 12 страниц.
+updated: '2026-12-08'
+source_checked: '2026-12-08'
+sources:
+- url: https://protect.gost.ru/gost/details/171d7058-ddfb-4c2c-8d77-b73f6720463d
+  kind: статус
+summary: docs/summaries/gost-r-22.0.02-2016.md

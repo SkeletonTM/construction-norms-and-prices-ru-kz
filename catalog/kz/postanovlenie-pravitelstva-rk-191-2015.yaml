@@ -1,0 +1,18 @@
+id: postanovlenie-pravitelstva-rk-191-2015
+kind: Постановление
+number: '191'
+title: Об утверждении требований к системе антитеррористической защиты объектов, уязвимых
+  в террористическом отношении
+jurisdiction: kz
+status: заменён
+scope:
+- os
+superseded_by: postanovlenie-pravitelstva-rk-305-2021
+notes: Утратило силу постановлением Правительства РК от 06.05.2021 № 305. Оставлено
+  для ответов «что заменило».
+updated: '2026-12-08'
+source_checked: '2026-12-08'
+sources:
+- url: https://adilet.zan.kz/rus/docs/P1500000191
+  kind: текст
+summary: docs/summaries/postanovlenie-pravitelstva-rk-191-2015.md

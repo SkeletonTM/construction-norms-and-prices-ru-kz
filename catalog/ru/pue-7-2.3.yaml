@@ -1,0 +1,20 @@
+id: pue-7-2.3
+kind: ПУЭ
+number: '2.3'
+title: Правила устройства электроустановок. Глава 2.3. Кабельные линии напряжением
+  до 220 кВ
+jurisdiction: ru
+status: действует
+scope:
+- elektro
+edition: 7-е издание, глава 2.3
+notes: 'Справочный документ, не ГОСТ и не СП: глубина прокладки, подушки, защита и
+  сигнальная лента. Применять с учётом действующих нормативных актов.'
+updated: '2026-12-08'
+source_checked: '2026-12-08'
+sources:
+- url: https://www.elec.ru/library/direction/pue/razdel-2-3-9.html
+  kind: текст
+- url: https://docs.cntd.ru/document/1200001624
+  kind: текст
+summary: docs/summaries/pue-7-2.3.md

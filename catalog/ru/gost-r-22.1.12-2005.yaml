@@ -1,0 +1,20 @@
+id: gost-r-22.1.12-2005
+kind: ГОСТ Р
+number: 22.1.12-2005
+title: Безопасность в чрезвычайных ситуациях. Структурированная система мониторинга
+  и управления инженерными системами зданий и сооружений. Общие требования
+jurisdiction: ru
+status: действует
+scope:
+- gochs
+- avtomatika
+introduced: '2005-09-15'
+edition: с Изменением № 1
+notes: 'СМИС: категории объектов, функции мониторинга, сопряжение с РСЧС, испытания
+  и приёмка.'
+updated: '2026-12-08'
+source_checked: '2026-12-08'
+sources:
+- url: https://protect.gost.ru/gost/details/35d9b2bc-4123-4604-82f8-57623fab6dc6
+  kind: статус
+summary: docs/summaries/gost-r-22.1.12-2005.md

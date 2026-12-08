@@ -1,0 +1,18 @@
+id: sp-165.1325800.2014
+kind: СП
+number: 165.1325800.2014
+title: Инженерно-технические мероприятия по гражданской обороне
+jurisdiction: ru
+status: действует
+scope:
+- gochs
+introduced: '2014-12-01'
+edition: с Изменениями № 1-3
+notes: ИТМ ГО для объектов использования атомной энергии, опасных производственных
+  и уникальных объектов, а также объектов гражданской обороны.
+updated: '2026-12-08'
+source_checked: '2026-12-08'
+sources:
+- url: https://protect.gost.ru/sp/details/5445fe8d-14d0-429e-8c49-e8a0f7afb70c
+  kind: статус
+summary: docs/summaries/sp-165.1325800.2014.md
