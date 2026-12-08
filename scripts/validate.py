@@ -131,6 +131,7 @@ def check_card(card, cards):
         if not isinstance(sources, list) or not sources:
             errs.append(f"{rel}: sources должен быть непустым списком")
         else:
+            seen_source_urls = set()
             for i, src in enumerate(sources):
                 if not isinstance(src, dict):
                     errs.append(f"{rel}: sources[{i}] не объект")
@@ -139,6 +140,10 @@ def check_card(card, cards):
                     errs.append(f"{rel}: sources[{i}] без url")
                 elif not str(src["url"]).startswith(("http://", "https://")):
                     errs.append(f"{rel}: sources[{i}] url не http(s)")
+                else:
+                    if src["url"] in seen_source_urls:
+                        warns.append(f"{rel}: повторяется URL источника {src['url']}")
+                    seen_source_urls.add(src["url"])
                 if src.get("kind") not in SOURCE_KINDS:
                     errs.append(f"{rel}: sources[{i}] kind '{src.get('kind')}' не из {sorted(SOURCE_KINDS)}")
 

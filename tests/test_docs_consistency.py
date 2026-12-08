@@ -117,6 +117,16 @@ class DocsConsistency(unittest.TestCase):
                   if not card.get('summary') or not (ROOT / card['summary']).is_file()]
         self.assertFalse(broken, f"нет краткого содержания для карточек: {broken[:10]}")
 
+    def test_no_duplicate_source_urls(self):
+        cards, errors = validate.load_cards()
+        self.assertEqual(errors, [], f"ошибки загрузки карточек: {errors}")
+        duplicated = []
+        for cid, card in cards.items():
+            urls = [src.get("url") for src in card.get("sources") or [] if src.get("url")]
+            if len(urls) != len(set(urls)):
+                duplicated.append(cid)
+        self.assertFalse(duplicated, f"повторяются URL источников: {duplicated[:10]}")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,19 @@
+id: gost-22.1.02-2023
+kind: ГОСТ
+number: 22.1.02-2023
+title: Безопасность в чрезвычайных ситуациях. Мониторинг и прогнозирование. Термины
+  и определения
+jurisdiction: ru
+status: действует
+scope:
+- gochs
+introduced: '2024-05-01'
+edition: с Поправкой ИУС 5-2024
+notes: Термины и определения в области мониторинга окружающей среды и прогнозирования
+  ЧС. Заменяет ГОСТ 22.1.02-97; межгосударственный стандарт.
+updated: '2026-12-08'
+source_checked: '2026-12-08'
+sources:
+- url: https://protect.gost.ru/gost/details/d4642e01-493c-481e-b7b8-3f0a1efd43d2
+  kind: статус
+summary: docs/summaries/gost-22.1.02-2023.md

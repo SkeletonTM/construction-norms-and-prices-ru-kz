@@ -1,0 +1,18 @@
+id: postanovlenie-pravitelstva-rk-1357-2014
+kind: Постановление
+number: '1357'
+title: Об утверждении Правил создания и использования объектов гражданской обороны
+jurisdiction: kz
+status: действует
+scope:
+- gochs
+edition: с изменениями от 25.08.2025 № 680
+notes: 'Создание и использование объектов ГО: убежища, противорадиационные укрытия,
+  простейшие укрытия, пункты управления и складские помещения. Ссылается на строительные
+  нормы и правила РК.'
+updated: '2026-12-08'
+source_checked: '2026-12-08'
+sources:
+- url: https://adilet.zan.kz/rus/docs/P1400001357
+  kind: текст
+summary: docs/summaries/postanovlenie-pravitelstva-rk-1357-2014.md

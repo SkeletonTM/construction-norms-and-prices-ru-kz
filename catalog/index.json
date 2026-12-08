@@ -613,6 +613,36 @@
     "path": "catalog/kz/sn-rk-3.02-17-2013.yaml"
   },
   {
+    "id": "st-rk-3982-2024",
+    "kind": "СТ РК",
+    "number": "3982-2024",
+    "title": "Безопасность в чрезвычайных ситуациях. Эвакуационные мероприятия. Основные положения",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "gochs"
+    ],
+    "edition": null,
+    "introduced": "2025-01-01",
+    "superseded_by": null,
+    "path": "catalog/kz/st-rk-3982-2024.yaml"
+  },
+  {
+    "id": "st-rk-3983-2024",
+    "kind": "СТ РК",
+    "number": "3983-2024",
+    "title": "Безопасность в чрезвычайных ситуациях. Эвакуационные мероприятия. Требования к сборным, приемным эвакуационным пунктам и пунктам приема пострадавшего населения",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "gochs"
+    ],
+    "edition": null,
+    "introduced": "2025-01-01",
+    "superseded_by": null,
+    "path": "catalog/kz/st-rk-3983-2024.yaml"
+  },
+  {
     "id": "gost-482-77",
     "kind": "ГОСТ",
     "number": "482-77",
@@ -2180,6 +2210,36 @@
     "introduced": "2015-07-01",
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-2.01-101-2013.yaml"
+  },
+  {
+    "id": "sn-rk-2.03-03-2014",
+    "kind": "СН РК",
+    "number": "2.03-03-2014",
+    "title": "Защитные сооружения гражданской обороны",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "gochs"
+    ],
+    "edition": "с изменениями по состоянию на 16.05.2025",
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-2.03-03-2014.yaml"
+  },
+  {
+    "id": "sp-rk-2.04-101-2014",
+    "kind": "СП РК",
+    "number": "2.04-101-2014",
+    "title": "Защитные сооружения гражданской обороны",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "gochs"
+    ],
+    "edition": "с изменениями по состоянию на 16.05.2025",
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-2.04-101-2014.yaml"
   },
   {
     "id": "gost-24547-2016",
@@ -4478,10 +4538,25 @@
     "scope": [
       "gochs"
     ],
-    "edition": "с изменениями от 15.08.2025 № 323",
+    "edition": "с изменениями от 18.11.2024 № 417 и от 15.08.2025 № 323",
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/prikaz-mvd-rk-732-2014.yaml"
+  },
+  {
+    "id": "prikaz-mvd-rk-190-2015",
+    "kind": "Приказ",
+    "number": "190",
+    "title": "Об утверждении Правил организации и ведения мероприятий гражданской обороны",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "gochs"
+    ],
+    "edition": "с изменениями от 22.08.2025 № 348",
+    "introduced": null,
+    "superseded_by": null,
+    "path": "catalog/kz/prikaz-mvd-rk-190-2015.yaml"
   },
   {
     "id": "prikaz-mps-rk-240-2026",
@@ -4498,6 +4573,21 @@
     "introduced": "2026-07-01",
     "superseded_by": null,
     "path": "catalog/kz/prikaz-mps-rk-240-2026.yaml"
+  },
+  {
+    "id": "postanovlenie-pravitelstva-rk-1357-2014",
+    "kind": "Постановление",
+    "number": "1357",
+    "title": "Об утверждении Правил создания и использования объектов гражданской обороны",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "gochs"
+    ],
+    "edition": "с изменениями от 25.08.2025 № 680",
+    "introduced": null,
+    "superseded_by": null,
+    "path": "catalog/kz/postanovlenie-pravitelstva-rk-1357-2014.yaml"
   },
   {
     "id": "prikaz-knb-rk-69-ke-2020",
@@ -11298,6 +11388,68 @@
     "path": "catalog/ru/sp-44.13330.2011.yaml"
   },
   {
+    "id": "gost-r-22.1.13-2013",
+    "kind": "ГОСТ Р",
+    "number": "22.1.13-2013",
+    "title": "Безопасность в чрезвычайных ситуациях. Мероприятия по гражданской обороне, мероприятия по предупреждению чрезвычайных ситуаций природного и техногенного характера. Структурированная система мониторинга и управления инженерными системами зданий и сооружений. Требования к порядку создания и эксплуатации",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "gochs",
+      "avtomatika"
+    ],
+    "edition": null,
+    "introduced": "2014-03-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-r-22.1.13-2013.yaml"
+  },
+  {
+    "id": "gost-22.1.01-2023",
+    "kind": "ГОСТ",
+    "number": "22.1.01-2023",
+    "title": "Безопасность в чрезвычайных ситуациях. Мониторинг и прогнозирование. Основные положения",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "gochs"
+    ],
+    "edition": "с Поправкой ИУС 5-2024",
+    "introduced": "2024-05-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-22.1.01-2023.yaml"
+  },
+  {
+    "id": "gost-22.1.02-2023",
+    "kind": "ГОСТ",
+    "number": "22.1.02-2023",
+    "title": "Безопасность в чрезвычайных ситуациях. Мониторинг и прогнозирование. Термины и определения",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "gochs"
+    ],
+    "edition": "с Поправкой ИУС 5-2024",
+    "introduced": "2024-05-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-22.1.02-2023.yaml"
+  },
+  {
+    "id": "gost-22.1.03-2025",
+    "kind": "ГОСТ",
+    "number": "22.1.03-2025",
+    "title": "Безопасность в чрезвычайных ситуациях. Объектовая система мониторинга чрезвычайных ситуаций техногенного характера. Общие технические требования",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "gochs",
+      "avtomatika"
+    ],
+    "edition": null,
+    "introduced": "2026-04-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-22.1.03-2025.yaml"
+  },
+  {
     "id": "gost-r-22.1.12-2005",
     "kind": "ГОСТ Р",
     "number": "22.1.12-2005",
@@ -11547,6 +11699,21 @@
     "introduced": "2017-08-28",
     "superseded_by": null,
     "path": "catalog/ru/sp-28.13330.2017.yaml"
+  },
+  {
+    "id": "sp-88.13330.2022",
+    "kind": "СП",
+    "number": "88.13330.2022",
+    "title": "Защитные сооружения гражданской обороны",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "gochs"
+    ],
+    "edition": null,
+    "introduced": "2023-01-22",
+    "superseded_by": null,
+    "path": "catalog/ru/sp-88.13330.2022.yaml"
   },
   {
     "id": "sp-54.13330.2016",
@@ -12147,6 +12314,21 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/ru/pue-7-2.3.yaml"
+  },
+  {
+    "id": "sp-94.13330.2016",
+    "kind": "СП",
+    "number": "94.13330.2016",
+    "title": "Приспособление объектов коммунально-бытового назначения для санитарной обработки людей, специальной обработки одежды и подвижного состава автотранспорта",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "gochs"
+    ],
+    "edition": null,
+    "introduced": "2017-04-10",
+    "superseded_by": null,
+    "path": "catalog/ru/sp-94.13330.2016.yaml"
   },
   {
     "id": "sp-56.13330.2011",
