@@ -2,15 +2,16 @@ id: pl-metall-service.kz-2026-12-02-bf64f
 supplier: Metall Service
 title: ПРАЙС УРАЛЬСК
 category: Металлопрокат
-format: pdf
-date: '2026-12-02'
+format: html
+date: '2026-12-09'
 status: актуален
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
-url: https://metall-service.kz/system/storage/download/%20%D0%A3%D0%A0%D0%90%D0%9B%D0%AC%D0%A1%D0%9A%2002.12.2026.pdf
+checked: '2026-12-09'
+url: https://metall-service.kz/golovnoj-ofis-uralsk/
 source_page: https://metall-service.kz/
-notes: Ссылка проверена 2026-12-07 (HTTP 200).
+notes: Прямая PDF-ссылка от 02.12.2026 отдаёт 404; карточка ведёт на страницу филиала
+  с прайс-листом, обновлённым 09.12.2026. Группы сохранены из предыдущего PDF.
 groups:
 - Арматура
 - Катанка
