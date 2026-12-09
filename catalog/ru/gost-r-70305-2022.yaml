@@ -2,7 +2,8 @@ id: gost-r-70305-2022
 summary: docs/summaries/gost-r-70305-2022.md
 kind: ГОСТ Р
 number: 70305-2022
-title: Слаботочные системы. Кабельные системы. Структурированные кабельные системы. Основные характеристики
+title: Слаботочные системы. Кабельные системы. Структурированные кабельные системы.
+  Основные характеристики
 jurisdiction: ru
 status: действует
 scope:
@@ -10,7 +11,10 @@ scope:
 introduced: '2023-01-01'
 enacted_by: приказ Росстандарта от 25.08.2022 № 816-ст
 notes: Принципы построения СКС и основные характеристики.
-updated: '2026-11-25'
+updated: '2026-12-09'
 sources:
+- url: https://protect.gost.ru/gost/details/bfeada14-51bc-4994-9845-5038194db4ae
+  kind: статус
 - url: https://files.stroyinf.ru/Data/786/78617.pdf
   kind: статус
+source_checked: '2026-12-09'
