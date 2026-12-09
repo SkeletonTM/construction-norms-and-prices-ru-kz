@@ -12,9 +12,11 @@ introduced: '2024-12-01'
 notes: 'Клапаны избыточного давления для систем вентиляции защитных сооружений ГО:
   сброс избыточного давления во фронте воздушной ударной волны, требования к конструкции,
   герметичности и надежности.'
-updated: '2026-12-08'
-source_checked: '2026-12-08'
+updated: '2026-12-09'
+source_checked: '2026-12-09'
 sources:
+- url: https://protect.gost.ru/gost/details/c238a16c-cdfe-4d43-b188-a1d5b5d2ef5c
+  kind: статус
 - url: https://allgosts.ru/13/200/gost_42.4.10-2024
   kind: статус
 summary: docs/summaries/gost-42.4.10-2024.md
