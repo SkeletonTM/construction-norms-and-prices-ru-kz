@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Check document statuses against registries and secondary reference sites.
 
-РФ: files.stroyinf.ru (реестр) + docs.cntd.ru (вторичная карточка документа).
+РФ: files.stroyinf.ru (реестр) + docs.cntd.ru (вторичная карточка документа)
+и protect.gost.ru (официальный портал Росстандарта).
 РК: prg.kz (Параграф, карточка «Информация о документе»).
 
 Скрипт только сообщает расхождения. Статусы в карточках он не меняет:
@@ -34,6 +35,10 @@ STATUS_WORDS = {
     "не подлежит применению": "заменён",
     "заменен": "заменён",
     "заменён": "заменён",
+    # protect.gost.ru выводит статус отдельным бейджем вида «Действует» /
+    # «Заменен» / «Отменен». «Отменен в части» в ссылочных данных не является
+    # статусом самого документа и сюда не включается.
+    "действует": "действует",
     "утратил силу": "отменён",
     "не действует": "отменён",
     "не введен": "не_введён",
@@ -116,6 +121,57 @@ def cntd_info(url):
     return {"introduced": intro.group(1) if intro else None}
 
 
+def protect_info(url):
+    """Status and introduction date from the official Rosstandart page."""
+    body = text_of(fetch(url))
+    # The detail header repeats kind/number/title, then the status badge.
+    # Anchoring on the status word itself prevents later reference fields such
+    # as «Отменен в части» from being mistaken for this document's status.
+    status_match = re.search(
+        r"\b(Действует|Заменен|Заменён|Отменен|Отменён|Утратил силу|Не действует|Не введен|Не введён)\b",
+        body,
+        re.I,
+    )
+    raw_status = status_match.group(1) if status_match else None
+    normalized = (raw_status or "").lower().replace("ё", "е")
+    status = STATUS_WORDS.get(normalized) or STATUS_WORDS.get(normalized.replace("ё", "е"))
+    if raw_status and not status:
+        if normalized.startswith("действ"):
+            status = "действует"
+        elif normalized.startswith("замен"):
+            status = "заменён"
+        elif normalized.startswith(("отмен", "утрат", "не действ")):
+            status = "отменён"
+        elif "не введен" in normalized or "не введён" in normalized:
+            status = "не_введён"
+    intro = re.search(
+        r"Дата введения в действие (\d{2})\.(\d{2})\.(\d{4})", body
+    )
+    introduced = None
+    if intro:
+        introduced = f"{intro.group(3)}-{intro.group(2)}-{intro.group(1)}"
+    return {"status": status, "introduced": introduced}
+
+
+def compare_status(card, registry_status):
+    """Return a problem message for one mapped registry status, or None."""
+    if not registry_status:
+        return None
+    if registry_status == "действует":
+        if card["status"] in ("действует", "частично_действует"):
+            return None
+        return "реестр считает документ действующим"
+    if registry_status in REPEALED and card["status"] == "действует":
+        return "реестр считает документ недействующим"
+    if registry_status != card["status"]:
+        if card["status"] in REPEALED and registry_status in REPEALED:
+            return None
+        if card["status"] == "частично_действует" and registry_status == "действует":
+            return None
+        return f"реестр '{registry_status}', карточка '{card['status']}'"
+    return None
+
+
 def card_number(card):
     return f"{card['kind']} {card['number']}"
 
@@ -171,6 +227,11 @@ def main():
             if m
         ]
         try:
+            protect_url = next(
+                (s["url"] for s in card.get("sources") or []
+                 if "protect.gost.ru/" in s.get("url", "")),
+                None,
+            )
             if prg_ids:
                 info = prg_status(prg_ids[0])
                 if info and info["status"]:
@@ -194,6 +255,27 @@ def main():
                         problems += 1
                 else:
                     print("    prg.kz: статус не найден на странице")
+            elif protect_url:
+                info = protect_info(protect_url)
+                if not info["status"] and not info["introduced"]:
+                    print("    protect.gost.ru: статус и дата не найдены")
+                else:
+                    print(
+                        "    protect.gost.ru: "
+                        f"{info['status'] or 'статус не найден'}"
+                        + (f" (с {info['introduced']})" if info["introduced"] else "")
+                    )
+                    if (
+                        info["introduced"]
+                        and card.get("introduced")
+                        and info["introduced"] != str(card["introduced"])
+                    ):
+                        print(f"    РАСХОЖДЕНИЕ: официальная страница ввела с {info['introduced']}, в карточке {card['introduced']}")
+                        problems += 1
+                    message = compare_status(card, info["status"])
+                    if message:
+                        print(f"    РАСХОЖДЕНИЕ: {message}")
+                        problems += 1
             elif card["jurisdiction"] in ("ru", "both"):
                 rows = stroyinf_rows(search_query(card))
                 exact = [r for r in rows if row_matches(card, r)]

@@ -57,6 +57,42 @@ class StatusChecks(unittest.TestCase):
             check_status.fetch = original
         self.assertEqual(info["status"], "Не действует")
 
+    def protect_info_for(self, page):
+        original = check_status.fetch
+        check_status.fetch = lambda url, data=None, timeout=30: page
+        try:
+            return check_status.protect_info("https://protect.gost.ru/x")
+        finally:
+            check_status.fetch = original
+
+    def test_protect_info_reads_active_badge_and_date(self):
+        page = (
+            "<h1>ГОСТ Р 1-2020 Название</h1><span>Действует</span>"
+            "<div>Дата введения в действие 01.02.2021</div>"
+            "<div>Обозначение заменяемого - Обозначение заменяющего - "
+            "Отменен в части -</div>"
+        )
+        info = self.protect_info_for(page)
+        self.assertEqual(info["status"], "действует")
+        self.assertEqual(info["introduced"], "2021-02-01")
+
+    def test_protect_info_reads_replaced_badge(self):
+        page = (
+            "<h1>ГОСТ Р 1-2015 Название</h1><span>Заменен</span>"
+            "<div>Дата введения в действие 01.03.2016</div>"
+        )
+        info = self.protect_info_for(page)
+        self.assertEqual(info["status"], "заменён")
+        self.assertEqual(info["introduced"], "2016-03-01")
+
+    def test_compare_status_accepts_repealed_equivalence(self):
+        card = {"status": "отменён"}
+        self.assertIsNone(check_status.compare_status(card, "заменён"))
+
+    def test_compare_status_accepts_partially_active(self):
+        card = {"status": "частично_действует"}
+        self.assertIsNone(check_status.compare_status(card, "действует"))
+
 
 if __name__ == "__main__":
     unittest.main()
