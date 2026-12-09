@@ -18,3 +18,5 @@ sources:
 - url: https://protect.gost.ru/gost/details/8e3882b6-83ac-4dc7-9dfc-d46c3f06656a
   kind: статус
 summary: docs/summaries/gost-r-42.4.03-2022.md
+supersedes:
+- gost-r-42.4.03-2015

@@ -1,0 +1,19 @@
+id: gost-r-42.4.03-2015
+kind: ГОСТ Р
+number: 42.4.03-2015
+title: Гражданская оборона. Защитные сооружения гражданской обороны. Классификация.
+  Общие технические требования
+jurisdiction: ru
+status: заменён
+scope:
+- gochs
+introduced: '2016-02-01'
+superseded_by: gost-r-42.4.03-2022
+notes: Предыдущая редакция классификации защитных сооружений ГО. Заменена ГОСТ Р 42.4.03-2022
+  с 01.02.2023.
+updated: '2026-12-08'
+source_checked: '2026-12-08'
+sources:
+- url: https://protect.gost.ru/gost/details/ab5e2acf-3189-46df-9b71-73f18307672d
+  kind: статус
+summary: docs/summaries/gost-r-42.4.03-2015.md

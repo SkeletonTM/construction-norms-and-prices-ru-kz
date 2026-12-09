@@ -11668,6 +11668,21 @@
     "path": "catalog/ru/gost-r-42.4.21-2025.yaml"
   },
   {
+    "id": "gost-r-42.4.01-2014",
+    "kind": "ГОСТ Р",
+    "number": "42.4.01-2014",
+    "title": "Гражданская оборона. Защитные сооружения гражданской обороны. Методы испытаний",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "gochs"
+    ],
+    "edition": null,
+    "introduced": "2015-04-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-r-42.4.01-2014.yaml"
+  },
+  {
     "id": "gost-r-42.4.09-2021",
     "kind": "ГОСТ Р",
     "number": "42.4.09-2021",
@@ -11681,6 +11696,21 @@
     "introduced": "2022-02-01",
     "superseded_by": null,
     "path": "catalog/ru/gost-r-42.4.09-2021.yaml"
+  },
+  {
+    "id": "gost-r-42.4.08-2021",
+    "kind": "ГОСТ Р",
+    "number": "42.4.08-2021",
+    "title": "Гражданская оборона. Защитные сооружения гражданской обороны. Сооружения быстровозводимые блок-модульного типа полной заводской готовности. Общие требования",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "gochs"
+    ],
+    "edition": null,
+    "introduced": "2022-02-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-r-42.4.08-2021.yaml"
   },
   {
     "id": "gost-42.4.14-2024",
@@ -11711,6 +11741,21 @@
     "introduced": "2024-12-01",
     "superseded_by": null,
     "path": "catalog/ru/gost-42.4.12-2024.yaml"
+  },
+  {
+    "id": "gost-r-42.4.07-2020",
+    "kind": "ГОСТ Р",
+    "number": "42.4.07-2020",
+    "title": "Гражданская оборона. Инженерно-техническое оборудование защитных сооружений гражданской обороны. Двери, ворота и ставни защитно-герметические и герметические для убежищ. Общие технические требования. Методы контроля",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "gochs"
+    ],
+    "edition": null,
+    "introduced": "2021-06-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-r-42.4.07-2020.yaml"
   },
   {
     "id": "gost-42.4.19-2025",
@@ -11771,6 +11816,21 @@
     "introduced": "2024-12-01",
     "superseded_by": null,
     "path": "catalog/ru/gost-42.4.10-2024.yaml"
+  },
+  {
+    "id": "gost-r-42.4.05-2020",
+    "kind": "ГОСТ Р",
+    "number": "42.4.05-2020",
+    "title": "Гражданская оборона. Инженерно-техническое оборудование защитных сооружений гражданской обороны. Общие технические требования",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "gochs"
+    ],
+    "edition": null,
+    "introduced": "2021-06-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-r-42.4.05-2020.yaml"
   },
   {
     "id": "gost-42.4.16-2024",
@@ -11861,6 +11921,36 @@
     "introduced": "2024-03-01",
     "superseded_by": null,
     "path": "catalog/ru/gost-r-42.4.16-2023.yaml"
+  },
+  {
+    "id": "gost-r-42.4.04-2020",
+    "kind": "ГОСТ Р",
+    "number": "42.4.04-2020",
+    "title": "Гражданская оборона. Средства защиты коллективные. Средства регенерации воздуха. Общие технические требования. Методы испытаний",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "gochs"
+    ],
+    "edition": null,
+    "introduced": "2021-06-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-r-42.4.04-2020.yaml"
+  },
+  {
+    "id": "gost-r-42.4.06-2020",
+    "kind": "ГОСТ Р",
+    "number": "42.4.06-2020",
+    "title": "Гражданская оборона. Средства коллективной защиты. Фильтровентиляционные системы. Общие технические требования. Методы испытаний",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "gochs"
+    ],
+    "edition": null,
+    "introduced": "2021-06-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-r-42.4.06-2020.yaml"
   },
   {
     "id": "sp-64.13330.2017",
@@ -13393,6 +13483,21 @@
     "introduced": "2013-01-01",
     "superseded_by": "sp-31.13330.2021",
     "path": "catalog/ru/sp-31.13330.2012.yaml"
+  },
+  {
+    "id": "gost-r-42.4.03-2015",
+    "kind": "ГОСТ Р",
+    "number": "42.4.03-2015",
+    "title": "Гражданская оборона. Защитные сооружения гражданской обороны. Классификация. Общие технические требования",
+    "jurisdiction": "ru",
+    "status": "заменён",
+    "scope": [
+      "gochs"
+    ],
+    "edition": null,
+    "introduced": "2016-02-01",
+    "superseded_by": "gost-r-42.4.03-2022",
+    "path": "catalog/ru/gost-r-42.4.03-2015.yaml"
   },
   {
     "id": "gost-31937-2011",
