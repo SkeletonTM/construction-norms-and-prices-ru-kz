@@ -2648,7 +2648,7 @@
     "jurisdiction": "kz",
     "status": "действует",
     "scope": [
-      "ss"
+      "special"
     ],
     "edition": null,
     "introduced": null,
@@ -5028,8 +5028,7 @@
     "jurisdiction": "kz",
     "status": "действует",
     "scope": [
-      "konstrukcii",
-      "ss"
+      "konstrukcii"
     ],
     "edition": null,
     "introduced": null,
@@ -9230,7 +9229,8 @@
     "jurisdiction": "kz",
     "status": "действует",
     "scope": [
-      "ss"
+      "vk",
+      "naruzh"
     ],
     "edition": null,
     "introduced": null,

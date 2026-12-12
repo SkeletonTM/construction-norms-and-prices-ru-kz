@@ -127,6 +127,22 @@ class DocsConsistency(unittest.TestCase):
                 duplicated.append(cid)
         self.assertFalse(duplicated, f"повторяются URL источников: {duplicated[:10]}")
 
+    def test_guides_cover_every_scope(self):
+        text = (ROOT / "docs/guides.md").read_text(encoding="utf-8")
+        for code in validate.SCOPES:
+            self.assertIn(f'id="guide-{code}"', text, f"docs/guides.md missing scope guide: {code}")
+
+    def test_guides_list_only_active_cards(self):
+        text = (ROOT / "docs/guides.md").read_text(encoding="utf-8")
+        cards, errors = validate.load_cards()
+        self.assertEqual(errors, [], f"ошибки загрузки карточек: {errors}")
+        leaked = [
+            cid for cid, card in cards.items()
+            if card.get("status") in ("заменён", "отменён", "не_введён", "не_проверено")
+            and f"/{cid}.yaml" in text
+        ]
+        self.assertFalse(leaked, f"docs/guides.md содержит недействующие карточки: {leaked[:10]}")
+
 
 if __name__ == "__main__":
     unittest.main()

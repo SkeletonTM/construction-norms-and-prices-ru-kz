@@ -120,6 +120,7 @@ python3 scripts/check_status.py --id sp-60.13330.2020     # одна карто�
 ```bash
 python3 scripts/validate_prices.py --strict
 python3 scripts/validate_prices.py --links
+python3 scripts/build_guides.py
 python3 scripts/build_price_index.py
 ```
 
@@ -131,5 +132,6 @@ python3 scripts/build_price_index.py
 
 ```bash
 python3 scripts/validate_prices.py --strict   # проверяет, что summary-файл существует
+python3 scripts/build_guides.py
 python3 scripts/build_price_index.py
 ```

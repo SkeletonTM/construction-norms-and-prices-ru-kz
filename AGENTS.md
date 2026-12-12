@@ -5,8 +5,8 @@
 
 ## Источники и статусы
 
-- Статус берётся только из официального реестра: `prg.kz` для РК, `files.stroyinf.ru` и
-  `docs.cntd.ru` для РФ, `new-shop.ksm.kz` для ГОСТ в РК. Читай сырой HTML карточки:
+- Статус берётся только из официального реестра: `prg.kz` для РК, `protect.gost.ru` для РФ,
+  `files.stroyinf.ru` и `docs.cntd.ru` как вторичные зеркала, `new-shop.ksm.kz` для ГОСТ в РК. Читай сырой HTML карточки:
   бейдж статуса и дату введения должны быть видны в ответе сервера.
 - Поисковая выдача, номер в АГСК, наличие стандарта в магазине и «принят в МГС» сами по
   себе статус «действует» не подтверждают. Для КазСтандарт ищи бейдж «Действующий» или
@@ -37,7 +37,7 @@
 3. Запусти полный набор проверок из раздела ниже. Критерий: тесты OK, `--strict` без
    ошибок, `--links` без ошибок (одно предупреждение про `docs.cntd.ru` ожидаемо),
    `git diff --check` пуст.
-4. Выполни `python3 scripts/build_index.py` и убедись, что сгенерированные файлы больше
+4. Выполни `python3 scripts/build_index.py` и `python3 scripts/build_guides.py` и убедись, что сгенерированные файлы больше
    не меняются. Критерий: `git diff --exit-code catalog/README.md catalog/index.json`
    проходит, а счётчик в `catalog/README.md` равен числу карточек.
 5. Открой PR с описанием источника и статусов; критерий готовности - все шаги CI зелёные.
@@ -55,7 +55,8 @@ python3 -m unittest discover -s tests -v
 python3 scripts/validate.py --strict
 python3 scripts/validate.py --links
 python3 scripts/build_index.py
-git diff --exit-code catalog/README.md catalog/index.json
+python3 scripts/build_guides.py
+git diff --exit-code catalog/README.md catalog/index.json docs/guides.md
 git diff --check
 ```
 
@@ -73,7 +74,8 @@ CI на `main` занимает около 8 минут из-за опроса �
 - При разрешении конфликта сверь функциональные правки обеих сторон. Авто-merge может
   оставить одну версию файла и молча потерять изменение в поиске или валидаторе. Проверка:
   тесты + `build_index.py` + пустой `git diff` после пересборки.
-- `catalog/README.md` и `catalog/index.json` пересобирай скриптом, а не правкой вручную.
+- `catalog/README.md`, `catalog/index.json`, `docs/guides.md` и `prices/README.md`/`prices/index.json`
+  пересобирай скриптами (`build_index.py`, `build_guides.py`, `build_price_index.py`), а не правкой вручную.
   После последовательных squash-merge счётчик в README может остаться от последнего PR:
   пересобери его на финальной `main` и сверь с числом карточек, а не с самим diff PR.
 - Для squash-merge проверь дерево: `git diff --stat <branch> origin/main` должен быть пуст,
@@ -108,7 +110,8 @@ CI на `main` занимает около 8 минут из-за опроса �
    все `sources`. Если стоит `superseded_by`, открой карточку-замену и проверяй уже её:
    старую карточку используй как историю, а не как ответ «действует».
 3. Сверься с официальным реестром по месту действия документа:
-   - РФ: `files.stroyinf.ru` (статус в строке результата), `docs.cntd.ru/document/<id>`
+   - РФ: карточка `protect.gost.ru/gost/details/<uuid>` (первична для ГОСТ/СП),
+     `files.stroyinf.ru` (статус в строке результата), `docs.cntd.ru/document/<id>`
      (дата введения, изменения, замена), приказ о введении;
    - РК: `prg.kz/document/?doc_id=<id>` - блок «Статус» и «введен в действие с»; для ГОСТ
      дополнительно карточка `new-shop.ksm.kz/catalog/document/<id>/` с бейджем.

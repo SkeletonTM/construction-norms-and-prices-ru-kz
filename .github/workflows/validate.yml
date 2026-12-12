@@ -32,4 +32,5 @@ jobs:
         run: |
           python3 scripts/build_index.py
           python3 scripts/build_price_index.py
-          git diff --exit-code catalog/README.md catalog/index.json prices/README.md prices/index.json
+          python3 scripts/build_guides.py
+          git diff --exit-code catalog/README.md catalog/index.json docs/guides.md prices/README.md prices/index.json
