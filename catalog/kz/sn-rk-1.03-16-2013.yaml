@@ -2,7 +2,8 @@ id: sn-rk-1.03-16-2013
 summary: docs/summaries/sn-rk-1.03-16-2013.md
 kind: СН РК
 number: 1.03-16-2013
-title: Инструкция по разработке проектов организации и проектов производства работ по капитальному ремонту жилых зданий
+title: Инструкция по разработке проектов организации и проектов производства работ
+  по капитальному ремонту жилых зданий
 jurisdiction: kz
 status: действует
 scope:
@@ -10,10 +11,10 @@ scope:
 - ar
 introduced: '2014-05-01'
 notes: Требования к составу и разработке ПОС и ППР при капитальном ремонте жилых зданий.
-updated: '2026-11-30'
-source_checked: '2026-11-30'
+updated: '2026-12-12'
+source_checked: '2026-12-12'
 sources:
 - url: https://prg.kz/document/?doc_id=39761527
-  kind: статус
+  kind: текст
 - url: https://new-shop.ksm.kz/egfntd/ntdgo/kds
   kind: магазин

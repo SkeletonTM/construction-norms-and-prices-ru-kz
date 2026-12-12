@@ -28,3 +28,5 @@
 ## Реквизиты и ссылки из карточки
 
 - [статус](https://prg.kz/Document/?doc_id=31686097)
+
+- Полный PDF (официальное издание КазСтандарта): https://new-shop.ksm.kz/media/egfntd/ntdgo/SP_RK_1.04-111-2021.pdf

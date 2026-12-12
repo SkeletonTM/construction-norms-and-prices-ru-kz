@@ -126,6 +126,22 @@ def check_card(card, cards):
     elif len(set(card["scope"])) != len(card["scope"]):
         errs.append(f"{rel}: дубликаты в scope")
 
+    # Step 1 (ARAI parity): every working card needs a full-text source or an
+    # explicit paid/unreachable note. Rule is by class (status), not by id.
+    if status in ("действует", "частично_действует"):
+        src_list = card.get("sources") or []
+        has_text = any(isinstance(s, dict) and s.get("kind") == "текст" for s in src_list)
+        notes = (card.get("notes") or "").lower()
+        paid_note = any(
+            phrase in notes
+            for phrase in (
+                "платн", "полный текст — платное", "полный текст - платное",
+                "полный текст недоступен", "текст не извлечён",
+            )
+        )
+        if not has_text and not paid_note:
+            errs.append(f"{rel}: рабочая карточка без источника kind=текст (и без пометки о платном/недоступном тексте в notes)")
+
     sources = card.get("sources")
     if sources is not None:
         if not isinstance(sources, list) or not sources:

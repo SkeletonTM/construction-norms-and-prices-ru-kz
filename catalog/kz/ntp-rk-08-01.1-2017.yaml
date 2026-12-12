@@ -2,20 +2,24 @@ id: ntp-rk-08-01.1-2017
 summary: docs/summaries/ntp-rk-08-01.1-2017.md
 kind: НТП РК
 number: 08-01.1-2017
-title: Проектирование сейсмостойких зданий и сооружений. Общие положения. Сейсмические воздействия
+title: Проектирование сейсмостойких зданий и сооружений. Общие положения. Сейсмические
+  воздействия
 jurisdiction: kz
 status: действует
-scope: [konstrukcii, special]
+scope:
+- konstrukcii
+- special
 supersedes:
 - ntp-rk-08-01.1-2012
 introduced: '2017-12-20'
 enacted_by: приказ КДСиЖКХ МИР РК от 20.12.2017 № 312-НҚ
-notes: "Действующая редакция общих положений НТП по проектированию сейсмостойких зданий и сооружений; заменяет редакцию 2012 года."
-updated: '2026-11-29'
-source_checked: '2026-11-29'
+notes: Действующая редакция общих положений НТП по проектированию сейсмостойких зданий
+  и сооружений; заменяет редакцию 2012 года.
+updated: '2026-12-12'
+source_checked: '2026-12-12'
 sources:
 - url: https://prg.kz/document/?doc_id=37321048
-  kind: статус
+  kind: текст
 - url: https://prg.kz/document/?doc_id=32353209
   kind: приказ
 - url: https://new-shop.ksm.kz/egfntd/ntdgo/kds/

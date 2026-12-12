@@ -9,12 +9,14 @@ scope:
 - teplo
 - konstrukcii
 introduced: '2024-08-01'
-supersedes: [gost-30674-99]
-notes: 'Росстандарт: «Действует», введение 01.08.2024. В Казахстане PRG показывает «Действующий», введение 20.06.2024; разные даты приведены без единого поля introduced.'
-updated: '2026-11-30'
-source_checked: '2026-11-30'
+supersedes:
+- gost-30674-99
+notes: 'Росстандарт: «Действует», введение 01.08.2024. В Казахстане PRG показывает
+  «Действующий», введение 20.06.2024; разные даты приведены без единого поля introduced.'
+updated: '2026-12-12'
+source_checked: '2026-12-12'
 sources:
 - url: https://protect.gost.ru/gost/details/9752bc68-35b0-4050-a283-5fe58e0469d9
   kind: статус
 - url: https://prg.kz/document/?doc_id=35415368
-  kind: статус
+  kind: текст

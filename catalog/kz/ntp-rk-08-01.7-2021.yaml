@@ -5,15 +5,18 @@ number: 08-01.7-2021
 title: Проектирование сейсмостойких зданий. Высотные здания
 jurisdiction: kz
 status: действует
-scope: [konstrukcii, special]
+scope:
+- konstrukcii
+- special
 introduced: '2022-01-01'
 enacted_by: приказ КДСиЖКХ МИИР РК от 15.12.2021 № 201-НҚ
-notes: "Действующее нормативно-техническое пособие по высотным зданиям; PRG указывает введение с 01.01.2022."
-updated: '2026-11-29'
-source_checked: '2026-11-29'
+notes: Действующее нормативно-техническое пособие по высотным зданиям; PRG указывает
+  введение с 01.01.2022.
+updated: '2026-12-12'
+source_checked: '2026-12-12'
 sources:
 - url: https://prg.kz/document/?doc_id=38035605
-  kind: статус
+  kind: текст
 - url: https://prg.kz/document/?doc_id=37382630
   kind: приказ
 - url: https://new-shop.ksm.kz/egfntd/ntdgo/kds/

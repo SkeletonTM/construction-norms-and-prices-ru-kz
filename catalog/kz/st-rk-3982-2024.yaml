@@ -10,9 +10,9 @@ scope:
 introduced: '2025-01-01'
 notes: 'Основные положения планирования эвакуации населения в мирное и военное время:
   подготовка, оповещение, оценка потребности в размещении, анализ и совершенствование.'
-updated: '2026-12-08'
-source_checked: '2026-12-08'
+updated: '2026-12-12'
+source_checked: '2026-12-12'
 sources:
 - url: https://prg.kz/document/?doc_id=37567124
-  kind: статус
+  kind: текст
 summary: docs/summaries/st-rk-3982-2024.md
