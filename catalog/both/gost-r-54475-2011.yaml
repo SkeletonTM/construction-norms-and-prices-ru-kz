@@ -13,8 +13,8 @@ introduced: '2012-05-01'
 notes: В РФ и РК действует с 01.05.2012. Стандарт распространяется на безнапорные
   подземные наружные сети; для внутренней канализации ближе ГОСТ 32414-2013. Применимость
   к конкретным гофрированным трубам Ø110/Ø50 проверять по спецификации. Полный текст
-  — платное издание КазСтандарта, здесь только статус (проверено по шагу 1 ARAI-паритета
-  2026-12-12).
+  — PDF первоисточника (files.stroyinf.ru), найден со страницы индекса Stroyinf и
+  сверен 2026-12-12.
 updated: '2026-12-12'
 sources:
 - url: https://protect.gost.ru/gost/details/a1c13ac5-d59f-4397-b221-634f686375f3
@@ -23,7 +23,9 @@ sources:
   kind: статус
 - url: https://files.stroyinf.ru/Index/51/51332.htm
   kind: статус
+- url: https://files.stroyinf.ru/Data/513/51332.pdf
+  kind: текст
 - url: https://web.archive.org/web/20180328105426id_/https://files.stroyinf.ru/Index/51/51332.htm
   kind: архив
-source_checked: '2026-12-09'
+source_checked: '2026-12-12'
 checked_by: OpenHands automation
