@@ -57,6 +57,29 @@ class StatusChecks(unittest.TestCase):
             check_status.fetch = original
         self.assertEqual(info["status"], "Не действует")
 
+    def test_prg_doc_ids_accepts_case_and_slash_variants(self):
+        card = {"sources": [
+            {"url": "https://prg.kz/Document/?doc_id=35922550"},
+            {"url": "https://prg.kz/document?doc_id=31222933"},
+            {"url": "https://prg.kz/document/?doc_id=35464258"},
+            {"url": "https://example.com/other"},
+        ]}
+        self.assertEqual(check_status.prg_doc_ids(card), [35922550, 31222933, 35464258])
+
+    def test_prg_status_reads_active_with_intro_date(self):
+        page = ("<div>Информация о документе</div>"
+                "<span>Статус:</span><span>Действующий</span>"
+                "<span>введен в действие с 06 ноября 2023</span>"
+                "<span>Дата последнего изменения:</span>")
+        original = check_status.fetch
+        check_status.fetch = lambda url, data=None, timeout=30: page
+        try:
+            info = check_status.prg_status(1)
+        finally:
+            check_status.fetch = original
+        self.assertEqual(info["status"], "Действующий")
+        self.assertEqual(info["since"], "2023-11-06")
+
     def protect_info_for(self, page):
         original = check_status.fetch
         check_status.fetch = lambda url, data=None, timeout=30: page

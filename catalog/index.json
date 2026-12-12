@@ -355,6 +355,36 @@
     "path": "catalog/kz/gost-30011.1-2003.yaml"
   },
   {
+    "id": "gost-19222-84",
+    "kind": "ГОСТ",
+    "number": "19222-84",
+    "title": "Арболит и изделия из него. Общие технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "obshchie"
+    ],
+    "edition": null,
+    "introduced": "1985-01-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-19222-84.yaml"
+  },
+  {
+    "id": "gost-10157-79",
+    "kind": "ГОСТ",
+    "number": "10157-79",
+    "title": "Аргон газообразный и жидкий. Технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "obshchie"
+    ],
+    "edition": null,
+    "introduced": "1980-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-10157-79.yaml"
+  },
+  {
     "id": "gost-31938-2012",
     "kind": "ГОСТ",
     "number": "31938-2012",
@@ -582,6 +612,22 @@
     "path": "catalog/kz/gost-20372-2015.yaml"
   },
   {
+    "id": "gost-28737-90",
+    "kind": "ГОСТ",
+    "number": "28737-90",
+    "title": "Балки фундаментные железобетонные для стен зданий промышленных и сельскохозяйственных предприятий. Технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "osnovaniya",
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "1991-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-28737-90.yaml"
+  },
+  {
     "id": "gost-15860-84",
     "kind": "ГОСТ",
     "number": "15860-84",
@@ -761,6 +807,21 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/gost-9548-74.yaml"
+  },
+  {
+    "id": "gost-6617-76",
+    "kind": "ГОСТ",
+    "number": "6617-76",
+    "title": "Битумы нефтяные строительные. Технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "obshchie"
+    ],
+    "edition": null,
+    "introduced": "1977-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-6617-76.yaml"
   },
   {
     "id": "sn-rk-3.01-05-2013",
@@ -1003,6 +1064,36 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/gost-8816-2014.yaml"
+  },
+  {
+    "id": "gost-32942-2014",
+    "kind": "ГОСТ",
+    "number": "32942-2014",
+    "title": "Брусья железобетонные предварительно напряженные для стрелочных переводов железнодорожного пути. Общие технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "obshchie"
+    ],
+    "edition": null,
+    "introduced": "2016-08-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-32942-2014.yaml"
+  },
+  {
+    "id": "st-rk-1453-2005",
+    "kind": "СТ РК",
+    "number": "1453-2005",
+    "title": "Брусья железобетонные предварительно напряженные для стрелочных переводов. Общие технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "obshchie"
+    ],
+    "edition": null,
+    "introduced": "2007-01-01",
+    "superseded_by": null,
+    "path": "catalog/kz/st-rk-1453-2005.yaml"
   },
   {
     "id": "gost-28450-2014",
@@ -1307,6 +1398,21 @@
     "introduced": "2015-07-01",
     "superseded_by": null,
     "path": "catalog/kz/ntp-rk-01-01-5.1-2013.yaml"
+  },
+  {
+    "id": "gost-31174-2003",
+    "kind": "ГОСТ",
+    "number": "31174-2003",
+    "title": "Ворота металлические. Общие технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "2004-03-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-31174-2003.yaml"
   },
   {
     "id": "gost-31174-2017",
@@ -2549,6 +2655,21 @@
     "path": "catalog/kz/gost-862.2-85.yaml"
   },
   {
+    "id": "gost-862.1-85",
+    "kind": "ГОСТ",
+    "number": "862.1-85",
+    "title": "Изделия паркетные. Паркет штучный. Технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "teplo"
+    ],
+    "edition": null,
+    "introduced": "1986-01-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-862.1-85.yaml"
+  },
+  {
     "id": "gost-2694-78",
     "kind": "ГОСТ",
     "number": "2694-78",
@@ -2607,6 +2728,51 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/gost-5090-2016.yaml"
+  },
+  {
+    "id": "gost-5090-86",
+    "kind": "ГОСТ",
+    "number": "5090-86",
+    "title": "Изделия скобяные запирающие для деревянных окон и дверей. Типы и основные размеры",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "1987-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-5090-86.yaml"
+  },
+  {
+    "id": "gost-31360-2007",
+    "kind": "ГОСТ",
+    "number": "31360-2007",
+    "title": "Изделия стеновые неармированные из ячеистого бетона автоклавного твердения",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "2010-01-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-31360-2007.yaml"
+  },
+  {
+    "id": "gost-32018-2012",
+    "kind": "ГОСТ",
+    "number": "32018-2012",
+    "title": "Изделия строительно-дорожные из природного камня. Технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "obshchie"
+    ],
+    "edition": null,
+    "introduced": "2014-01-21",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-32018-2012.yaml"
   },
   {
     "id": "st-rk-3364-2019",
@@ -2991,6 +3157,21 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/gost-18410-73.yaml"
+  },
+  {
+    "id": "gost-6665-91",
+    "kind": "ГОСТ",
+    "number": "6665-91",
+    "title": "Камни бетонные и железобетонные бортовые. Технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "obshchie"
+    ],
+    "edition": null,
+    "introduced": "1992-01-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-6665-91.yaml"
   },
   {
     "id": "st-rk-945-92",
@@ -3459,6 +3640,36 @@
     "path": "catalog/kz/gost-8020-2016.yaml"
   },
   {
+    "id": "st-rk-937-92",
+    "kind": "СТ РК",
+    "number": "937-92",
+    "title": "Конструкции и изделия бетонные и железобетонные сворные.Общие технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "1993-01-01",
+    "superseded_by": null,
+    "path": "catalog/kz/st-rk-937-92.yaml"
+  },
+  {
+    "id": "gost-27108-86",
+    "kind": "ГОСТ",
+    "number": "27108-86",
+    "title": "Конструкции каркаса железобетонные для многоэтажных зданий с безбалочными перекрытиями. Технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "1987-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-27108-86.yaml"
+  },
+  {
     "id": "sp-rk-4.02-111-2019",
     "kind": "СП РК",
     "number": "4.02-111-2019",
@@ -3472,6 +3683,21 @@
     "introduced": "2019-08-01",
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-4.02-111-2019.yaml"
+  },
+  {
+    "id": "gost-23166-2021",
+    "kind": "ГОСТ",
+    "number": "23166-2021",
+    "title": "Конструкции оконные и балконные светопрозрачные ограждающие. Общие технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "2021-12-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-23166-2021.yaml"
   },
   {
     "id": "st-rk-2598-2015",
@@ -3502,6 +3728,21 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/gost-23118-2019.yaml"
+  },
+  {
+    "id": "gost-23118-2012",
+    "kind": "ГОСТ",
+    "number": "23118-2012",
+    "title": "Конструкции стальные строительные. Общие технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "elektro"
+    ],
+    "edition": null,
+    "introduced": "2014-10-13",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-23118-2012.yaml"
   },
   {
     "id": "st-rk-3445-2019",
@@ -3668,6 +3909,21 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/gost-31559-2012.yaml"
+  },
+  {
+    "id": "gost-7370-2015",
+    "kind": "ГОСТ",
+    "number": "7370-2015",
+    "title": "Крестовины железнодорожные. Технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "2017-03-27",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-7370-2015.yaml"
   },
   {
     "id": "sn-rk-3.02-20-2011-cultural-venues",
@@ -3840,6 +4096,21 @@
     "path": "catalog/kz/gost-7251-2016.yaml"
   },
   {
+    "id": "gost-21631-76",
+    "kind": "ГОСТ",
+    "number": "21631-76",
+    "title": "Листы из алюминия и алюминиевых сплавов. Технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "1977-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-21631-76.yaml"
+  },
+  {
     "id": "st-rk-2616-2015",
     "kind": "СТ РК",
     "number": "2616-2015",
@@ -3958,6 +4229,21 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/gost-3634-2019.yaml"
+  },
+  {
+    "id": "gost-3634-99",
+    "kind": "ГОСТ",
+    "number": "3634-99",
+    "title": "Люки смотровых колодцев и дождеприемники ливнесточных колодцев. Технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "obshchie"
+    ],
+    "edition": null,
+    "introduced": "2002-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-3634-99.yaml"
   },
   {
     "id": "gost-7759-73",
@@ -4126,6 +4412,21 @@
     "path": "catalog/kz/gost-16297-80.yaml"
   },
   {
+    "id": "gost-23499-2009",
+    "kind": "ГОСТ",
+    "number": "23499-2009",
+    "title": "Материалы и изделия звукоизоляционные и звукопоглощающие строительные . Общие технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "2011-04-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-23499-2009.yaml"
+  },
+  {
     "id": "gost-25621-2023",
     "kind": "ГОСТ",
     "number": "25621-2023",
@@ -4139,6 +4440,21 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/gost-25621-2023.yaml"
+  },
+  {
+    "id": "gost-16381-77",
+    "kind": "ГОСТ",
+    "number": "16381-77",
+    "title": "Материалы и изделия строительные теплоизоляционные. Классификация и общие технические требования",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "teplo"
+    ],
+    "edition": null,
+    "introduced": "1977-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-16381-77.yaml"
   },
   {
     "id": "st-rk-3262-2018",
@@ -4172,6 +4488,36 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/st-rk-gost-r-52020-2007.yaml"
+  },
+  {
+    "id": "gost-r-52165-2003",
+    "kind": "ГОСТ Р",
+    "number": "52165-2003",
+    "title": "Материалы лакокрасочные. Лаки. Общие технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "teplo"
+    ],
+    "edition": null,
+    "introduced": "2008-04-07",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-r-52165-2003.yaml"
+  },
+  {
+    "id": "st-rk-gost-r-51691-2003",
+    "kind": "СТ РК",
+    "number": "ГОСТ Р 51691-2003",
+    "title": "Материалы лакокрасочные. Эмали. Общие технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "teplo"
+    ],
+    "edition": null,
+    "introduced": "2004-09-01",
+    "superseded_by": null,
+    "path": "catalog/kz/st-rk-gost-r-51691-2003.yaml"
   },
   {
     "id": "gost-30547-97",
@@ -4807,6 +5153,21 @@
     "path": "catalog/kz/gost-26804-2012.yaml"
   },
   {
+    "id": "gost-25772-83",
+    "kind": "ГОСТ",
+    "number": "25772-83",
+    "title": "Ограждения лестниц, балконов и крыш стальные. Общие технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "1984-01-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-25772-83.yaml"
+  },
+  {
     "id": "gost-32389-2013",
     "kind": "ГОСТ",
     "number": "32389-2013",
@@ -5291,6 +5652,21 @@
     "path": "catalog/kz/gost-25697-2018.yaml"
   },
   {
+    "id": "st-rk-961-93",
+    "kind": "СТ РК",
+    "number": "961-93",
+    "title": "Плиты балконов и лоджий железобетонные. Технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "1994-01-01",
+    "superseded_by": null,
+    "path": "catalog/kz/st-rk-961-93.yaml"
+  },
+  {
     "id": "gost-17608-2017",
     "kind": "ГОСТ",
     "number": "17608-2017",
@@ -5349,6 +5725,36 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/gost-24099-2013.yaml"
+  },
+  {
+    "id": "gost-10632-2007",
+    "kind": "ГОСТ",
+    "number": "10632-2007",
+    "title": "Плиты древесно-стружечные. Технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "obshchie"
+    ],
+    "edition": null,
+    "introduced": "2008-04-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-10632-2007.yaml"
+  },
+  {
+    "id": "gost-4598-86",
+    "kind": "ГОСТ",
+    "number": "4598-86",
+    "title": "Плиты древесноволокнистые. Технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "obshchie"
+    ],
+    "edition": null,
+    "introduced": "1986-01-31",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-4598-86.yaml"
   },
   {
     "id": "gost-21924.0-84",
@@ -5735,6 +6141,21 @@
     "path": "catalog/kz/gost-965-89.yaml"
   },
   {
+    "id": "gost-1581-96",
+    "kind": "ГОСТ",
+    "number": "1581-96",
+    "title": "Портландцементы тампонажные. Технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "obshchie"
+    ],
+    "edition": null,
+    "introduced": "1998-10-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-1581-96.yaml"
+  },
+  {
     "id": "ndcs-rk-8.01-08-2022",
     "kind": "НДЦС РК",
     "number": "8.01-08-2022",
@@ -6076,6 +6497,21 @@
     "path": "catalog/kz/gost-18297-96.yaml"
   },
   {
+    "id": "gost-r-52084-2003",
+    "kind": "ГОСТ Р",
+    "number": "52084-2003",
+    "title": "Приборы электрические бытовые. Общие технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "elektro"
+    ],
+    "edition": null,
+    "introduced": "2008-04-07",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-r-52084-2003.yaml"
+  },
+  {
     "id": "sp-rk-1.02-111-2017",
     "kind": "СП РК",
     "number": "1.02-111-2017",
@@ -6303,6 +6739,22 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/gost-9389-75.yaml"
+  },
+  {
+    "id": "sp-rk-1.02-110-2013",
+    "kind": "СП РК",
+    "number": "1.02-110-2013",
+    "title": "Продолжительность проектирования",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "organizaciya",
+      "ar"
+    ],
+    "edition": null,
+    "introduced": "2015-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/sp-rk-1.02-110-2013.yaml"
   },
   {
     "id": "sn-rk-1.03-01-2023",
@@ -6749,7 +7201,7 @@
       "vk"
     ],
     "edition": null,
-    "introduced": "2014-05-01",
+    "introduced": "2013-12-27",
     "superseded_by": null,
     "path": "catalog/kz/ntp-rk-4.01-02-2013.yaml"
   },
@@ -7258,6 +7710,21 @@
     "path": "catalog/kz/rds-rk-4.01-01-2014.yaml"
   },
   {
+    "id": "gost-18188-72",
+    "kind": "ГОСТ",
+    "number": "18188-72",
+    "title": "Растворители марок 645, 646, 647, 648 для лакокрасочных материалов. Технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "teplo"
+    ],
+    "edition": null,
+    "introduced": "1974-01-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-18188-72.yaml"
+  },
+  {
     "id": "gost-7827-74",
     "kind": "ГОСТ",
     "number": "7827-74",
@@ -7365,6 +7832,21 @@
     "path": "catalog/kz/gost-30516-97.yaml"
   },
   {
+    "id": "st-rk-gost-r-51685-2005",
+    "kind": "СТ РК",
+    "number": "ГОСТ Р 51685-2005",
+    "title": "Рельсы железнодорожные.Общие технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "obshchie"
+    ],
+    "edition": null,
+    "introduced": "2007-01-01",
+    "superseded_by": null,
+    "path": "catalog/kz/st-rk-gost-r-51685-2005.yaml"
+  },
+  {
     "id": "gost-18980-2015",
     "kind": "ГОСТ",
     "number": "18980-2015",
@@ -7378,6 +7860,21 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/gost-18980-2015.yaml"
+  },
+  {
+    "id": "gost-89-73",
+    "kind": "ГОСТ",
+    "number": "89-73",
+    "title": "Роли свинцовые. Технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "obshchie"
+    ],
+    "edition": null,
+    "introduced": "1974-01-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-89-73.yaml"
   },
   {
     "id": "gost-10923-93",
@@ -7440,6 +7937,21 @@
     "introduced": "2022-01-24",
     "superseded_by": null,
     "path": "catalog/kz/prikaz-mz-rk-dsm-2-2022.yaml"
+  },
+  {
+    "id": "gost-19804-2012",
+    "kind": "ГОСТ",
+    "number": "19804-2012",
+    "title": "Сваи железобетонные заводского изготовления. Общие технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "2013-10-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-19804-2012.yaml"
   },
   {
     "id": "gost-19804-2021",
@@ -7693,7 +8205,7 @@
       "avtomatika"
     ],
     "edition": "с поправкой: приложение Б.5, факсограмма от 12.10.2016 № 38-5-843",
-    "introduced": "2015-07-01",
+    "introduced": "2014-12-29",
     "superseded_by": null,
     "path": "catalog/kz/sp-rk-4.02-103-2012.yaml"
   },
@@ -7927,6 +8439,22 @@
     "path": "catalog/kz/gost-34669-2020.yaml"
   },
   {
+    "id": "gost-31357-2007",
+    "kind": "ГОСТ",
+    "number": "31357-2007",
+    "title": "Смеси сухие строительные на цементном вяжущем. Общие технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "teplo",
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "2007-11-21",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-31357-2007.yaml"
+  },
+  {
     "id": "st-rk-2373-2019",
     "kind": "СТ РК",
     "number": "2373-2019",
@@ -8096,6 +8624,22 @@
     "path": "catalog/kz/st-rk-615-2-2011.yaml"
   },
   {
+    "id": "st-rk-615-2001",
+    "kind": "СТ РК",
+    "number": "615-2001",
+    "title": "Составы огнезащитные по древесине и металлу для окраски и нанесения покрытий.Технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "teplo",
+      "pozh"
+    ],
+    "edition": null,
+    "introduced": "2001-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/st-rk-615-2001.yaml"
+  },
+  {
     "id": "gost-34347-2017",
     "kind": "ГОСТ",
     "number": "34347-2017",
@@ -8154,6 +8698,36 @@
     "introduced": "2009-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-1696-2007.yaml"
+  },
+  {
+    "id": "gost-r-53295-2009",
+    "kind": "ГОСТ Р",
+    "number": "53295-2009",
+    "title": "Средства огнезащиты для стальных конструкций. Общие требования. Метод определения огнезащитной эффективности",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "teplo"
+    ],
+    "edition": null,
+    "introduced": "2009-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-r-53295-2009.yaml"
+  },
+  {
+    "id": "gost-5949-75",
+    "kind": "ГОСТ",
+    "number": "5949-75",
+    "title": "Сталь сортовая и калиброванная коррозионно-стойкая, жаростойкая и жаропрочная. Технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "obshchie"
+    ],
+    "edition": null,
+    "introduced": "1977-01-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-5949-75.yaml"
   },
   {
     "id": "gost-7350-77",
@@ -8353,6 +8927,22 @@
     "path": "catalog/kz/sp-rk-3.03-105-2014.yaml"
   },
   {
+    "id": "sn-rk-1.03-00-2022",
+    "kind": "СН РК",
+    "number": "1.03-00-2022",
+    "title": "Строительное производство. Организация строительства предприятий, зданий и сооружений",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "organizaciya",
+      "obshchie"
+    ],
+    "edition": "с изменениями и дополнениями по состоянию на 10.04.2024",
+    "introduced": "2022-06-21",
+    "superseded_by": null,
+    "path": "catalog/kz/sn-rk-1.03-00-2022.yaml"
+  },
+  {
     "id": "sp-rk-2.03-30-2017",
     "kind": "СП РК",
     "number": "2.03-30-2017",
@@ -8472,7 +9062,7 @@
       "ov"
     ],
     "edition": null,
-    "introduced": "2023-03-01",
+    "introduced": "2023-01-01",
     "superseded_by": null,
     "path": "catalog/kz/sn-rk-2.04-07-2022.yaml"
   },
@@ -8583,6 +9173,21 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/gost-9871-75.yaml"
+  },
+  {
+    "id": "gost-30815-2002",
+    "kind": "ГОСТ",
+    "number": "30815-2002",
+    "title": "Терморегуляторы автоматические отопительных приборов систем водяного отопления зданий. Общие технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": "2002-04-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-30815-2002.yaml"
   },
   {
     "id": "gost-53961-2010",
@@ -8917,6 +9522,21 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/gost-30564-98.yaml"
+  },
+  {
+    "id": "gost-9941-81",
+    "kind": "ГОСТ",
+    "number": "9941-81",
+    "title": "Трубы бесшовные холодно- и теплодеформированные из коррозионно-стойкой стали. Технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "obshchie"
+    ],
+    "edition": null,
+    "introduced": "1983-01-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-9941-81.yaml"
   },
   {
     "id": "gost-20054-2016",
@@ -9737,6 +10357,21 @@
     "path": "catalog/kz/gost-11052-74.yaml"
   },
   {
+    "id": "gost-969-91",
+    "kind": "ГОСТ",
+    "number": "969-91",
+    "title": "Цементы глиноземистые и высокоглиноземистые. Технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "obshchie"
+    ],
+    "edition": null,
+    "introduced": "1992-01-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-969-91.yaml"
+  },
+  {
     "id": "st-rk-3716-2021",
     "kind": "СТ РК",
     "number": "3716-2021",
@@ -9870,6 +10505,21 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/gost-7293-85.yaml"
+  },
+  {
+    "id": "gost-11070-74",
+    "kind": "ГОСТ",
+    "number": "11070-74",
+    "title": "Чушки первичного алюминия. Технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "obshchie"
+    ],
+    "edition": null,
+    "introduced": "1975-01-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-11070-74.yaml"
   },
   {
     "id": "gost-21797-2014",
@@ -10007,6 +10657,21 @@
     "path": "catalog/kz/gost-30454-97.yaml"
   },
   {
+    "id": "gost-78-2004",
+    "kind": "ГОСТ",
+    "number": "78-2004",
+    "title": "Шпалы деревянные для железных дорог широкой колеи. Технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "obshchie"
+    ],
+    "edition": null,
+    "introduced": "2006-07-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-78-2004.yaml"
+  },
+  {
     "id": "gost-33320-2015",
     "kind": "ГОСТ",
     "number": "33320-2015",
@@ -10050,6 +10715,21 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/gost-10277-90.yaml"
+  },
+  {
+    "id": "gost-809-2014",
+    "kind": "ГОСТ",
+    "number": "809-2014",
+    "title": "Шурупы путевые. Общие технические условия",
+    "jurisdiction": "kz",
+    "status": "действует",
+    "scope": [
+      "obshchie"
+    ],
+    "edition": null,
+    "introduced": "2016-01-01",
+    "superseded_by": null,
+    "path": "catalog/kz/gost-809-2014.yaml"
   },
   {
     "id": "gost-1147-80",
@@ -10512,6 +11192,21 @@
     "path": "catalog/kz/ntp-rk-01-01-3.1-4.1-2012.yaml"
   },
   {
+    "id": "gost-9480-2012",
+    "kind": "ГОСТ",
+    "number": "9480-2012",
+    "title": "Плиты облицовочные из природного камня. Технические условия",
+    "jurisdiction": "kz",
+    "status": "отменён",
+    "scope": [
+      "teplo"
+    ],
+    "edition": null,
+    "introduced": null,
+    "superseded_by": null,
+    "path": "catalog/kz/gost-9480-2012.yaml"
+  },
+  {
     "id": "sn-rk-5.03-02-2019",
     "kind": "СН РК",
     "number": "5.03-02-2019",
@@ -10557,6 +11252,21 @@
     "path": "catalog/kz/gost-30493-2025.yaml"
   },
   {
+    "id": "gost-901-2017",
+    "kind": "ГОСТ",
+    "number": "901-2017",
+    "title": "Лаки бакелитовые. Технические условия",
+    "jurisdiction": "kz",
+    "status": "не_введён",
+    "scope": [
+      "teplo"
+    ],
+    "edition": null,
+    "introduced": null,
+    "superseded_by": null,
+    "path": "catalog/kz/gost-901-2017.yaml"
+  },
+  {
     "id": "gost-25809-2019",
     "kind": "ГОСТ",
     "number": "25809-2019",
@@ -10572,365 +11282,64 @@
     "path": "catalog/kz/gost-25809-2019.yaml"
   },
   {
-    "id": "gost-19222-84",
+    "id": "gost-34278-2024",
     "kind": "ГОСТ",
-    "number": "19222-84",
-    "title": "Арболит и изделия из него. Общие технические условия",
+    "number": "34278-2024",
+    "title": "Соединения арматуры механические для железобетонных конструкций. Технические условия",
     "jurisdiction": "kz",
-    "status": "не_проверено",
+    "status": "не_введён",
+    "scope": [
+      "konstrukcii"
+    ],
+    "edition": null,
+    "introduced": null,
+    "superseded_by": null,
+    "path": "catalog/kz/gost-34278-2024.yaml"
+  },
+  {
+    "id": "gost-33228-2015",
+    "kind": "ГОСТ",
+    "number": "33228-2015",
+    "title": "Трубы стальные сварные общего назначения. Технические условия",
+    "jurisdiction": "kz",
+    "status": "не_введён",
     "scope": [
       "obshchie"
     ],
     "edition": null,
     "introduced": null,
     "superseded_by": null,
-    "path": "catalog/kz/gost-19222-84.yaml"
+    "path": "catalog/kz/gost-33228-2015.yaml"
   },
   {
-    "id": "gost-10157-79",
+    "id": "gost-618-2014",
     "kind": "ГОСТ",
-    "number": "10157-79",
-    "title": "Аргон газообразный и жидкий. Технические условия",
+    "number": "618-2014",
+    "title": "Фольга алюминиевая для технических целей. Технические условия",
     "jurisdiction": "kz",
-    "status": "не_проверено",
+    "status": "не_введён",
     "scope": [
       "obshchie"
     ],
     "edition": null,
     "introduced": null,
     "superseded_by": null,
-    "path": "catalog/kz/gost-10157-79.yaml"
+    "path": "catalog/kz/gost-618-2014.yaml"
   },
   {
-    "id": "gost-28737-90",
+    "id": "gost-32397-2013",
     "kind": "ГОСТ",
-    "number": "28737-90",
-    "title": "Балки фундаментные железобетонные для стен зданий промышленных и сельскохозяйственных предприятий. Технические условия",
+    "number": "32397-2013",
+    "title": "Щитки распределительные для производственных и общественных зданий. Общие технические условия",
     "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "osnovaniya",
-      "konstrukcii"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-28737-90.yaml"
-  },
-  {
-    "id": "gost-6617-76",
-    "kind": "ГОСТ",
-    "number": "6617-76",
-    "title": "Битумы нефтяные строительные. Технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
+    "status": "не_введён",
     "scope": [
       "obshchie"
     ],
     "edition": null,
     "introduced": null,
     "superseded_by": null,
-    "path": "catalog/kz/gost-6617-76.yaml"
-  },
-  {
-    "id": "gost-32942-2014",
-    "kind": "ГОСТ",
-    "number": "32942-2014",
-    "title": "Брусья железобетонные предварительно напряженные для стрелочных переводов железнодорожного пути. Общие технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "obshchie"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-32942-2014.yaml"
-  },
-  {
-    "id": "st-rk-1453-2005",
-    "kind": "СТ РК",
-    "number": "1453-2005",
-    "title": "Брусья железобетонные предварительно напряженные для стрелочных переводов. Общие технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "obshchie"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/st-rk-1453-2005.yaml"
-  },
-  {
-    "id": "gost-31174-2003",
-    "kind": "ГОСТ",
-    "number": "31174-2003",
-    "title": "Ворота металлические. Общие технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "konstrukcii"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-31174-2003.yaml"
-  },
-  {
-    "id": "gost-862.1-85",
-    "kind": "ГОСТ",
-    "number": "862.1-85",
-    "title": "Изделия паркетные. Паркет штучный. Технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "teplo"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-862.1-85.yaml"
-  },
-  {
-    "id": "gost-5090-86",
-    "kind": "ГОСТ",
-    "number": "5090-86",
-    "title": "Изделия скобяные запирающие для деревянных окон и дверей. Типы и основные размеры",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "konstrukcii"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-5090-86.yaml"
-  },
-  {
-    "id": "gost-31360-2007",
-    "kind": "ГОСТ",
-    "number": "31360-2007",
-    "title": "Изделия стеновые неармированные из ячеистого бетона автоклавного твердения",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "konstrukcii"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-31360-2007.yaml"
-  },
-  {
-    "id": "gost-32018-2012",
-    "kind": "ГОСТ",
-    "number": "32018-2012",
-    "title": "Изделия строительно-дорожные из природного камня. Технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "obshchie"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-32018-2012.yaml"
-  },
-  {
-    "id": "gost-6665-91",
-    "kind": "ГОСТ",
-    "number": "6665-91",
-    "title": "Камни бетонные и железобетонные бортовые. Технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "obshchie"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-6665-91.yaml"
-  },
-  {
-    "id": "st-rk-937-92",
-    "kind": "СТ РК",
-    "number": "937-92",
-    "title": "Конструкции и изделия бетонные и железобетонные сворные.Общие технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "konstrukcii"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/st-rk-937-92.yaml"
-  },
-  {
-    "id": "gost-27108-86",
-    "kind": "ГОСТ",
-    "number": "27108-86",
-    "title": "Конструкции каркаса железобетонные для многоэтажных зданий с безбалочными перекрытиями. Технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "konstrukcii"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-27108-86.yaml"
-  },
-  {
-    "id": "gost-23166-2021",
-    "kind": "ГОСТ",
-    "number": "23166-2021",
-    "title": "Конструкции оконные и балконные светопрозрачные ограждающие. Общие технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "konstrukcii"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-23166-2021.yaml"
-  },
-  {
-    "id": "gost-23118-2012",
-    "kind": "ГОСТ",
-    "number": "23118-2012",
-    "title": "Конструкции стальные строительные. Общие технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "elektro"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-23118-2012.yaml"
-  },
-  {
-    "id": "gost-7370-2015",
-    "kind": "ГОСТ",
-    "number": "7370-2015",
-    "title": "Крестовины железнодорожные. Технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "konstrukcii"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-7370-2015.yaml"
-  },
-  {
-    "id": "gost-901-2017",
-    "kind": "ГОСТ",
-    "number": "901-2017",
-    "title": "Лаки бакелитовые. Технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "teplo"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-901-2017.yaml"
-  },
-  {
-    "id": "gost-21631-76",
-    "kind": "ГОСТ",
-    "number": "21631-76",
-    "title": "Листы из алюминия и алюминиевых сплавов. Технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "konstrukcii"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-21631-76.yaml"
-  },
-  {
-    "id": "gost-3634-99",
-    "kind": "ГОСТ",
-    "number": "3634-99",
-    "title": "Люки смотровых колодцев и дождеприемники ливнесточных колодцев. Технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "obshchie"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-3634-99.yaml"
-  },
-  {
-    "id": "gost-23499-2009",
-    "kind": "ГОСТ",
-    "number": "23499-2009",
-    "title": "Материалы и изделия звукоизоляционные и звукопоглощающие строительные . Общие технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "konstrukcii"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-23499-2009.yaml"
-  },
-  {
-    "id": "gost-16381-77",
-    "kind": "ГОСТ",
-    "number": "16381-77",
-    "title": "Материалы и изделия строительные теплоизоляционные. Классификация и общие технические требования",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "teplo"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-16381-77.yaml"
-  },
-  {
-    "id": "gost-r-52165-2003",
-    "kind": "ГОСТ Р",
-    "number": "52165-2003",
-    "title": "Материалы лакокрасочные. Лаки. Общие технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "teplo"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-r-52165-2003.yaml"
-  },
-  {
-    "id": "st-rk-gost-r-51691-2003",
-    "kind": "СТ РК",
-    "number": "ГОСТ Р 51691-2003",
-    "title": "Материалы лакокрасочные. Эмали. Общие технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "teplo"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/st-rk-gost-r-51691-2003.yaml"
+    "path": "catalog/kz/gost-32397-2013.yaml"
   },
   {
     "id": "gost-19903-2015",
@@ -10948,81 +11357,6 @@
     "path": "catalog/kz/gost-19903-2015.yaml"
   },
   {
-    "id": "gost-25772-83",
-    "kind": "ГОСТ",
-    "number": "25772-83",
-    "title": "Ограждения лестниц, балконов и крыш стальные. Общие технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "konstrukcii"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-25772-83.yaml"
-  },
-  {
-    "id": "st-rk-961-93",
-    "kind": "СТ РК",
-    "number": "961-93",
-    "title": "Плиты балконов и лоджий железобетонные. Технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "konstrukcii"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/st-rk-961-93.yaml"
-  },
-  {
-    "id": "gost-10632-2007",
-    "kind": "ГОСТ",
-    "number": "10632-2007",
-    "title": "Плиты древесно-стружечные. Технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "obshchie"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-10632-2007.yaml"
-  },
-  {
-    "id": "gost-4598-86",
-    "kind": "ГОСТ",
-    "number": "4598-86",
-    "title": "Плиты древесноволокнистые. Технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "obshchie"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-4598-86.yaml"
-  },
-  {
-    "id": "gost-9480-2012",
-    "kind": "ГОСТ",
-    "number": "9480-2012",
-    "title": "Плиты облицовочные из природного камня. Технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "teplo"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-9480-2012.yaml"
-  },
-  {
     "id": "gost-r-70407-2022",
     "kind": "ГОСТ Р",
     "number": "70407-2022",
@@ -11038,250 +11372,6 @@
     "path": "catalog/kz/gost-r-70407-2022.yaml"
   },
   {
-    "id": "gost-1581-96",
-    "kind": "ГОСТ",
-    "number": "1581-96",
-    "title": "Портландцементы тампонажные. Технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "obshchie"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-1581-96.yaml"
-  },
-  {
-    "id": "gost-r-52084-2003",
-    "kind": "ГОСТ Р",
-    "number": "52084-2003",
-    "title": "Приборы электрические бытовые. Общие технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "elektro"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-r-52084-2003.yaml"
-  },
-  {
-    "id": "sp-rk-1.02-110-2013",
-    "kind": "СП РК",
-    "number": "1.02-110-2013",
-    "title": "Продолжительность проектирования",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "organizaciya",
-      "ar"
-    ],
-    "edition": null,
-    "introduced": "2015-07-01",
-    "superseded_by": null,
-    "path": "catalog/kz/sp-rk-1.02-110-2013.yaml"
-  },
-  {
-    "id": "gost-18188-72",
-    "kind": "ГОСТ",
-    "number": "18188-72",
-    "title": "Растворители марок 645, 646, 647, 648 для лакокрасочных материалов. Технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "teplo"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-18188-72.yaml"
-  },
-  {
-    "id": "st-rk-gost-r-51685-2005",
-    "kind": "СТ РК",
-    "number": "ГОСТ Р 51685-2005",
-    "title": "Рельсы железнодорожные.Общие технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "obshchie"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/st-rk-gost-r-51685-2005.yaml"
-  },
-  {
-    "id": "gost-89-73",
-    "kind": "ГОСТ",
-    "number": "89-73",
-    "title": "Роли свинцовые. Технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "obshchie"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-89-73.yaml"
-  },
-  {
-    "id": "gost-19804-2012",
-    "kind": "ГОСТ",
-    "number": "19804-2012",
-    "title": "Сваи железобетонные заводского изготовления. Общие технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "konstrukcii"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-19804-2012.yaml"
-  },
-  {
-    "id": "gost-31357-2007",
-    "kind": "ГОСТ",
-    "number": "31357-2007",
-    "title": "Смеси сухие строительные на цементном вяжущем. Общие технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "teplo",
-      "konstrukcii"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-31357-2007.yaml"
-  },
-  {
-    "id": "gost-34278-2024",
-    "kind": "ГОСТ",
-    "number": "34278-2024",
-    "title": "Соединения арматуры механические для железобетонных конструкций. Технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "konstrukcii"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-34278-2024.yaml"
-  },
-  {
-    "id": "st-rk-615-2001",
-    "kind": "СТ РК",
-    "number": "615-2001",
-    "title": "Составы огнезащитные по древесине и металлу для окраски и нанесения покрытий.Технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "teplo",
-      "pozh"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/st-rk-615-2001.yaml"
-  },
-  {
-    "id": "gost-r-53295-2009",
-    "kind": "ГОСТ Р",
-    "number": "53295-2009",
-    "title": "Средства огнезащиты для стальных конструкций. Общие требования. Метод определения огнезащитной эффективности",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "teplo"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-r-53295-2009.yaml"
-  },
-  {
-    "id": "gost-5949-75",
-    "kind": "ГОСТ",
-    "number": "5949-75",
-    "title": "Сталь сортовая и калиброванная коррозионно-стойкая, жаростойкая и жаропрочная. Технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "obshchie"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-5949-75.yaml"
-  },
-  {
-    "id": "sn-rk-1.03-00-2022",
-    "kind": "СН РК",
-    "number": "1.03-00-2022",
-    "title": "Строительное производство. Организация строительства предприятий, зданий и сооружений",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "organizaciya",
-      "obshchie"
-    ],
-    "edition": "с изменениями и дополнениями по состоянию на 10.04.2024",
-    "introduced": "2022-06-21",
-    "superseded_by": null,
-    "path": "catalog/kz/sn-rk-1.03-00-2022.yaml"
-  },
-  {
-    "id": "gost-30815-2002",
-    "kind": "ГОСТ",
-    "number": "30815-2002",
-    "title": "Терморегуляторы автоматические отопительных приборов систем водяного отопления зданий. Общие технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "konstrukcii"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-30815-2002.yaml"
-  },
-  {
-    "id": "gost-9941-81",
-    "kind": "ГОСТ",
-    "number": "9941-81",
-    "title": "Трубы бесшовные холодно- и теплодеформированные из коррозионно-стойкой стали. Технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "obshchie"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-9941-81.yaml"
-  },
-  {
-    "id": "gost-33228-2015",
-    "kind": "ГОСТ",
-    "number": "33228-2015",
-    "title": "Трубы стальные сварные общего назначения. Технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "obshchie"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-33228-2015.yaml"
-  },
-  {
     "id": "gost-r-56177-2014",
     "kind": "ГОСТ Р",
     "number": "56177-2014",
@@ -11295,96 +11385,6 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/kz/gost-r-56177-2014.yaml"
-  },
-  {
-    "id": "gost-618-2014",
-    "kind": "ГОСТ",
-    "number": "618-2014",
-    "title": "Фольга алюминиевая для технических целей. Технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "obshchie"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-618-2014.yaml"
-  },
-  {
-    "id": "gost-969-91",
-    "kind": "ГОСТ",
-    "number": "969-91",
-    "title": "Цементы глиноземистые и высокоглиноземистые. Технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "obshchie"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-969-91.yaml"
-  },
-  {
-    "id": "gost-11070-74",
-    "kind": "ГОСТ",
-    "number": "11070-74",
-    "title": "Чушки первичного алюминия. Технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "obshchie"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-11070-74.yaml"
-  },
-  {
-    "id": "gost-78-2004",
-    "kind": "ГОСТ",
-    "number": "78-2004",
-    "title": "Шпалы деревянные для железных дорог широкой колеи. Технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "obshchie"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-78-2004.yaml"
-  },
-  {
-    "id": "gost-809-2014",
-    "kind": "ГОСТ",
-    "number": "809-2014",
-    "title": "Шурупы путевые. Общие технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "obshchie"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-809-2014.yaml"
-  },
-  {
-    "id": "gost-32397-2013",
-    "kind": "ГОСТ",
-    "number": "32397-2013",
-    "title": "Щитки распределительные для производственных и общественных зданий. Общие технические условия",
-    "jurisdiction": "kz",
-    "status": "не_проверено",
-    "scope": [
-      "obshchie"
-    ],
-    "edition": null,
-    "introduced": null,
-    "superseded_by": null,
-    "path": "catalog/kz/gost-32397-2013.yaml"
   },
   {
     "id": "gost-r-70384-2022",

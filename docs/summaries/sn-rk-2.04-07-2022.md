@@ -31,3 +31,7 @@
 
 - [статус](https://prg.kz/Document/?doc_id=31741316)
 - [приказ](https://prg.kz/document/?doc_id=37807474)
+
+## Сверка статуса
+
+- Сверено по PRG 2026-12-12 (см. notes в карточке).

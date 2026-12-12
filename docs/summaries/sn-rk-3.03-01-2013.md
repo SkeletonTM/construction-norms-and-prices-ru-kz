@@ -52,3 +52,7 @@
 - [статус](https://prg.kz/Document/?doc_id=36922044)
 - [статус](https://prg.kz/Document/?doc_id=34507513)
 - [статус](https://prg.kz/document/?doc_id=36740188)
+
+## Сверка статуса
+
+- Сверено по PRG 2026-12-12 (см. notes в карточке).

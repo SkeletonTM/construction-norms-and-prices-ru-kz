@@ -97,3 +97,7 @@
 - [статус](https://prg.kz/Document/?doc_id=38054482)
 - [текст](https://new-shop.ksm.kz/media/egfntd/ntdgo/SP_RK_4.02-103-2012.pdf)
 - [приказ](https://prg.kz/document/?doc_id=31682327)
+
+## Сверка статуса
+
+- Сверено по PRG 2026-12-12 (см. notes в карточке).

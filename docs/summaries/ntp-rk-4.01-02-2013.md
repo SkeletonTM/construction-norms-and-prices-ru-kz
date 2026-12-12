@@ -74,3 +74,7 @@
 
 - [статус](https://prg.kz/Document/?doc_id=34799909)
 - [приказ](https://prg.kz/document/?doc_id=31545404)
+
+## Сверка статуса
+
+- Сверено по PRG 2026-12-12 (см. notes в карточке).

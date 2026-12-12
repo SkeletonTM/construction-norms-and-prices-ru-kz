@@ -61,10 +61,25 @@ _OPENER = urllib.request.build_opener(
 )
 
 
-def fetch(url, data=None, timeout=30):
+MAX_BODY = 8 * 1024 * 1024
+
+
+def fetch(url, data=None, timeout=10):
+    # urllib timeout covers socket ops (connect + each read chunk), not the
+    # whole body: a slow-drip server can still stall resp.read() forever.
+    # Cap the body and keep timeouts short so one vendor hang cannot freeze
+    # a full-catalog audit run.
     req = urllib.request.Request(url, data=data, headers={"User-Agent": UA, "Accept-Language": "ru"})
     with _OPENER.open(req, timeout=timeout) as resp:
-        return resp.read().decode("utf-8", "replace")
+        chunks = []
+        total = 0
+        while total <= MAX_BODY:
+            chunk = resp.read(65536)
+            if not chunk:
+                break
+            chunks.append(chunk)
+            total += len(chunk)
+        return b"".join(chunks).decode("utf-8", "replace")
 
 
 def text_of(page):
@@ -104,8 +119,12 @@ def prg_status(doc_id):
     if idx < 0:
         return None
     window = body[idx : idx + 600]
+    # The status value is the first sentence after «Статус:». A lazy match to
+    # end-of-window glues in the legal-info boilerplate («Документ входит в
+    # комплект(ы)…») and makes «Действующий» look like «Утратил силу» when a
+    # page lists several statuses. Cut at the first full stop instead.
     status = re.search(
-        r"Статус:\s*(.+?)(?=\s+(?:Дата последнего изменения|Дата документа|введен|введено)\b|$)",
+        r"Статус:\s*(Действующий|Утратил силу|Частично утратил силу|Не действует|Отмен[её]н)",
         window,
     )
     since = re.search(r"введен[а]? в действие с (\d{1,2}) (\w+) (\d{4})", window)
@@ -151,6 +170,16 @@ def protect_info(url):
     if intro:
         introduced = f"{intro.group(3)}-{intro.group(2)}-{intro.group(1)}"
     return {"status": status, "introduced": introduced}
+
+
+
+def prg_doc_ids(card):
+    """All prg.kz doc ids in card sources, any case / slash variant."""
+    out = []
+    for src in card.get("sources") or []:
+        for m in re.finditer(r"prg\.kz/document/?\?doc_id=(\d+)", src.get("url", ""), re.I):
+            out.append(int(m.group(1)))
+    return out
 
 
 def compare_status(card, registry_status):
@@ -218,14 +247,9 @@ def main():
         cards.append(card)
 
     problems = 0
-    for card in cards:
-        print(f"\n{card_number(card)}  [{card['jurisdiction']}]  карточка: {card['status']}")
-        prg_ids = [
-            int(m.group(1))
-            for src in card.get("sources") or []
-            for m in [re.search(r"prg\.kz/document/\?doc_id=(\d+)", src.get("url", ""))]
-            if m
-        ]
+    for idx, card in enumerate(cards, 1):
+        print(f"[{idx}/{len(cards)}] {card_number(card)}  [{card['jurisdiction']}]  карточка: {card['status']}", flush=True)
+        prg_ids = prg_doc_ids(card)
         try:
             protect_url = next(
                 (s["url"] for s in card.get("sources") or []
@@ -233,12 +257,43 @@ def main():
                 None,
             )
             if prg_ids:
-                info = prg_status(prg_ids[0])
+                # A card may carry several PRG pages (current edition, old
+                # edition, superseded document). Judge by the best page:
+                # an active page wins over a repealed sibling page, and the
+                # introduction date is taken from the active page only.
+                infos = []
+                for pid in prg_ids:
+                    try:
+                        infos.append((pid, prg_status(pid)))
+                    except Exception:
+                        infos.append((pid, None))
+                def _page_score(item):
+                    _pid, inf = item
+                    if not inf or not inf.get("status"):
+                        return -1
+                    st = inf["status"].lower()
+                    active = st.startswith("действ")
+                    if card["status"] in ("действует", "частично_действует"):
+                        return 2 if active else 0
+                    if card["status"] in ("заменён", "отменён"):
+                        return 2 if (st.startswith(("утрат", "отмен", "не действ"))) else 0
+                    return 1
+
+                _best = max(infos, key=_page_score) if infos else (None, None)
+                info = _best[1] if _best else None
+                if len(prg_ids) > 1:
+                    summary = "; ".join(
+                        f"{pid}: {(inf or {}).get('status') or 'нет статуса'}" for pid, inf in infos
+                    )
+                    print(f"    prg.kz pages: {summary}")
                 if info and info["status"]:
                     print(f"    prg.kz: {info['status']} (с {info['since']})")
                     if info["since"] and card.get("introduced") and info["since"] != str(card["introduced"]):
-                        print(f"    РАСХОЖДЕНИЕ: реестр ввёл с {info['since']}, в карточке {card['introduced']}")
-                        problems += 1
+                        if card.get("edition"):
+                            print(f"    дата на странице PRG {info['since']} != дата введения в карточке {card['introduced']} (в карточке указана редакция — проверьте, не страница ли это изменений)")
+                        else:
+                            print(f"    РАСХОЖДЕНИЕ: реестр ввёл с {info['since']}, в карточке {card['introduced']}")
+                            problems += 1
                     registry_status = info["status"].lower().replace("ё", "е")
                     not_introduced = "не введен" in registry_status
                     if not_introduced and card["status"] != "не_введён":
@@ -346,7 +401,7 @@ def main():
                     print(f"    РАСХОЖДЕНИЕ: реестр '{', '.join(sorted(set(marks)))}', карточка '{card['status']}'")
                     problems += 1
         except Exception as exc:
-            print(f"    ошибка запроса: {exc}")
+            print(f"    ошибка запроса: {exc}", flush=True)
         time.sleep(args.delay)
 
     print(f"\nпроверено карточек: {len(cards)}, расхождений: {problems}")

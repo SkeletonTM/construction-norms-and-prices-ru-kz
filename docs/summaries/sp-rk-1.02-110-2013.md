@@ -96,3 +96,7 @@
 
 - [статус](https://prg.kz/Document/?doc_id=32095771)
 - [текст](https://new-shop.ksm.kz/media/egfntd/ntdgo/SP_RK_1.02-110-2013.pdf)
+
+## Сверка статуса
+
+- Статус сверен по PRG 2026-12-12: Действующий с 2015-07-01.

@@ -4,15 +4,15 @@ kind: СТ РК
 number: 961-93
 title: Плиты балконов и лоджий железобетонные. Технические условия
 jurisdiction: kz
-status: не_проверено
+status: действует
 scope:
 - konstrukcii
-notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
-  по карточке КазСтандарта. Применение в РФ не проверялось.
-updated: '2026-12-03'
+notes: Статус в РК подтверждён бейджем «Действует с 1994-01-01» на карточке КазСтандарта
+  (сырой HTML, проверено 2026-12-12). Применение в РФ не проверялось.
+updated: '2026-12-12'
 sources:
 - url: https://new-shop.ksm.kz/catalog/document/974/
   kind: статус
-source_checked: '2026-12-03'
+source_checked: '2026-12-12'
 checked_by: Kurumi (AGSK import)
-todo: true
+introduced: '1994-01-01'

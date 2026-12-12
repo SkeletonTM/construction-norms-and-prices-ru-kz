@@ -7,12 +7,15 @@ jurisdiction: kz
 status: не_проверено
 scope:
 - obshchie
-notes: Добавлено из АГСК-3 (издание 2026-09) по ссылке на стандарт; статус проверен
-  по карточке КазСтандарта. Применение в РФ не проверялось.
-updated: '2026-12-03'
+notes: В РФ действует с 01.09.2016 (официальная карточка Росстандарта, проверено 2026-12-12).
+  Карточка КазСтандарта для РК явного бейджа статуса не показывает, поэтому статус
+  в РК оставлен не_проверено до сверки с PRG/ЕГФНТД.
+updated: '2026-12-12'
 sources:
 - url: https://new-shop.ksm.kz/catalog/document/67867/
   kind: статус
-source_checked: '2026-12-03'
+- url: https://protect.gost.ru/gost/details/4c481bc9-0ed8-4b4e-8c10-b1faf216d295
+  kind: статус
+source_checked: '2026-12-12'
 checked_by: Kurumi (AGSK import)
 todo: true

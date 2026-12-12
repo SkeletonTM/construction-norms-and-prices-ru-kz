@@ -14,21 +14,21 @@ import find  # noqa: E402
 class SearchFilter(unittest.TestCase):
     def test_unchecked_card_is_hidden_without_all(self):
         with redirect_stdout(io.StringIO()) as output:
-            code = find.main(["52084"])
+            code = find.main(["70407"])
         self.assertEqual(code, 1)
         self.assertIn("ничего не найдено", output.getvalue())
 
     def test_all_shows_unchecked_card(self):
         with redirect_stdout(io.StringIO()) as output:
-            code = find.main(["52084", "--all"])
+            code = find.main(["70407", "--all"])
         self.assertEqual(code, 0)
-        self.assertIn("catalog/kz/gost-r-52084-2003.yaml", output.getvalue())
+        self.assertIn("catalog/kz/gost-r-70407-2022.yaml", output.getvalue())
 
     def test_explicit_status_shows_unchecked_card(self):
         with redirect_stdout(io.StringIO()) as output:
-            code = find.main(["52084", "--status", "не_проверено"])
+            code = find.main(["70407", "--status", "не_проверено"])
         self.assertEqual(code, 0)
-        self.assertIn("catalog/kz/gost-r-52084-2003.yaml", output.getvalue())
+        self.assertIn("catalog/kz/gost-r-70407-2022.yaml", output.getvalue())
 
 
 if __name__ == "__main__":

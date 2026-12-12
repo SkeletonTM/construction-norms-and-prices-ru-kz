@@ -97,3 +97,7 @@
 - [статус](https://prg.kz/Document/?doc_id=35922550)
 - [текст](https://new-shop.ksm.kz/media/egfntd/ntdgo/1_03_03_2023.pdf)
 - [статус](https://prg.kz/document/?doc_id=35464258)
+
+## Сверка статуса
+
+- Сверено по PRG 2026-12-12 (см. notes в карточке).
