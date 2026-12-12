@@ -7,9 +7,11 @@ date: null
 status: актуален
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
+checked: '2026-12-12'
 url: https://sadi.kz/Price/PriceOffers
 source_page: null
-notes: Страница со списком прайс-листов; проверена 2026-12-07 (HTTP 200).
+notes: 'Страница со списком прайс-листов; проверена 2026-12-07 (HTTP 200). Страница
+  — SPA-оболочка: список поставщиков рендерится JavaScript-ом, в серверном HTML товарных
+  групп нет (проверено 2026-12-12), поэтому groups оставлен пустым.'
 groups: []
 summary: prices/summaries/pl-sadi.kz-html-1a625.md

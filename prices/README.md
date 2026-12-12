@@ -6,13 +6,14 @@
 
 Ссылки ведут на первоисточники. PDF и таблицы в репозитории не хранятся. Архивные прайсы и сметы помечены отдельно и не предназначены для текущих расчётов. Выжимки по группам - в `prices/summaries/`.
 
-## ЖБИ и бетон (8)
+## ЖБИ и бетон (9)
 
 | Поставщик | Прайс-лист | Группы | Дата | Формат | Доступ | Карточка |
 | --- | --- | --- | --- | --- | --- | --- |
-| ACP Trade | [Прайс-лист ACP Trade (бетон)](<https://acptrade.kz/wp-content/uploads/2026/04/Prajs-beton-21.04.26g.pdf>) | - | 2026-04-21 | PDF | свободно | [карточка](kz/pl-acp-trade-2026-04-21-ea411.yaml) · [выжимка](summaries/pl-acp-trade-2026-04-21-ea411.md) |
+| ACP Trade | [Прайс-лист ACP Trade (бетон)](<https://acptrade.kz/wp-content/uploads/2026/04/Prajs-beton-21.04.26g.pdf>) | Бетон; Пескобетон; Раствор | 2026-04-21 | PDF | свободно | [карточка](kz/pl-acp-trade-2026-04-21-ea411.yaml) · [выжимка](summaries/pl-acp-trade-2026-04-21-ea411.md) |
 | ABK Beton | [Прайс-лист ABK Beton (ЖБИ)](<https://abk-beton.kz/storage/app/media/price/6_%D0%9A%D0%9F_%D0%97%D0%B0%D0%B2%D0%BE%D0%B4_%D0%96%D0%91%D0%98_30_03_26.pdf>) | Железобетонные изделия; Плиты перекрытия; Фундаментные блоки ФБС | 2026-03-30 | PDF | свободно | [карточка](kz/pl-abk-beton-2026-03-30-98e31.yaml) · [выжимка](summaries/pl-abk-beton-2026-03-30-98e31.md) |
 | КазБетон-1 | [Прайс-лист КазБетон-1](<https://kazbeton-1.kz/f/price_2025.pdf>) | Товарный бетон; Железобетонные изделия; ФБС; +3 | 2025 | PDF | свободно | [карточка](kz/pl-kazbeton-1-2025-7f5d0.yaml) · [выжимка](summaries/pl-kazbeton-1-2025-7f5d0.md) |
+| ABK Beton | [Прайс-лист ABK Beton](<https://abk-beton.kz/storage/app/media/26-09-25/1kpsait3100012112025.pdf>) | Бетон марок М100-М450; Пескобетон; Сульфатостойкий бетон; +3 | 2025-11-05 | PDF | свободно | [карточка](kz/pl-abk-beton-undated-0af4c.yaml) · [выжимка](summaries/pl-abk-beton-undated-0af4c.md) |
 | ЖБИ ГРЭС | [Прайс-лист ЖБИ ГРЭС](<https://storage.kz.prom.st/319153_price_2023.pdf>) (архив) | ЖБИ для подстанций; Фундаментные блоки; Кабельные лотки; +2 | 2023 | PDF | свободно | [карточка](kz/pl-zhbi-gres-2023-f126c.yaml) · [выжимка](summaries/pl-zhbi-gres-2023-f126c.md) |
 | Байказ Бетон | [Прайс-лист Байказ Бетон](<https://gcasm.b2b.ivest.kz/downloads/bz/prices/20190909212132590.pdf>) | Товарный бетон | - | PDF | свободно | [карточка](kz/pl-baykaz-beton-undated-bee0b.yaml) · [выжимка](summaries/pl-baykaz-beton-undated-bee0b.md) |
 | ГДЕ Завод | [Прайс-лист производителя ЖБИ](<https://gdezavod.com/FastPriceList>) | Каталог ЖБИ; Спецпредложения ЖБИ | - | HTML | свободно | [карточка](kz/pl-gde-zavod-html-62b2f.yaml) · [выжимка](summaries/pl-gde-zavod-html-62b2f.md) |
@@ -170,7 +171,7 @@
 | Pilomaterial.kz | [Прайс-лист Pilomaterial.kz](<https://pilomaterial.kz/wp-content/uploads/2025/12/prajs-na-pilomaterial-ip-ogorodnikova-i.a.-31.xlsx>) | Доска обрезная из сосны 2-3 сорт, влажность естественная; Доска обрезная из сосны 1-2 сорт; Доска обрезная из сосны низкосортная; +3 | - | XLSX | свободно | [карточка](kz/pl-pilomaterial.kz-undated-6cd65.yaml) · [выжимка](summaries/pl-pilomaterial.kz-undated-6cd65.md) |
 | Пило-материалы | [Прайс-лист Пило-материалы](<https://pilo-materiali.kz/wp-content/uploads/2024/09/%D0%BF%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BE%D0%B4-%D0%B4%D0%BB%D1%8F-%D1%81%D0%B0%D0%B9%D1%82%D0%B0.docx>) | Доска и брус | - | DOCX | свободно | [карточка](kz/pl-pilo-materialy-undated-01ea3.yaml) · [выжимка](summaries/pl-pilo-materialy-undated-01ea3.md) |
 
-## Разное (37)
+## Разное (36)
 
 | Поставщик | Прайс-лист | Группы | Дата | Формат | Доступ | Карточка |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -190,7 +191,6 @@
 | infopark.kz | [Прайс-лист infopark.kz (2014)](<https://www.infopark.kz/sites/infopark/files/attachments/price_list_mutlu_2014_vse_poyasnenie_0.pdf>) (архив) | Клей плиточный MUTLU; Клей для газоблоков MUTLU; Штукатурка MUTLU; +1 | 2014 | PDF | свободно | [карточка](kz/pl-infopark.kz-2014-7089b.yaml) · [выжимка](summaries/pl-infopark.kz-2014-7089b.md) |
 | AB1 | [Прайс-лист AB1](<https://ab1.kz/files/1/2025/06/10/200456/200456.pdf>) | Бетон товарный; Раствор товарный | - | PDF | свободно | [карточка](kz/pl-ab1-undated-1e3ed.yaml) · [выжимка](summaries/pl-ab1-undated-1e3ed.md) |
 | AB1 | [Прайс-лист AB1](<https://ab1.kz/files/1/2025/06/10/200457/200457.pdf>) | Бетон товарный; Раствор товарный | - | PDF | свободно | [карточка](kz/pl-ab1-undated-dbf37.yaml) · [выжимка](summaries/pl-ab1-undated-dbf37.md) |
-| ABK Beton | [Прайс-лист ABK Beton](<https://abk-beton.kz/storage/app/media/26-09-25/1kpsait3100012112025.pdf>) | - | - | PDF | свободно | [карточка](kz/pl-abk-beton-undated-0af4c.yaml) · [выжимка](summaries/pl-abk-beton-undated-0af4c.md) |
 | AHMAD-GROUP | [Прайс-лист AHMAD-GROUP](<https://storage.kz.prom.st/97544_prajs_list_alma_profile.xls>) | Металлочерепица; Сайдинг; Гибкая черепица; +3 | - | XLS | свободно | [карточка](kz/pl-ahmad-group-undated-851c0.yaml) · [выжимка](summaries/pl-ahmad-group-undated-851c0.md) |
 | AHMAD-GROUP | [Прайс-листы отделочных материалов](<https://ahmad.kz/price_lists>) | Аренда инструментов; Сэндвич-панели; Шумозащитные экраны; +2 | - | HTML | свободно | [карточка](kz/pl-ahmad-group-html-64c80.yaml) · [выжимка](summaries/pl-ahmad-group-html-64c80.md) |
 | Amanat 2040 | [Прайс-лист Amanat 2040](<https://amanat2040.kz/wp-content/uploads/2019/07/%D0%9F%D1%80%D0%B0%D0%B9%D1%81-1.pdf>) | Антикоррозионные грунт-краски CUMIXAN | - | PDF | свободно | [карточка](kz/pl-amanat-2040-undated-18f53.yaml) · [выжимка](summaries/pl-amanat-2040-undated-18f53.md) |
@@ -263,7 +263,7 @@
 
 | Поставщик | Прайс-лист | Группы | Дата | Формат | Доступ | Карточка |
 | --- | --- | --- | --- | --- | --- | --- |
-| Пенетрон Казахстан | [Прайс 2022](<https://penetron.kz/wp-content/uploads/2022/05/%D0%BF%D1%80%D0%B0%D0%B8%CC%86%D1%81-2022.pdf>) (архив) | - | 2022 | PDF | свободно | [карточка](kz/pl-penetron.kz-2022-52d23.yaml) · [выжимка](summaries/pl-penetron.kz-2022-52d23.md) |
+| Пенетрон Казахстан | [Прайс 2022](<https://penetron.kz/wp-content/uploads/2022/05/%D0%BF%D1%80%D0%B0%D0%B8%CC%86%D1%81-2022.pdf>) (архив) | Пенетрон и Пенекрит; Пенетрон Адмикс; Пенеплаг и Ватерплаг; +5 | 2022 | PDF | свободно | [карточка](kz/pl-penetron.kz-2022-52d23.yaml) · [выжимка](summaries/pl-penetron.kz-2022-52d23.md) |
 
 ## Электрика (7)
 

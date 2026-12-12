@@ -7,9 +7,13 @@ date: '2026-04-21'
 status: актуален
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
+checked: '2026-12-12'
 url: https://acptrade.kz/wp-content/uploads/2026/04/Prajs-beton-21.04.26g.pdf
 source_page: null
-notes: Ссылка проверена 2026-12-07 (HTTP 200).
-groups: []
+notes: Ссылка проверена 2026-12-07 (HTTP 200). Файл сканированный (текстового слоя
+  нет); группы извлечены OCR по заголовкам таблицы 2026-12-12.
+groups:
+- Бетон
+- Пескобетон
+- Раствор
 summary: prices/summaries/pl-acp-trade-2026-04-21-ea411.md

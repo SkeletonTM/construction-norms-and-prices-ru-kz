@@ -1,15 +1,23 @@
 id: pl-abk-beton-undated-0af4c
 supplier: ABK Beton
 title: Прайс-лист ABK Beton
-category: Разное
+category: ЖБИ и бетон
 format: pdf
-date: null
+date: '2025-11-05'
 status: актуален
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
+checked: '2026-12-12'
 url: https://abk-beton.kz/storage/app/media/26-09-25/1kpsait3100012112025.pdf
 source_page: https://abk-beton.kz/ru/realizaciya-betona
-notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
-groups: []
+notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200). Файл —
+  сканированное коммерческое предложение от 05.11.2025 (текстового слоя нет); группы
+  извлечены OCR по заголовкам разделов 2026-12-12.
+groups:
+- Бетон марок М100-М450
+- Пескобетон
+- Сульфатостойкий бетон
+- Бетон с добавкой Пенетрон
+- Быстротвердеющий бетон
+- Мелкозернистый бетон
 summary: prices/summaries/pl-abk-beton-undated-0af4c.md

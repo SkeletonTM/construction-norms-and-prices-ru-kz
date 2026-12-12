@@ -122,6 +122,7 @@ python3 scripts/validate_prices.py --strict
 python3 scripts/validate_prices.py --links
 python3 scripts/build_guides.py
 python3 scripts/build_price_index.py
+python3 scripts/build_price_summaries.py
 ```
 
 `prices/README.md` и `prices/index.json` - генерируемые файлы, вручную их не правят.
@@ -134,6 +135,7 @@ python3 scripts/build_price_index.py
 python3 scripts/validate_prices.py --strict   # проверяет, что summary-файл существует
 python3 scripts/build_guides.py
 python3 scripts/build_price_index.py
+python3 scripts/build_price_summaries.py
 ```
 
 ## Архивные копии источников (Wayback)

@@ -5,7 +5,7 @@
 - Дата: не указана
 - Формат: HTML
 - Источник: [https://sadi.kz/Price/PriceOffers](https://sadi.kz/Price/PriceOffers)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-12
 - Карточка: [pl-sadi.kz-html-1a625](../kz/pl-sadi.kz-html-1a625.yaml)
 
 ## Группы
