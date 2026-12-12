@@ -3,14 +3,15 @@ supplier: BSM Stone
 title: Прайс-лист BSM Stone
 category: Отделка
 format: pdf
-date: null
+date: '2026-08-03'
 status: актуален
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
+checked: '2026-12-12'
 url: https://bsm-stone.kz/upload/price.pdf
 source_page: null
-notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
+notes: Дата в теле первоисточника (перепроверена по содержимому PDF 2026-12-12). Ссылка
+  перепроверена 2026-12-12 (HTTP 200).
 groups:
 - Технологии покрытия
 - Коллекции CITY/STREET/BRICK/LINE/PLAZA/BOX

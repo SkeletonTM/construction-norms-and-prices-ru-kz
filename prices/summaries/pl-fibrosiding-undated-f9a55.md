@@ -2,10 +2,10 @@
 
 - Поставщик: Fibrosiding
 - Категория: Кровля и фасад
-- Дата: не указана
+- Дата: 2026-01-01
 - Формат: PDF
 - Источник: [https://fibrosiding.kz/wp-content/uploads/price-paneli-gladkie.pdf](https://fibrosiding.kz/wp-content/uploads/price-paneli-gladkie.pdf)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-12
 - Карточка: [pl-fibrosiding-undated-f9a55](../kz/pl-fibrosiding-undated-f9a55.yaml)
 
 ## Группы

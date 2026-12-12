@@ -2,10 +2,10 @@
 
 - Поставщик: Хромтауский кирпичный завод
 - Категория: Кирпич и стеновые
-- Дата: не указана
+- Дата: 2026-02-01
 - Формат: PDF
 - Источник: [https://hkz.kz/price.pdf](https://hkz.kz/price.pdf)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-12
 - Карточка: [pl-hromtauskiy-kirpichnyy-z-undated-386e8](../kz/pl-hromtauskiy-kirpichnyy-z-undated-386e8.yaml)
 
 ## Группы

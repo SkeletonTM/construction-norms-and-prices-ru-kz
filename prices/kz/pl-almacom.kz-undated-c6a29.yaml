@@ -3,14 +3,15 @@ supplier: almacom.kz
 title: Прайс-лист almacom.kz
 category: Разное
 format: pdf
-date: null
+date: '2026-11-11'
 status: актуален
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
+checked: '2026-12-12'
 url: https://www.almacom.kz/pricelist/pricelist.pdf
 source_page: null
-notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
+notes: Дата в теле первоисточника (перепроверена по содержимому PDF 2026-12-12). Ссылка
+  перепроверена 2026-12-12 (HTTP 200).
 groups:
 - Настенные кондиционеры
 summary: prices/summaries/pl-almacom.kz-undated-c6a29.md

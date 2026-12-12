@@ -2,10 +2,10 @@
 
 - Поставщик: ЭлКабТрейд
 - Категория: Электрика
-- Дата: не указана
+- Дата: 2026-04-27
 - Формат: PDF
 - Источник: [https://elcabtrade.kz/wp-content/uploads/2026/04/%D0%9F%D1%80%D0%B0%D0%B9%D1%81-%D0%AD%D0%BB%D0%9A%D0%B0%D0%B1%D0%A2%D1%80%D0%B5%D0%B9%D0%B4.pdf](https://elcabtrade.kz/wp-content/uploads/2026/04/%D0%9F%D1%80%D0%B0%D0%B9%D1%81-%D0%AD%D0%BB%D0%9A%D0%B0%D0%B1%D0%A2%D1%80%D0%B5%D0%B9%D0%B4.pdf)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-12
 - Карточка: [pl-elkabtreyd-undated-35ffc](../kz/pl-elkabtreyd-undated-35ffc.yaml)
 
 ## Группы

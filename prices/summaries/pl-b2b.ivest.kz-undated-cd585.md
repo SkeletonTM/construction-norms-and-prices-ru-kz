@@ -2,10 +2,10 @@
 
 - Поставщик: b2b.ivest.kz
 - Категория: Инструмент и крепёж
-- Дата: не указана
+- Дата: 2013-03-18
 - Формат: PDF
 - Источник: [https://b2b.ivest.kz/downloads/bz/prices/20130717153410895.pdf](https://b2b.ivest.kz/downloads/bz/prices/20130717153410895.pdf)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-12
 - Карточка: [pl-b2b.ivest.kz-undated-cd585](../kz/pl-b2b.ivest.kz-undated-cd585.yaml)
 
 ## Группы

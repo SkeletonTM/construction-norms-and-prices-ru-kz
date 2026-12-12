@@ -3,14 +3,15 @@ supplier: b2b.ivest.kz
 title: Прайс-лист b2b.ivest.kz
 category: Инструмент и крепёж
 format: pdf
-date: null
-status: актуален
+date: '2013-03-18'
+status: архив
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
+checked: '2026-12-12'
 url: https://b2b.ivest.kz/downloads/bz/prices/20130717153410895.pdf
 source_page: null
-notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
+notes: Дата в теле первоисточника (перепроверена по содержимому PDF 2026-12-12). Ссылка
+  перепроверена 2026-12-12 (HTTP 200). Дата раньше 2024 года, поэтому статус «архив».
 groups:
 - Биты и насадки
 - Заклёпки и дюбели

@@ -3,14 +3,15 @@ supplier: Arriane Trade
 title: ТОО «Arriane Trade»
 category: Разное
 format: pdf
-date: null
-status: актуален
+date: '2018-05-14'
+status: архив
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
+checked: '2026-12-12'
 url: https://arrianetrade.kz/assets/prices/617-188-nordside_ru.pdf
 source_page: null
-notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
+notes: Дата в теле первоисточника (перепроверена по содержимому PDF 2026-12-12). Ссылка
+  перепроверена 2026-12-12 (HTTP 200). Дата раньше 2024 года, поэтому статус «архив».
 groups:
 - Виниловый сайдинг
 - Софит

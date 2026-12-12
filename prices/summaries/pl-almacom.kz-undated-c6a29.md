@@ -2,10 +2,10 @@
 
 - Поставщик: almacom.kz
 - Категория: Разное
-- Дата: не указана
+- Дата: 2026-11-11
 - Формат: PDF
 - Источник: [https://www.almacom.kz/pricelist/pricelist.pdf](https://www.almacom.kz/pricelist/pricelist.pdf)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-12
 - Карточка: [pl-almacom.kz-undated-c6a29](../kz/pl-almacom.kz-undated-c6a29.yaml)
 
 ## Группы

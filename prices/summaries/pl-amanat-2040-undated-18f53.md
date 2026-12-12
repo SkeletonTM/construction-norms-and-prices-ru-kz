@@ -2,10 +2,10 @@
 
 - Поставщик: Amanat 2040
 - Категория: Разное
-- Дата: не указана
+- Дата: 2019-07-20
 - Формат: PDF
 - Источник: [https://amanat2040.kz/wp-content/uploads/2019/07/%D0%9F%D1%80%D0%B0%D0%B9%D1%81-1.pdf](https://amanat2040.kz/wp-content/uploads/2019/07/%D0%9F%D1%80%D0%B0%D0%B9%D1%81-1.pdf)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-12
 - Карточка: [pl-amanat-2040-undated-18f53](../kz/pl-amanat-2040-undated-18f53.yaml)
 
 ## Группы

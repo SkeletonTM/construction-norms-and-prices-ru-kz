@@ -3,14 +3,15 @@ supplier: Fibrosiding
 title: НА САЙДИНГ ГЛАДКИЙ
 category: Кровля и фасад
 format: pdf
-date: null
+date: '2024-01-01'
 status: актуален
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
+checked: '2026-12-12'
 url: https://fibrosiding.kz/wp-content/uploads/price-fibrosaiding-gladkij_c.pdf
 source_page: https://fibrosiding.kz/
-notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
+notes: Дата в теле первоисточника (перепроверена по содержимому PDF 2026-12-12). Ссылка
+  перепроверена 2026-12-12 (HTTP 200).
 groups:
 - Фиброцементный сайдинг
 summary: prices/summaries/pl-fibrosiding-undated-1e35a.md

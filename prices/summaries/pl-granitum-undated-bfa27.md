@@ -2,10 +2,10 @@
 
 - Поставщик: Granitum
 - Категория: Отделка
-- Дата: не указана
+- Дата: 2026-08-10
 - Формат: PDF
 - Источник: [https://granitum.kz/price-granitum.pdf](https://granitum.kz/price-granitum.pdf)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-12
 - Карточка: [pl-granitum-undated-bfa27](../kz/pl-granitum-undated-bfa27.yaml)
 
 ## Группы

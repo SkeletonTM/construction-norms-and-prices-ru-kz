@@ -683,8 +683,8 @@
     "title": "Прайс-лист b2b.ivest.kz",
     "category": "Инструмент и крепёж",
     "format": "pdf",
-    "date": null,
-    "status": "актуален",
+    "date": "2013-03-18",
+    "status": "архив",
     "access": "free",
     "url": "https://b2b.ivest.kz/downloads/bz/prices/20130717153410895.pdf",
     "source_page": null,
@@ -743,6 +743,23 @@
     "path": "prices/kz/pl-hromtauskiy-kirpichnyy-z-2026-02-01-85bfc.yaml"
   },
   {
+    "id": "pl-hromtauskiy-kirpichnyy-z-undated-386e8",
+    "supplier": "Хромтауский кирпичный завод",
+    "title": "Прайс-лист Хромтауский кирпичный завод",
+    "category": "Кирпич и стеновые",
+    "format": "pdf",
+    "date": "2026-02-01",
+    "status": "актуален",
+    "access": "free",
+    "url": "https://hkz.kz/price.pdf",
+    "source_page": null,
+    "summary": "prices/summaries/pl-hromtauskiy-kirpichnyy-z-undated-386e8.md",
+    "groups": [
+      "Кирпич"
+    ],
+    "path": "prices/kz/pl-hromtauskiy-kirpichnyy-z-undated-386e8.yaml"
+  },
+  {
     "id": "pl-sg-holding-undated-25d90",
     "supplier": "SG Holding",
     "title": "Прайс-лист SG Holding",
@@ -758,23 +775,6 @@
       "Кирпич керамический"
     ],
     "path": "prices/kz/pl-sg-holding-undated-25d90.yaml"
-  },
-  {
-    "id": "pl-hromtauskiy-kirpichnyy-z-undated-386e8",
-    "supplier": "Хромтауский кирпичный завод",
-    "title": "Прайс-лист Хромтауский кирпичный завод",
-    "category": "Кирпич и стеновые",
-    "format": "pdf",
-    "date": null,
-    "status": "актуален",
-    "access": "free",
-    "url": "https://hkz.kz/price.pdf",
-    "source_page": null,
-    "summary": "prices/summaries/pl-hromtauskiy-kirpichnyy-z-undated-386e8.md",
-    "groups": [
-      "Кирпич"
-    ],
-    "path": "prices/kz/pl-hromtauskiy-kirpichnyy-z-undated-386e8.yaml"
   },
   {
     "id": "pl-hromtauskiy-kirpichnyy-z-undated-c0562",
@@ -1011,6 +1011,24 @@
     "path": "prices/kz/pl-trt-2026-02-a210b.yaml"
   },
   {
+    "id": "pl-fibrosiding-undated-f9a55",
+    "supplier": "Fibrosiding",
+    "title": "НА ФИБРОПАНЕЛИ ГЛАДКИЕ",
+    "category": "Кровля и фасад",
+    "format": "pdf",
+    "date": "2026-01-01",
+    "status": "актуален",
+    "access": "free",
+    "url": "https://fibrosiding.kz/wp-content/uploads/price-paneli-gladkie.pdf",
+    "source_page": "https://fibrosiding.kz/",
+    "summary": "prices/summaries/pl-fibrosiding-undated-f9a55.md",
+    "groups": [
+      "Фиброцементные плиты гладкоокрашенные",
+      "Дополнительные услуги"
+    ],
+    "path": "prices/kz/pl-fibrosiding-undated-f9a55.yaml"
+  },
+  {
     "id": "pl-trt-2025-08-01-b09cb",
     "supplier": "TRT",
     "title": "ПРАЙС ЛИСТ (на продукцию из оцинкованной стали)",
@@ -1059,6 +1077,23 @@
     "path": "prices/kz/pl-trt-2025-06-20-10994.yaml"
   },
   {
+    "id": "pl-fibrosiding-undated-1e35a",
+    "supplier": "Fibrosiding",
+    "title": "НА САЙДИНГ ГЛАДКИЙ",
+    "category": "Кровля и фасад",
+    "format": "pdf",
+    "date": "2024-01-01",
+    "status": "актуален",
+    "access": "free",
+    "url": "https://fibrosiding.kz/wp-content/uploads/price-fibrosaiding-gladkij_c.pdf",
+    "source_page": "https://fibrosiding.kz/",
+    "summary": "prices/summaries/pl-fibrosiding-undated-1e35a.md",
+    "groups": [
+      "Фиброцементный сайдинг"
+    ],
+    "path": "prices/kz/pl-fibrosiding-undated-1e35a.yaml"
+  },
+  {
     "id": "pl-fibrosiding-2024-01-01-e4fb1",
     "supplier": "Fibrosiding",
     "title": "ПРАЙС ЛИСТ НА 01.01.2024",
@@ -1100,23 +1135,6 @@
     "path": "prices/kz/pl-bitum-2021-07-01-25db0.yaml"
   },
   {
-    "id": "pl-fibrosiding-undated-1e35a",
-    "supplier": "Fibrosiding",
-    "title": "НА САЙДИНГ ГЛАДКИЙ",
-    "category": "Кровля и фасад",
-    "format": "pdf",
-    "date": null,
-    "status": "актуален",
-    "access": "free",
-    "url": "https://fibrosiding.kz/wp-content/uploads/price-fibrosaiding-gladkij_c.pdf",
-    "source_page": "https://fibrosiding.kz/",
-    "summary": "prices/summaries/pl-fibrosiding-undated-1e35a.md",
-    "groups": [
-      "Фиброцементный сайдинг"
-    ],
-    "path": "prices/kz/pl-fibrosiding-undated-1e35a.yaml"
-  },
-  {
     "id": "pl-fibrosiding-undated-b8480",
     "supplier": "Fibrosiding",
     "title": "НА САЙДИНГ ДВУХЦВЕТНЫЙ",
@@ -1149,24 +1167,6 @@
       "Фиброцементный сайдинг"
     ],
     "path": "prices/kz/pl-fibrosiding-undated-2ebd1.yaml"
-  },
-  {
-    "id": "pl-fibrosiding-undated-f9a55",
-    "supplier": "Fibrosiding",
-    "title": "НА ФИБРОПАНЕЛИ ГЛАДКИЕ",
-    "category": "Кровля и фасад",
-    "format": "pdf",
-    "date": null,
-    "status": "актуален",
-    "access": "free",
-    "url": "https://fibrosiding.kz/wp-content/uploads/price-paneli-gladkie.pdf",
-    "source_page": "https://fibrosiding.kz/",
-    "summary": "prices/summaries/pl-fibrosiding-undated-f9a55.md",
-    "groups": [
-      "Фиброцементные плиты гладкоокрашенные",
-      "Дополнительные услуги"
-    ],
-    "path": "prices/kz/pl-fibrosiding-undated-f9a55.yaml"
   },
   {
     "id": "pl-stynergy-undated-e0c1e",
@@ -2015,6 +2015,44 @@
     "path": "prices/kz/pl-f-okna-2020-10-22-623a2.yaml"
   },
   {
+    "id": "pl-granitum-undated-bfa27",
+    "supplier": "Granitum",
+    "title": "Прайс-лист Granitum",
+    "category": "Отделка",
+    "format": "pdf",
+    "date": "2026-08-10",
+    "status": "актуален",
+    "access": "free",
+    "url": "https://granitum.kz/price-granitum.pdf",
+    "source_page": null,
+    "summary": "prices/summaries/pl-granitum-undated-bfa27.md",
+    "groups": [
+      "Полировка",
+      "Термообработка"
+    ],
+    "path": "prices/kz/pl-granitum-undated-bfa27.yaml"
+  },
+  {
+    "id": "pl-bsm-stone-undated-03267",
+    "supplier": "BSM Stone",
+    "title": "Прайс-лист BSM Stone",
+    "category": "Отделка",
+    "format": "pdf",
+    "date": "2026-08-03",
+    "status": "актуален",
+    "access": "free",
+    "url": "https://bsm-stone.kz/upload/price.pdf",
+    "source_page": null,
+    "summary": "prices/summaries/pl-bsm-stone-undated-03267.md",
+    "groups": [
+      "Технологии покрытия",
+      "Коллекции CITY/STREET/BRICK/LINE/PLAZA/BOX",
+      "Стеновой блок",
+      "Бордюр"
+    ],
+    "path": "prices/kz/pl-bsm-stone-undated-03267.yaml"
+  },
+  {
     "id": "pl-nero-industries-2025-cc2cb",
     "supplier": "NERO Industries",
     "title": "Прайс-лист NERO Industries",
@@ -2050,44 +2088,6 @@
       "Фасадные краски"
     ],
     "path": "prices/kz/pl-too-dak-2021-f0205.yaml"
-  },
-  {
-    "id": "pl-bsm-stone-undated-03267",
-    "supplier": "BSM Stone",
-    "title": "Прайс-лист BSM Stone",
-    "category": "Отделка",
-    "format": "pdf",
-    "date": null,
-    "status": "актуален",
-    "access": "free",
-    "url": "https://bsm-stone.kz/upload/price.pdf",
-    "source_page": null,
-    "summary": "prices/summaries/pl-bsm-stone-undated-03267.md",
-    "groups": [
-      "Технологии покрытия",
-      "Коллекции CITY/STREET/BRICK/LINE/PLAZA/BOX",
-      "Стеновой блок",
-      "Бордюр"
-    ],
-    "path": "prices/kz/pl-bsm-stone-undated-03267.yaml"
-  },
-  {
-    "id": "pl-granitum-undated-bfa27",
-    "supplier": "Granitum",
-    "title": "Прайс-лист Granitum",
-    "category": "Отделка",
-    "format": "pdf",
-    "date": null,
-    "status": "актуален",
-    "access": "free",
-    "url": "https://granitum.kz/price-granitum.pdf",
-    "source_page": null,
-    "summary": "prices/summaries/pl-granitum-undated-bfa27.md",
-    "groups": [
-      "Полировка",
-      "Термообработка"
-    ],
-    "path": "prices/kz/pl-granitum-undated-bfa27.yaml"
   },
   {
     "id": "pl-nero-industries-undated-006a7",
@@ -2302,6 +2302,23 @@
     "path": "prices/kz/pl-mansurov-2026-12-02-381c7.yaml"
   },
   {
+    "id": "pl-almacom.kz-undated-c6a29",
+    "supplier": "almacom.kz",
+    "title": "Прайс-лист almacom.kz",
+    "category": "Разное",
+    "format": "pdf",
+    "date": "2026-11-11",
+    "status": "актуален",
+    "access": "free",
+    "url": "https://www.almacom.kz/pricelist/pricelist.pdf",
+    "source_page": null,
+    "summary": "prices/summaries/pl-almacom.kz-undated-c6a29.md",
+    "groups": [
+      "Настенные кондиционеры"
+    ],
+    "path": "prices/kz/pl-almacom.kz-undated-c6a29.yaml"
+  },
+  {
     "id": "pl-aa01-2026-11-09-80b55",
     "supplier": "AA01",
     "title": "Prajs almaty 09.11.2026",
@@ -2427,6 +2444,42 @@
     "path": "prices/kz/pl-ma-metall-2026-03-30-3c726.yaml"
   },
   {
+    "id": "pl-ab1-undated-1e3ed",
+    "supplier": "AB1",
+    "title": "Прайс-лист AB1",
+    "category": "Разное",
+    "format": "pdf",
+    "date": "2025-03-01",
+    "status": "актуален",
+    "access": "free",
+    "url": "https://ab1.kz/files/1/2025/06/10/200456/200456.pdf",
+    "source_page": "https://ab1.kz/price-list?id=15722",
+    "summary": "prices/summaries/pl-ab1-undated-1e3ed.md",
+    "groups": [
+      "Бетон товарный",
+      "Раствор товарный"
+    ],
+    "path": "prices/kz/pl-ab1-undated-1e3ed.yaml"
+  },
+  {
+    "id": "pl-ab1-undated-dbf37",
+    "supplier": "AB1",
+    "title": "Прайс-лист AB1",
+    "category": "Разное",
+    "format": "pdf",
+    "date": "2025-03-01",
+    "status": "актуален",
+    "access": "free",
+    "url": "https://ab1.kz/files/1/2025/06/10/200457/200457.pdf",
+    "source_page": "https://ab1.kz/price-list?id=15722",
+    "summary": "prices/summaries/pl-ab1-undated-dbf37.md",
+    "groups": [
+      "Бетон товарный",
+      "Раствор товарный"
+    ],
+    "path": "prices/kz/pl-ab1-undated-dbf37.yaml"
+  },
+  {
     "id": "pl-etc-contact.kz-2024-08-05-d238a",
     "supplier": "Etc Contact",
     "title": "Прайс-лист Etc Contact",
@@ -2503,6 +2556,42 @@
     "path": "prices/kz/pl-bitum-2021-08-01-9e29a.yaml"
   },
   {
+    "id": "pl-amanat-2040-undated-18f53",
+    "supplier": "Amanat 2040",
+    "title": "Прайс-лист Amanat 2040",
+    "category": "Разное",
+    "format": "pdf",
+    "date": "2019-07-20",
+    "status": "архив",
+    "access": "free",
+    "url": "https://amanat2040.kz/wp-content/uploads/2019/07/%D0%9F%D1%80%D0%B0%D0%B9%D1%81-1.pdf",
+    "source_page": null,
+    "summary": "prices/summaries/pl-amanat-2040-undated-18f53.md",
+    "groups": [
+      "Антикоррозионные грунт-краски CUMIXAN"
+    ],
+    "path": "prices/kz/pl-amanat-2040-undated-18f53.yaml"
+  },
+  {
+    "id": "pl-arriane-trade-undated-d230b",
+    "supplier": "Arriane Trade",
+    "title": "ТОО «Arriane Trade»",
+    "category": "Разное",
+    "format": "pdf",
+    "date": "2018-05-14",
+    "status": "архив",
+    "access": "free",
+    "url": "https://arrianetrade.kz/assets/prices/617-188-nordside_ru.pdf",
+    "source_page": null,
+    "summary": "prices/summaries/pl-arriane-trade-undated-d230b.md",
+    "groups": [
+      "Виниловый сайдинг",
+      "Софит",
+      "Планки и углы"
+    ],
+    "path": "prices/kz/pl-arriane-trade-undated-d230b.yaml"
+  },
+  {
     "id": "pl-infopark.kz-2014-7089b",
     "supplier": "infopark.kz",
     "title": "Прайс-лист infopark.kz (2014)",
@@ -2521,42 +2610,6 @@
       "Шпаклёвка MUTLU"
     ],
     "path": "prices/kz/pl-infopark.kz-2014-7089b.yaml"
-  },
-  {
-    "id": "pl-ab1-undated-1e3ed",
-    "supplier": "AB1",
-    "title": "Прайс-лист AB1",
-    "category": "Разное",
-    "format": "pdf",
-    "date": null,
-    "status": "актуален",
-    "access": "free",
-    "url": "https://ab1.kz/files/1/2025/06/10/200456/200456.pdf",
-    "source_page": "https://ab1.kz/price-list?id=15722",
-    "summary": "prices/summaries/pl-ab1-undated-1e3ed.md",
-    "groups": [
-      "Бетон товарный",
-      "Раствор товарный"
-    ],
-    "path": "prices/kz/pl-ab1-undated-1e3ed.yaml"
-  },
-  {
-    "id": "pl-ab1-undated-dbf37",
-    "supplier": "AB1",
-    "title": "Прайс-лист AB1",
-    "category": "Разное",
-    "format": "pdf",
-    "date": null,
-    "status": "актуален",
-    "access": "free",
-    "url": "https://ab1.kz/files/1/2025/06/10/200457/200457.pdf",
-    "source_page": "https://ab1.kz/price-list?id=15722",
-    "summary": "prices/summaries/pl-ab1-undated-dbf37.md",
-    "groups": [
-      "Бетон товарный",
-      "Раствор товарный"
-    ],
-    "path": "prices/kz/pl-ab1-undated-dbf37.yaml"
   },
   {
     "id": "pl-ahmad-group-undated-851c0",
@@ -2600,42 +2653,6 @@
       "Пластиковые окна и стеклопакеты"
     ],
     "path": "prices/kz/pl-ahmad-group-html-64c80.yaml"
-  },
-  {
-    "id": "pl-amanat-2040-undated-18f53",
-    "supplier": "Amanat 2040",
-    "title": "Прайс-лист Amanat 2040",
-    "category": "Разное",
-    "format": "pdf",
-    "date": null,
-    "status": "актуален",
-    "access": "free",
-    "url": "https://amanat2040.kz/wp-content/uploads/2019/07/%D0%9F%D1%80%D0%B0%D0%B9%D1%81-1.pdf",
-    "source_page": null,
-    "summary": "prices/summaries/pl-amanat-2040-undated-18f53.md",
-    "groups": [
-      "Антикоррозионные грунт-краски CUMIXAN"
-    ],
-    "path": "prices/kz/pl-amanat-2040-undated-18f53.yaml"
-  },
-  {
-    "id": "pl-arriane-trade-undated-d230b",
-    "supplier": "Arriane Trade",
-    "title": "ТОО «Arriane Trade»",
-    "category": "Разное",
-    "format": "pdf",
-    "date": null,
-    "status": "актуален",
-    "access": "free",
-    "url": "https://arrianetrade.kz/assets/prices/617-188-nordside_ru.pdf",
-    "source_page": null,
-    "summary": "prices/summaries/pl-arriane-trade-undated-d230b.md",
-    "groups": [
-      "Виниловый сайдинг",
-      "Софит",
-      "Планки и углы"
-    ],
-    "path": "prices/kz/pl-arriane-trade-undated-d230b.yaml"
   },
   {
     "id": "pl-kds-undated-291b7",
@@ -2826,23 +2843,6 @@
       "Боксы FTTH"
     ],
     "path": "prices/kz/pl-volokno.kz-undated-8292e.yaml"
-  },
-  {
-    "id": "pl-almacom.kz-undated-c6a29",
-    "supplier": "almacom.kz",
-    "title": "Прайс-лист almacom.kz",
-    "category": "Разное",
-    "format": "pdf",
-    "date": null,
-    "status": "актуален",
-    "access": "free",
-    "url": "https://www.almacom.kz/pricelist/pricelist.pdf",
-    "source_page": null,
-    "summary": "prices/summaries/pl-almacom.kz-undated-c6a29.md",
-    "groups": [
-      "Настенные кондиционеры"
-    ],
-    "path": "prices/kz/pl-almacom.kz-undated-c6a29.yaml"
   },
   {
     "id": "pl-bolty.kz-undated-6d387",
@@ -3706,6 +3706,26 @@
     "path": "prices/kz/pl-a-energo-2026-09-24-02d80.yaml"
   },
   {
+    "id": "pl-elkabtreyd-undated-35ffc",
+    "supplier": "ЭлКабТрейд",
+    "title": "Прайс-лист ЭлКабТрейд",
+    "category": "Электрика",
+    "format": "pdf",
+    "date": "2026-04-27",
+    "status": "актуален",
+    "access": "free",
+    "url": "https://elcabtrade.kz/wp-content/uploads/2026/04/%D0%9F%D1%80%D0%B0%D0%B9%D1%81-%D0%AD%D0%BB%D0%9A%D0%B0%D0%B1%D0%A2%D1%80%D0%B5%D0%B9%D0%B4.pdf",
+    "source_page": null,
+    "summary": "prices/summaries/pl-elkabtreyd-undated-35ffc.md",
+    "groups": [
+      "АСБл",
+      "АПвПу",
+      "АВБШВ",
+      "АВВГ"
+    ],
+    "path": "prices/kz/pl-elkabtreyd-undated-35ffc.yaml"
+  },
+  {
     "id": "pl-elkabtreyd-2022-12-12-55ed7",
     "supplier": "ЭлКабТрейд",
     "title": "Прайс-лист ЭлКабТрейд (2022-12-12)",
@@ -3813,25 +3833,5 @@
       "Кабельный канал и металлорукав"
     ],
     "path": "prices/kz/pl-kazelektrokabel-undated-0b200.yaml"
-  },
-  {
-    "id": "pl-elkabtreyd-undated-35ffc",
-    "supplier": "ЭлКабТрейд",
-    "title": "Прайс-лист ЭлКабТрейд",
-    "category": "Электрика",
-    "format": "pdf",
-    "date": null,
-    "status": "актуален",
-    "access": "free",
-    "url": "https://elcabtrade.kz/wp-content/uploads/2026/04/%D0%9F%D1%80%D0%B0%D0%B9%D1%81-%D0%AD%D0%BB%D0%9A%D0%B0%D0%B1%D0%A2%D1%80%D0%B5%D0%B9%D0%B4.pdf",
-    "source_page": null,
-    "summary": "prices/summaries/pl-elkabtreyd-undated-35ffc.md",
-    "groups": [
-      "АСБл",
-      "АПвПу",
-      "АВБШВ",
-      "АВВГ"
-    ],
-    "path": "prices/kz/pl-elkabtreyd-undated-35ffc.yaml"
   }
 ]

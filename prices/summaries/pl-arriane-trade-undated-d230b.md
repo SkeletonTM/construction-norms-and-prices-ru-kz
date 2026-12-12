@@ -2,10 +2,10 @@
 
 - Поставщик: Arriane Trade
 - Категория: Разное
-- Дата: не указана
+- Дата: 2018-05-14
 - Формат: PDF
 - Источник: [https://arrianetrade.kz/assets/prices/617-188-nordside_ru.pdf](https://arrianetrade.kz/assets/prices/617-188-nordside_ru.pdf)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-12
 - Карточка: [pl-arriane-trade-undated-d230b](../kz/pl-arriane-trade-undated-d230b.yaml)
 
 ## Группы

@@ -3,14 +3,15 @@ supplier: Хромтауский кирпичный завод
 title: Прайс-лист Хромтауский кирпичный завод
 category: Кирпич и стеновые
 format: pdf
-date: null
+date: '2026-02-01'
 status: актуален
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
+checked: '2026-12-12'
 url: https://hkz.kz/price.pdf
 source_page: null
-notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
+notes: Дата в теле первоисточника (перепроверена по содержимому PDF 2026-12-12). Ссылка
+  перепроверена 2026-12-12 (HTTP 200).
 groups:
 - Кирпич
 summary: prices/summaries/pl-hromtauskiy-kirpichnyy-z-undated-386e8.md

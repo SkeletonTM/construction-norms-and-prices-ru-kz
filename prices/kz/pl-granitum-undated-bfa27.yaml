@@ -3,14 +3,15 @@ supplier: Granitum
 title: Прайс-лист Granitum
 category: Отделка
 format: pdf
-date: null
+date: '2026-08-10'
 status: актуален
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
+checked: '2026-12-12'
 url: https://granitum.kz/price-granitum.pdf
 source_page: null
-notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
+notes: Дата в теле первоисточника (перепроверена по содержимому PDF 2026-12-12). Ссылка
+  перепроверена 2026-12-12 (HTTP 200).
 groups:
 - Полировка
 - Термообработка

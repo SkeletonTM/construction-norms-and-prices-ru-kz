@@ -2,10 +2,10 @@
 
 - Поставщик: BSM Stone
 - Категория: Отделка
-- Дата: не указана
+- Дата: 2026-08-03
 - Формат: PDF
 - Источник: [https://bsm-stone.kz/upload/price.pdf](https://bsm-stone.kz/upload/price.pdf)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-12
 - Карточка: [pl-bsm-stone-undated-03267](../kz/pl-bsm-stone-undated-03267.yaml)
 
 ## Группы

@@ -3,14 +3,15 @@ supplier: Fibrosiding
 title: НА ФИБРОПАНЕЛИ ГЛАДКИЕ
 category: Кровля и фасад
 format: pdf
-date: null
+date: '2026-01-01'
 status: актуален
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
+checked: '2026-12-12'
 url: https://fibrosiding.kz/wp-content/uploads/price-paneli-gladkie.pdf
 source_page: https://fibrosiding.kz/
-notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
+notes: Дата в теле первоисточника (перепроверена по содержимому PDF 2026-12-12). Ссылка
+  перепроверена 2026-12-12 (HTTP 200).
 groups:
 - Фиброцементные плиты гладкоокрашенные
 - Дополнительные услуги
