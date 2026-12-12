@@ -2,10 +2,10 @@
 
 - Поставщик: Volokno
 - Категория: Изоляция
-- Дата: не указана
+- Дата: 2026-12-07
 - Формат: HTML
 - Источник: [https://www.volokno.kz/price/](https://www.volokno.kz/price/)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-13
 - Карточка: [pl-volokno-html-950ce](../kz/pl-volokno-html-950ce.yaml)
 
 ## Группы

@@ -178,6 +178,25 @@
     "path": "prices/kz/pl-zhbi-savchenko-html-2d601.yaml"
   },
   {
+    "id": "pl-volokno-html-950ce",
+    "supplier": "Volokno",
+    "title": "Прайс-лист Volokno (оптический кабель)",
+    "category": "Изоляция",
+    "format": "html",
+    "date": "2026-12-07",
+    "status": "актуален",
+    "access": "free",
+    "url": "https://www.volokno.kz/price/",
+    "source_page": null,
+    "summary": "prices/summaries/pl-volokno-html-950ce.md",
+    "groups": [
+      "Волоконно-оптический кабель",
+      "Арматура для оптических сетей",
+      "СИП и арматура для СИП"
+    ],
+    "path": "prices/kz/pl-volokno-html-950ce.yaml"
+  },
+  {
     "id": "pl-kaz-mega-vent-2023-06-22-923b5",
     "supplier": "Kaz Mega Vent",
     "title": "Прайс-лист «Теплообменники»",
@@ -251,25 +270,6 @@
       "Тепло-звукоизоляционные материалы TECHNONICOL"
     ],
     "path": "prices/kz/pl-ver-undated-be044.yaml"
-  },
-  {
-    "id": "pl-volokno-html-950ce",
-    "supplier": "Volokno",
-    "title": "Прайс-лист Volokno (оптический кабель)",
-    "category": "Изоляция",
-    "format": "html",
-    "date": null,
-    "status": "актуален",
-    "access": "free",
-    "url": "https://www.volokno.kz/price/",
-    "source_page": null,
-    "summary": "prices/summaries/pl-volokno-html-950ce.md",
-    "groups": [
-      "Волоконно-оптический кабель",
-      "Арматура для оптических сетей",
-      "СИП и арматура для СИП"
-    ],
-    "path": "prices/kz/pl-volokno-html-950ce.yaml"
   },
   {
     "id": "pl-storage.kz.prom.st-2026-83c1f",
@@ -1897,6 +1897,23 @@
     "path": "prices/kz/pl-sda-2025-02-20-f049d.yaml"
   },
   {
+    "id": "pl-kaztemir-html-909da",
+    "supplier": "КазТемир",
+    "title": "Прайс-листы трубной продукции",
+    "category": "Металлопрокат",
+    "format": "html",
+    "date": "2023-06-14",
+    "status": "архив",
+    "access": "free",
+    "url": "https://kaz-temir.kz/price-list/",
+    "source_page": null,
+    "summary": "prices/summaries/pl-kaztemir-html-909da.md",
+    "groups": [
+      "Трубы"
+    ],
+    "path": "prices/kz/pl-kaztemir-html-909da.yaml"
+  },
+  {
     "id": "pl-torgstroy-2021-12-01-e8ff0",
     "supplier": "ТоргСтрой",
     "title": "Прайс-лист ТоргСтрой (фиксаторы для арматуры)",
@@ -1975,23 +1992,6 @@
       "Профлист оцинкованный"
     ],
     "path": "prices/kz/pl-kazmet-terminal-undated-ad613.yaml"
-  },
-  {
-    "id": "pl-kaztemir-html-909da",
-    "supplier": "КазТемир",
-    "title": "Прайс-листы трубной продукции",
-    "category": "Металлопрокат",
-    "format": "html",
-    "date": null,
-    "status": "актуален",
-    "access": "free",
-    "url": "https://kaz-temir.kz/price-list/",
-    "source_page": null,
-    "summary": "prices/summaries/pl-kaztemir-html-909da.md",
-    "groups": [
-      "Трубы"
-    ],
-    "path": "prices/kz/pl-kaztemir-html-909da.yaml"
   },
   {
     "id": "pl-f-okna-2020-10-22-623a2",
@@ -2592,6 +2592,27 @@
     "path": "prices/kz/pl-arriane-trade-undated-d230b.yaml"
   },
   {
+    "id": "pl-ahmad-group-html-64c80",
+    "supplier": "AHMAD-GROUP",
+    "title": "Прайс-листы отделочных материалов",
+    "category": "Разное",
+    "format": "html",
+    "date": "2017-04-17",
+    "status": "архив",
+    "access": "free",
+    "url": "https://ahmad.kz/price_lists",
+    "source_page": null,
+    "summary": "prices/summaries/pl-ahmad-group-html-64c80.md",
+    "groups": [
+      "Аренда инструментов",
+      "Сэндвич-панели",
+      "Шумозащитные экраны",
+      "Алюминиевые витражи, окна и двери",
+      "Пластиковые окна и стеклопакеты"
+    ],
+    "path": "prices/kz/pl-ahmad-group-html-64c80.yaml"
+  },
+  {
     "id": "pl-infopark.kz-2014-7089b",
     "supplier": "infopark.kz",
     "title": "Прайс-лист infopark.kz (2014)",
@@ -2632,27 +2653,6 @@
       "Фасадные материалы"
     ],
     "path": "prices/kz/pl-ahmad-group-undated-851c0.yaml"
-  },
-  {
-    "id": "pl-ahmad-group-html-64c80",
-    "supplier": "AHMAD-GROUP",
-    "title": "Прайс-листы отделочных материалов",
-    "category": "Разное",
-    "format": "html",
-    "date": null,
-    "status": "актуален",
-    "access": "free",
-    "url": "https://ahmad.kz/price_lists",
-    "source_page": null,
-    "summary": "prices/summaries/pl-ahmad-group-html-64c80.md",
-    "groups": [
-      "Аренда инструментов",
-      "Сэндвич-панели",
-      "Шумозащитные экраны",
-      "Алюминиевые витражи, окна и двери",
-      "Пластиковые окна и стеклопакеты"
-    ],
-    "path": "prices/kz/pl-ahmad-group-html-64c80.yaml"
   },
   {
     "id": "pl-kds-undated-291b7",
@@ -3706,6 +3706,26 @@
     "path": "prices/kz/pl-a-energo-2026-09-24-02d80.yaml"
   },
   {
+    "id": "pl-a-energo-html-40b38",
+    "supplier": "А-Энерго",
+    "title": "Прайс-листы электротехнической продукции",
+    "category": "Электрика",
+    "format": "html",
+    "date": "2026-09-24",
+    "status": "актуален",
+    "access": "free",
+    "url": "https://almatyenergo.kz/price_lists",
+    "source_page": null,
+    "summary": "prices/summaries/pl-a-energo-html-40b38.md",
+    "groups": [
+      "Кабельные муфты КВТ",
+      "Кабельные муфты ЗЭТАРУС",
+      "Кабельные муфты ЭРГ",
+      "Кабельные муфты Zkabel"
+    ],
+    "path": "prices/kz/pl-a-energo-html-40b38.yaml"
+  },
+  {
     "id": "pl-elkabtreyd-undated-35ffc",
     "supplier": "ЭлКабТрейд",
     "title": "Прайс-лист ЭлКабТрейд",
@@ -3789,26 +3809,6 @@
       "FEREKS"
     ],
     "path": "prices/kz/pl-iek-kazahstan-html-a3cde.yaml"
-  },
-  {
-    "id": "pl-a-energo-html-40b38",
-    "supplier": "А-Энерго",
-    "title": "Прайс-листы электротехнической продукции",
-    "category": "Электрика",
-    "format": "html",
-    "date": null,
-    "status": "актуален",
-    "access": "free",
-    "url": "https://almatyenergo.kz/price_lists",
-    "source_page": null,
-    "summary": "prices/summaries/pl-a-energo-html-40b38.md",
-    "groups": [
-      "Кабельные муфты КВТ",
-      "Кабельные муфты ЗЭТАРУС",
-      "Кабельные муфты ЭРГ",
-      "Кабельные муфты Zkabel"
-    ],
-    "path": "prices/kz/pl-a-energo-html-40b38.yaml"
   },
   {
     "id": "pl-kazelektrokabel-undated-0b200",

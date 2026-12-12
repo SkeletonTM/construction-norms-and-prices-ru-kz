@@ -3,14 +3,15 @@ supplier: AHMAD-GROUP
 title: Прайс-листы отделочных материалов
 category: Разное
 format: html
-date: null
-status: актуален
+date: '2017-04-17'
+status: архив
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
+checked: '2026-12-13'
 url: https://ahmad.kz/price_lists
 source_page: null
-notes: Страница со списком прайс-листов; проверена 2026-12-07 (HTTP 200).
+notes: Страница со списком прайс-листов; проверена 2026-12-07 (HTTP 200). Дата раньше
+  2024 года, поэтому статус «архив».
 groups:
 - Аренда инструментов
 - Сэндвич-панели

@@ -2,7 +2,7 @@
 
 Сгенерировано из YAML-карточек командой `python3 scripts/build_price_index.py`. Правьте карточки, а не этот файл.
 
-Всего: **191** - актуальных: **162**, архивных: **29**; с ограниченным доступом: **4**.
+Всего: **191** - актуальных: **160**, архивных: **31**; с ограниченным доступом: **4**.
 
 Ссылки ведут на первоисточники. PDF и таблицы в репозитории не хранятся. Архивные прайсы и сметы помечены отдельно и не предназначены для текущих расчётов. Выжимки по группам - в `prices/summaries/`.
 
@@ -24,11 +24,11 @@
 
 | Поставщик | Прайс-лист | Группы | Дата | Формат | Доступ | Карточка |
 | --- | --- | --- | --- | --- | --- | --- |
+| Volokno | [Прайс-лист Volokno (оптический кабель)](<https://www.volokno.kz/price/>) | Волоконно-оптический кабель; Арматура для оптических сетей; СИП и арматура для СИП | 2026-12-07 | HTML | свободно | [карточка](kz/pl-volokno-html-950ce.yaml) · [выжимка](summaries/pl-volokno-html-950ce.md) |
 | Kaz Mega Vent | [Прайс-лист «Теплообменники»](<https://storage.kz.prom.st/344191_prajs_na_teploobmenniki_22.06.2023.pdf>) (архив) | Испарители фреоновые | 2023-06-22 | PDF | свободно | [карточка](kz/pl-kaz-mega-vent-2023-06-22-923b5.yaml) · [выжимка](summaries/pl-kaz-mega-vent-2023-06-22-923b5.md) |
 | VER | [Прайс-лист VER](<https://ver.kz/assets/template/files/price/pdf/prays.pdf>) | Минераловатные маты и плиты; XPS; Стеклоткани; +5 | - | PDF | свободно | [карточка](kz/pl-ver-undated-9dd37.yaml) · [выжимка](summaries/pl-ver-undated-9dd37.md) |
 | VER | [Прайс-лист VER](<https://ver.kz/assets/template/files/price/pdf/teploizolyacionnye-mineralovatnye-plity.pdf>) | Минераловатные плиты TECHNONICOL | - | PDF | свободно | [карточка](kz/pl-ver-undated-a6c3b.yaml) · [выжимка](summaries/pl-ver-undated-a6c3b.md) |
 | VER | [Прайс-лист VER](<https://ver.kz/assets/template/files/price/pdf/teplo-zvukoizolyacionnye-materialy.pdf>) | Тепло-звукоизоляционные материалы TECHNONICOL | - | PDF | свободно | [карточка](kz/pl-ver-undated-be044.yaml) · [выжимка](summaries/pl-ver-undated-be044.md) |
-| Volokno | [Прайс-лист Volokno (оптический кабель)](<https://www.volokno.kz/price/>) | Волоконно-оптический кабель; Арматура для оптических сетей; СИП и арматура для СИП | - | HTML | свободно | [карточка](kz/pl-volokno-html-950ce.yaml) · [выжимка](summaries/pl-volokno-html-950ce.md) |
 
 ## Инженерные системы (18)
 
@@ -137,11 +137,11 @@
 | SDA | [ПРАЙС-ЛИСТ от 26.03.2025г.](<https://shymkent.sda.kz/assets/files/price_pdf/260325_shymkent.pdf>) | Арматура; Балка; Швеллер; +3 | 2025-03-26 | PDF | свободно | [карточка](kz/pl-sda-2025-03-26-d0810.yaml) · [выжимка](summaries/pl-sda-2025-03-26-d0810.md) |
 | SDA | [Прайс-лист SDA](<https://baiserke.sda.kz/assets/files/price_pdf/260325_astana_2.pdf>) | Арматура; Катанка; Проволока; +4 | 2025-03-26 | PDF | свободно | [карточка](kz/pl-sda-2025-03-26-5ac47.yaml) · [выжимка](summaries/pl-sda-2025-03-26-5ac47.md) |
 | SDA | [Прайс-лист SDA (20.02.2025)](<https://karaganda.sda.kz/assets/files/price_pdf/200225_karaganda.pdf>) | Арматура; Катанка; Проволока; +4 | 2025-02-20 | PDF | свободно | [карточка](kz/pl-sda-2025-02-20-f049d.yaml) · [выжимка](summaries/pl-sda-2025-02-20-f049d.md) |
+| КазТемир | [Прайс-листы трубной продукции](<https://kaz-temir.kz/price-list/>) (архив) | Трубы | 2023-06-14 | HTML | свободно | [карточка](kz/pl-kaztemir-html-909da.yaml) · [выжимка](summaries/pl-kaztemir-html-909da.md) |
 | ТоргСтрой | [Прайс-лист ТоргСтрой (фиксаторы для арматуры)](<https://torgstroy.kz/assets/templates/images/pdf/price_fiksatory.pdf>) (архив) | Фиксаторы для арматуры; Труба пластиковая для опалубки; Уголок защитный | 2021-12-01 | PDF | свободно | [карточка](kz/pl-torgstroy-2021-12-01-e8ff0.yaml) · [выжимка](summaries/pl-torgstroy-2021-12-01-e8ff0.md) |
 | Darmetall | [Прайс-лист Darmetall](<https://darmetall.kz/darmetall-assets/prices/latest.pdf>) | Арматура; Балка; Проволока; +5 | - | PDF | свободно | [карточка](kz/pl-darmetall-undated-16bcb.yaml) · [выжимка](summaries/pl-darmetall-undated-16bcb.md) |
 | STMS | [ПОЛИМЕРНЫЕ ТРУБЫ](<http://stms.kz/d/55686/d/prays-shlangi.pdf>) | Полимерные трубы; Гибкая подводка | - | PDF | свободно | [карточка](kz/pl-stms-undated-4c82e.yaml) · [выжимка](summaries/pl-stms-undated-4c82e.md) |
 | КазМет-Терминал | [Прайс-лист — ТОО «КазМет-Терминал»](<https://kazterminal.kz/price.pdf>) | Листы горячекатаные; Труба профильная; Профлист оцинкованный | - | PDF | свободно | [карточка](kz/pl-kazmet-terminal-undated-ad613.yaml) · [выжимка](summaries/pl-kazmet-terminal-undated-ad613.md) |
-| КазТемир | [Прайс-листы трубной продукции](<https://kaz-temir.kz/price-list/>) | Трубы | - | HTML | свободно | [карточка](kz/pl-kaztemir-html-909da.yaml) · [выжимка](summaries/pl-kaztemir-html-909da.md) |
 
 ## Окна и двери (1)
 
@@ -193,9 +193,9 @@
 | Bitum | [Прайс-лист Bitum (Астана)](<http://bitum.kz/wp-content/uploads/2021/08/%D0%9F%D1%80%D0%B0%D0%B9%D1%81-%D0%9F%D0%A1%D0%91-01.08.2021%D0%B3.AST_.pdf>) (архив) | Битумно-полимерные рулонные материалы; Мастика гидроизоляционная | 2021-08-01 | PDF | свободно | [карточка](kz/pl-bitum-2021-08-01-9e29a.yaml) · [выжимка](summaries/pl-bitum-2021-08-01-9e29a.md) |
 | Amanat 2040 | [Прайс-лист Amanat 2040](<https://amanat2040.kz/wp-content/uploads/2019/07/%D0%9F%D1%80%D0%B0%D0%B9%D1%81-1.pdf>) (архив) | Антикоррозионные грунт-краски CUMIXAN | 2019-07-20 | PDF | свободно | [карточка](kz/pl-amanat-2040-undated-18f53.yaml) · [выжимка](summaries/pl-amanat-2040-undated-18f53.md) |
 | Arriane Trade | [ТОО «Arriane Trade»](<https://arrianetrade.kz/assets/prices/617-188-nordside_ru.pdf>) (архив) | Виниловый сайдинг; Софит; Планки и углы | 2018-05-14 | PDF | свободно | [карточка](kz/pl-arriane-trade-undated-d230b.yaml) · [выжимка](summaries/pl-arriane-trade-undated-d230b.md) |
+| AHMAD-GROUP | [Прайс-листы отделочных материалов](<https://ahmad.kz/price_lists>) (архив) | Аренда инструментов; Сэндвич-панели; Шумозащитные экраны; +2 | 2017-04-17 | HTML | свободно | [карточка](kz/pl-ahmad-group-html-64c80.yaml) · [выжимка](summaries/pl-ahmad-group-html-64c80.md) |
 | infopark.kz | [Прайс-лист infopark.kz (2014)](<https://www.infopark.kz/sites/infopark/files/attachments/price_list_mutlu_2014_vse_poyasnenie_0.pdf>) (архив) | Клей плиточный MUTLU; Клей для газоблоков MUTLU; Штукатурка MUTLU; +1 | 2014 | PDF | свободно | [карточка](kz/pl-infopark.kz-2014-7089b.yaml) · [выжимка](summaries/pl-infopark.kz-2014-7089b.md) |
 | AHMAD-GROUP | [Прайс-лист AHMAD-GROUP](<https://storage.kz.prom.st/97544_prajs_list_alma_profile.xls>) | Металлочерепица; Сайдинг; Гибкая черепица; +3 | - | XLS | свободно | [карточка](kz/pl-ahmad-group-undated-851c0.yaml) · [выжимка](summaries/pl-ahmad-group-undated-851c0.md) |
-| AHMAD-GROUP | [Прайс-листы отделочных материалов](<https://ahmad.kz/price_lists>) | Аренда инструментов; Сэндвич-панели; Шумозащитные экраны; +2 | - | HTML | свободно | [карточка](kz/pl-ahmad-group-html-64c80.yaml) · [выжимка](summaries/pl-ahmad-group-html-64c80.md) |
 | KDS | [Прайс-лист «Каталог»](<https://storage.kz.prom.st/458179_prais_szhatyj.pdf>) | Бумажная продукция; Профессиональная химия; Прачечная | - | PDF | свободно | [карточка](kz/pl-kds-undated-291b7.yaml) · [выжимка](summaries/pl-kds-undated-291b7.md) |
 | PipePlast | [Прайс-лист Pipe-Plast](<https://pipe-plast.kz/docs/price-water-gas.pdf>) | Полиэтиленовые трубы | - | PDF | свободно | [карточка](kz/pl-pipe-plast.kz-undated-d6013.yaml) · [выжимка](summaries/pl-pipe-plast.kz-undated-d6013.md) |
 | Plastcom | [Прайс-лист Plastcom](<https://www.plastcom.kz/ppk/load/price_new.xls>) | Канализация; ПНД; Сэндвич; +2 | - | XLS | свободно | [карточка](kz/pl-plastcom.kz-undated-afc2a.yaml) · [выжимка](summaries/pl-plastcom.kz-undated-afc2a.md) |
@@ -270,11 +270,11 @@
 | Поставщик | Прайс-лист | Группы | Дата | Формат | Доступ | Карточка |
 | --- | --- | --- | --- | --- | --- | --- |
 | А-Энерго | [Прайс-лист А-Энерго](<https://storage.kz.prom.st/517398_prajs_dlya_klienta_op_ot_24.09.26.xlsx>) | Кабельные муфты КВТ; Кабельные муфты ЗЭТАРУС; Кабельные муфты ЭРГ; +3 | 2026-09-24 | XLSX | свободно | [карточка](kz/pl-a-energo-2026-09-24-02d80.yaml) · [выжимка](summaries/pl-a-energo-2026-09-24-02d80.md) |
+| А-Энерго | [Прайс-листы электротехнической продукции](<https://almatyenergo.kz/price_lists>) | Кабельные муфты КВТ; Кабельные муфты ЗЭТАРУС; Кабельные муфты ЭРГ; +1 | 2026-09-24 | HTML | свободно | [карточка](kz/pl-a-energo-html-40b38.yaml) · [выжимка](summaries/pl-a-energo-html-40b38.md) |
 | ЭлКабТрейд | [Прайс-лист ЭлКабТрейд](<https://elcabtrade.kz/wp-content/uploads/2026/04/%D0%9F%D1%80%D0%B0%D0%B9%D1%81-%D0%AD%D0%BB%D0%9A%D0%B0%D0%B1%D0%A2%D1%80%D0%B5%D0%B9%D0%B4.pdf>) | АСБл; АПвПу; АВБШВ; +1 | 2026-04-27 | PDF | свободно | [карточка](kz/pl-elkabtreyd-undated-35ffc.yaml) · [выжимка](summaries/pl-elkabtreyd-undated-35ffc.md) |
 | ЭлКабТрейд | [Прайс-лист ЭлКабТрейд (2022-12-12)](<https://elcabtrade.kz/wp-content/uploads/2022/12/%D0%9F%D1%80%D0%B0%D0%B9%D1%81-%D0%AD%D0%BB%D0%9A%D0%B0%D0%B1%D0%A2%D1%80%D0%B5%D0%B9%D0%B4-12.12.2022.pdf>) (архив) | АВВГ; ВВГ/ВВГнг; ВБШв/ВБШВ нг; +3 | 2022-12-12 | PDF | свободно | [карточка](kz/pl-elkabtreyd-2022-12-12-55ed7.yaml) · [выжимка](summaries/pl-elkabtreyd-2022-12-12-55ed7.md) |
 | Kaz Mega Vent | [Прайс-лист «Кабельные лотки»](<https://storage.kz.prom.st/174780_prajs_list_na_kabelnye_lotki_2020.pdf>) (архив) | Кабельные лотки; Комплектующие для кабельных лотков; Подвесные элементы | 2020 | PDF | свободно | [карточка](kz/pl-kaz-mega-vent-2020-7a5b8.yaml) · [выжимка](summaries/pl-kaz-mega-vent-2020-7a5b8.md) |
 | IEK Казахстан | [Прайс-лист IEK](<https://iek.kz/products/price/>) | ACB ARMAT; ACB MASTER; FORMAT; +5 | - | HTML | свободно | [карточка](kz/pl-iek-kazahstan-html-a3cde.yaml) · [выжимка](summaries/pl-iek-kazahstan-html-a3cde.md) |
-| А-Энерго | [Прайс-листы электротехнической продукции](<https://almatyenergo.kz/price_lists>) | Кабельные муфты КВТ; Кабельные муфты ЗЭТАРУС; Кабельные муфты ЭРГ; +1 | - | HTML | свободно | [карточка](kz/pl-a-energo-html-40b38.yaml) · [выжимка](summaries/pl-a-energo-html-40b38.md) |
 | КазЭлектроКабель | [Прайс-лист КазЭлектроКабель](<https://kazelektrokabel.kz/assets/uploads/price.xlsx>) | Алюминиевые провода; Провода медные; СИП и арматура для СИП; +5 | - | XLSX | свободно | [карточка](kz/pl-kazelektrokabel-undated-0b200.yaml) · [выжимка](summaries/pl-kazelektrokabel-undated-0b200.md) |
 
 ## Источники

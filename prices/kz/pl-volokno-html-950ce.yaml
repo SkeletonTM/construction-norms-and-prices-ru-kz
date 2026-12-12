@@ -3,11 +3,11 @@ supplier: Volokno
 title: Прайс-лист Volokno (оптический кабель)
 category: Изоляция
 format: html
-date: null
+date: '2026-12-07'
 status: актуален
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
+checked: '2026-12-13'
 url: https://www.volokno.kz/price/
 source_page: null
 notes: Страница со списком прайс-листов; проверена 2026-12-07 (HTTP 200).

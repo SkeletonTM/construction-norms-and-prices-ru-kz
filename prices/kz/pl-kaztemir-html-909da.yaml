@@ -3,14 +3,15 @@ supplier: КазТемир
 title: Прайс-листы трубной продукции
 category: Металлопрокат
 format: html
-date: null
-status: актуален
+date: '2023-06-14'
+status: архив
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
+checked: '2026-12-13'
 url: https://kaz-temir.kz/price-list/
 source_page: null
-notes: Страница со списком прайс-листов; проверена 2026-12-07 (HTTP 200).
+notes: Страница со списком прайс-листов; проверена 2026-12-07 (HTTP 200). Дата раньше
+  2024 года, поэтому статус «архив».
 groups:
 - Трубы
 summary: prices/summaries/pl-kaztemir-html-909da.md

@@ -2,10 +2,10 @@
 
 - Поставщик: А-Энерго
 - Категория: Электрика
-- Дата: не указана
+- Дата: 2026-09-24
 - Формат: HTML
 - Источник: [https://almatyenergo.kz/price_lists](https://almatyenergo.kz/price_lists)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-13
 - Карточка: [pl-a-energo-html-40b38](../kz/pl-a-energo-html-40b38.yaml)
 
 ## Группы

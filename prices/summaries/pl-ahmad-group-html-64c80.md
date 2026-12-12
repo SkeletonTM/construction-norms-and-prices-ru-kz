@@ -2,10 +2,10 @@
 
 - Поставщик: AHMAD-GROUP
 - Категория: Разное
-- Дата: не указана
+- Дата: 2017-04-17
 - Формат: HTML
 - Источник: [https://ahmad.kz/price_lists](https://ahmad.kz/price_lists)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-13
 - Карточка: [pl-ahmad-group-html-64c80](../kz/pl-ahmad-group-html-64c80.yaml)
 
 ## Группы
