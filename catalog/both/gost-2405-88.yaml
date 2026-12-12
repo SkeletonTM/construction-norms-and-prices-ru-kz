@@ -1,7 +1,7 @@
 id: gost-2405-88
 summary: docs/summaries/gost-2405-88.md
 kind: ГОСТ
-number: "2405-88"
+number: 2405-88
 title: Манометры, вакуумметры, мановакуумметры, напоромеры, тягомеры и тягонапоромеры.
   Общие технические условия
 jurisdiction: both
@@ -13,13 +13,15 @@ enacted_by: постановление Госстандарта СССР от 23
 notes: 'В РФ и РК действует с 01.07.1989. Заменяет ГОСТ 13717-84 в части манометров,
   вакуумметров, мановакуумметров, напоромеров, тягомеров и тягонапоромеров. В АГСК-3
   диапазона 0-1 МПа нет: позицию спецификации нужно проверять отдельно.'
-updated: '2026-12-01'
+updated: '2026-12-12'
 sources:
+- url: https://protect.gost.ru/gost/details/df793cde-98d0-4992-9231-681fbf566d52
+  kind: статус
 - url: https://new-shop.ksm.kz/catalog/document/18175/
   kind: статус
 - url: https://files.stroyinf.ru/Index/38/38756.htm
   kind: статус
 - url: https://prg.kz/Document/?doc_id=30483985
   kind: текст
-source_checked: '2026-12-01'
+source_checked: '2026-12-12'
 checked_by: OpenHands automation
