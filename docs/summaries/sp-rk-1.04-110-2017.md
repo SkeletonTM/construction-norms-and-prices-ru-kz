@@ -52,3 +52,5 @@
 ## Реквизиты и ссылки из карточки
 
 - [статус](https://prg.kz/document/?doc_id=34201690)
+
+- Полный PDF (официальное издание КазСтандарта): https://new-shop.ksm.kz/media/egfntd/ntdgo/SP_RK_1.04-110-2017.pdf

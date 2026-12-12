@@ -29,3 +29,5 @@
 
 - [текст](https://prg.kz/document/?doc_id=35719735)
 - [приказ](https://prg.kz/document/?doc_id=31682327)
+
+- Полный PDF (официальное издание КазСтандарта): https://new-shop.ksm.kz/media/egfntd/ntdgo/4_01_02_2013.pdf

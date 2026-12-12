@@ -42,3 +42,5 @@
 
 - [статус](https://prg.kz/document/?doc_id=35983047)
 - [приказ](https://prg.kz/document/?doc_id=37807474)
+
+- Полный PDF (официальное издание КазСтандарта): https://new-shop.ksm.kz/media/egfntd/ntdgo/%D0%A1%D0%9D_%D0%A0%D0%9A_3.02-01-2023_2.pdf

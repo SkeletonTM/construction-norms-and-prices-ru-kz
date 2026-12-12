@@ -98,3 +98,5 @@
 - [текст](https://prg.kz/document/?doc_id=39989805)
 - [текст](https://new-shop.ksm.kz/media/egfntd/ntdgo/2_02_02_2023.pdf)
 - [приказ](https://prg.kz/document/?doc_id=35152315)
+
+- Полный PDF (официальное издание КазСтандарта): https://new-shop.ksm.kz/media/egfntd/ntdgo/%D0%A1%D0%9D_%D0%A0%D0%9A_2.02-02-2023.pdf

@@ -43,3 +43,5 @@
 
 - [текст](https://prg.kz/document/?doc_id=35664024)
 - [приказ](https://prg.kz/document/?doc_id=31682327)
+
+- Полный PDF (официальное издание КазСтандарта, 89 стр., с изменениями на 19.06.2024): https://new-shop.ksm.kz/media/egfntd/ntdgo/4_02_01_2011.pdf

@@ -39,3 +39,5 @@
 ## Реквизиты и ссылки из карточки
 
 - [статус](https://prg.kz/document/?doc_id=36832805)
+
+- Полный PDF (официальное издание КазСтандарта): https://new-shop.ksm.kz/media/egfntd/ntdgo/2_04_02_2011.pdf

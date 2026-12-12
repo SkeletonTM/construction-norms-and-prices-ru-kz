@@ -24,3 +24,5 @@
 
 - [статус](https://prg.kz/Document/?doc_id=37761798)
 - [приказ](https://prg.kz/Document/?doc_id=36390410)
+
+- Полный PDF (официальное издание КазСтандарта): https://new-shop.ksm.kz/media/egfntd/ntdgo/%D0%A1%D0%9D_%D0%A0%D0%9A_3.06012011.pdf

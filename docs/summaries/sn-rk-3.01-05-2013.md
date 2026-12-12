@@ -66,3 +66,5 @@
 
 - [статус](https://prg.kz/document/?doc_id=35998562)
 - [текст](https://arai.build/ru/norms/kz/sn-rk-3.01-05-2013)
+
+- Полный PDF (официальное издание КазСтандарта): https://new-shop.ksm.kz/media/egfntd/ntdgo/3_01_05_2013.pdf

@@ -79,3 +79,5 @@
 
 - [статус](https://prg.kz/document/?doc_id=36475085)
 - [текст](https://prg.kz/m/amp/document/36335027/)
+
+- Полный PDF (официальное издание КазСтандарта): https://new-shop.ksm.kz/media/egfntd/ntdgo/SP_RK_1.02-116-2018.pdf

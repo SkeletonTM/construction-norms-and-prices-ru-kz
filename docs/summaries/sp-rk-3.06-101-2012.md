@@ -97,3 +97,5 @@
 - [статус](https://prg.kz/document/?doc_id=39387280)
 - [приказ](https://prg.kz/Document/?doc_id=36390410)
 - [текст](https://new-shop.ksm.kz/media/egfntd/ntdgo/SP_RK_3.06-101-2012.pdf)
+
+- Полный PDF (официальное издание КазСтандарта): https://new-shop.ksm.kz/media/egfntd/ntdgo/%D0%A1%D0%9F_%D0%A0%D0%9A_3.06-101-2012.pdf

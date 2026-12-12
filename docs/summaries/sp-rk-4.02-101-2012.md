@@ -48,3 +48,5 @@
 
 - [текст](https://prg.kz/document/?doc_id=36515945)
 - [приказ](https://prg.kz/document/?doc_id=31682327)
+
+- Полный PDF (официальное издание КазСтандарта): https://new-shop.ksm.kz/media/egfntd/ntdgo/SP_RK_4.02-101-2012.pdf

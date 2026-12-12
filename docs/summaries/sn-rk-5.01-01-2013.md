@@ -42,3 +42,5 @@
 
 - [статус](https://prg.kz/document/?doc_id=32811733)
 - [магазин](https://new-shop.ksm.kz/egfntd/ntdgo/kds/)
+
+- Полный PDF (официальное издание КазСтандарта): https://new-shop.ksm.kz/media/egfntd/ntdgo/5_01_01_2013.pdf

@@ -38,3 +38,5 @@
 
 - [статус](https://prg.kz/Document/?doc_id=32604595)
 - [приказ](https://adilet.zan.kz/rus/docs/W17NB312_11/info)
+
+- Полный PDF (официальное издание КазСтандарта): https://new-shop.ksm.kz/media/egfntd/ntdgo/SP_RK_1.02-111-2017.pdf

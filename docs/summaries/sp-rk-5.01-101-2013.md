@@ -56,3 +56,5 @@
 ## Реквизиты и ссылки из карточки
 
 - [текст](https://prg.kz/document/?doc_id=34578484)
+
+- Полный PDF (официальное издание КазСтандарта): https://new-shop.ksm.kz/media/egfntd/ntdgo/SP_RK_5.01-101-2013.pdf

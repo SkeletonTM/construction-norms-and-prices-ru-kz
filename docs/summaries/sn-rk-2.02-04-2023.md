@@ -33,3 +33,5 @@
 
 - [статус](https://prg.kz/Document/?doc_id=32826486)
 - [текст](https://prg.kz/m/amp/document/36325635/)
+
+- Полный PDF (официальное издание КазСтандарта): https://new-shop.ksm.kz/media/egfntd/ntdgo/2_02_04_2023.pdf

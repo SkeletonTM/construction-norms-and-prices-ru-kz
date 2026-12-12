@@ -49,3 +49,5 @@
 ## Реквизиты и ссылки из карточки
 
 - [текст](https://prg.kz/document/?doc_id=39220052)
+
+- Полный PDF (официальное издание КазСтандарта): https://new-shop.ksm.kz/media/egfntd/ntdgo/%D0%A1%D0%9F_%D0%A0%D0%9A_3.02-107-2014_80%D0%BD%D0%BA.pdf

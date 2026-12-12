@@ -97,3 +97,5 @@
 - [статус](https://prg.kz/document/?doc_id=33641039)
 - [приказ](https://prg.kz/document/?doc_id=36605503)
 - [текст](https://new-shop.ksm.kz/media/egfntd/ntdgo/СН_РК_1.02-03-2022_с_изм.pdf)
+
+- Полный PDF (официальное издание КазСтандарта): https://new-shop.ksm.kz/media/egfntd/ntdgo/%D0%A1%D0%9D_%D0%A0%D0%9A_1.02-03-2022_%D1%81_%D0%B8%D0%B7%D0%BC.pdf

@@ -45,3 +45,5 @@
 ## Реквизиты и ссылки из карточки
 
 - [текст](https://prg.kz/document/?doc_id=34068595)
+
+- Полный PDF (официальное издание КазСтандарта): https://new-shop.ksm.kz/media/egfntd/ntdgo/SP_RK_3.02-109-2012.pdf

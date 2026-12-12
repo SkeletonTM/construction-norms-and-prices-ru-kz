@@ -49,3 +49,5 @@
 
 - [статус](https://prg.kz/Document/?doc_id=34965974)
 - [статус](https://new-shop.ksm.kz/egfntd/ntdgo/kds/)
+
+- Полный PDF (официальное издание КазСтандарта): https://new-shop.ksm.kz/media/egfntd/ntdgo/SP_RK_4.02-106-2013.pdf

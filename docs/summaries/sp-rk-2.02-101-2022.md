@@ -44,3 +44,5 @@
 - [статус](https://prg.kz/document/?doc_id=33195180)
 - [текст](https://prg.kz/m/amp/document/38278021/)
 - [приказ](https://prg.kz/document/?doc_id=37807474)
+
+- Полный PDF (официальное издание КазСтандарта): https://new-shop.ksm.kz/media/egfntd/ntdgo/SP_RK_2.02-101-2022.pdf
