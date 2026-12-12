@@ -24,8 +24,6 @@ sources:
   kind: статус
 - url: https://prg.kz/document/?doc_id=36605503
   kind: приказ
-- url: https://new-shop.ksm.kz/media/egfntd/ntdgo/СН_РК_1.02-03-2022_с_изм.pdf
-  kind: текст
 - url: https://new-shop.ksm.kz/media/egfntd/ntdgo/%D0%A1%D0%9D_%D0%A0%D0%9A_1.02-03-2022_%D1%81_%D0%B8%D0%B7%D0%BC.pdf
   kind: текст
 source_checked: '2026-12-12'
