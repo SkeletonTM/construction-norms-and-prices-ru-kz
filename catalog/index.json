@@ -350,7 +350,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2008-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-30011.1-2003.yaml"
   },
@@ -395,7 +395,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2013-10-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-31938-2012.yaml"
   },
@@ -410,7 +410,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2022-06-06",
     "superseded_by": null,
     "path": "catalog/kz/gost-34655-2020.yaml"
   },
@@ -425,7 +425,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2004-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-5762-2002.yaml"
   },
@@ -440,7 +440,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2020-08-15",
     "superseded_by": null,
     "path": "catalog/kz/gost-13547-2015.yaml"
   },
@@ -471,7 +471,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2020-08-10",
     "superseded_by": null,
     "path": "catalog/kz/gost-34290-2017.yaml"
   },
@@ -487,7 +487,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2020-08-10",
     "superseded_by": null,
     "path": "catalog/kz/gost-34292-2017.yaml"
   },
@@ -502,7 +502,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2018-04-15",
     "superseded_by": null,
     "path": "catalog/kz/gost-9544-2015.yaml"
   },
@@ -517,7 +517,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2020-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-12.2.063-2015.yaml"
   },
@@ -532,7 +532,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1977-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-5457-75.yaml"
   },
@@ -547,7 +547,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1992-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-1209-90.yaml"
   },
@@ -562,7 +562,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1975-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-1320-74.yaml"
   },
@@ -577,7 +577,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1975-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-19425-74.yaml"
   },
@@ -592,7 +592,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1988-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-4981-87.yaml"
   },
@@ -607,7 +607,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2017-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-20372-2015.yaml"
   },
@@ -638,7 +638,7 @@
       "gaz"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1985-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-15860-84.yaml"
   },
@@ -714,7 +714,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1979-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-482-77.yaml"
   },
@@ -729,7 +729,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2018-08-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-26633-2015.yaml"
   },
@@ -744,7 +744,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2025-07-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-1274-2024.yaml"
   },
@@ -759,7 +759,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2014-07-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-1373-2013.yaml"
   },
@@ -774,7 +774,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2008-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-1551-2006.yaml"
   },
@@ -789,7 +789,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1976-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-9812-74.yaml"
   },
@@ -804,7 +804,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1977-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-9548-74.yaml"
   },
@@ -866,7 +866,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2023-03-10",
     "superseded_by": null,
     "path": "catalog/kz/gost-13579-2018.yaml"
   },
@@ -881,7 +881,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2025-06-20",
     "superseded_by": null,
     "path": "catalog/kz/gost-17079-2021.yaml"
   },
@@ -896,7 +896,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2024-06-20",
     "superseded_by": null,
     "path": "catalog/kz/gost-23747-2015.yaml"
   },
@@ -911,7 +911,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2024-06-20",
     "superseded_by": null,
     "path": "catalog/kz/gost-31173-2016.yaml"
   },
@@ -926,7 +926,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1990-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-21520-89.yaml"
   },
@@ -956,7 +956,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2024-06-20",
     "superseded_by": null,
     "path": "catalog/kz/gost-21519-2022.yaml"
   },
@@ -971,7 +971,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-11530-2014.yaml"
   },
@@ -986,7 +986,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-16017-2014.yaml"
   },
@@ -1001,7 +1001,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-16016-2014.yaml"
   },
@@ -1016,7 +1016,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1974-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-799-73.yaml"
   },
@@ -1031,7 +1031,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1972-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-7805-70.yaml"
   },
@@ -1046,7 +1046,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1991-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-28778-90.yaml"
   },
@@ -1061,7 +1061,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-8816-2014.yaml"
   },
@@ -1106,7 +1106,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-28450-2014.yaml"
   },
@@ -1121,7 +1121,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1995-04-27",
     "superseded_by": null,
     "path": "catalog/kz/gost-23779-95.yaml"
   },
@@ -1136,7 +1136,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1983-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-24814-81.yaml"
   },
@@ -1151,7 +1151,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1992-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-11442-90.yaml"
   },
@@ -1166,7 +1166,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1968-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-12865-67.yaml"
   },
@@ -1181,7 +1181,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1992-03-13",
     "superseded_by": null,
     "path": "catalog/kz/gost-21984-76.yaml"
   },
@@ -1196,7 +1196,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1988-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-27242-87.yaml"
   },
@@ -1211,7 +1211,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1984-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-25116-82.yaml"
   },
@@ -1288,7 +1288,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1974-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-6709-72.yaml"
   },
@@ -1303,7 +1303,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1985-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-2874-82.yaml"
   },
@@ -1334,7 +1334,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1981-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-3022-80.yaml"
   },
@@ -1365,7 +1365,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-2538-2014.yaml"
   },
@@ -1425,7 +1425,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2019-02-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-31174-2017.yaml"
   },
@@ -1440,7 +1440,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2019-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-30850.2.1-2002.yaml"
   },
@@ -1455,7 +1455,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1987-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-18397-86.yaml"
   },
@@ -1470,7 +1470,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2020-08-15",
     "superseded_by": null,
     "path": "catalog/kz/gost-125-2018.yaml"
   },
@@ -1485,7 +1485,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1992-03-13",
     "superseded_by": null,
     "path": "catalog/kz/gost-11881-76.yaml"
   },
@@ -1532,7 +1532,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2023-11-08",
     "superseded_by": null,
     "path": "catalog/kz/gost-34858-2022.yaml"
   },
@@ -1547,7 +1547,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-16018-2014.yaml"
   },
@@ -1562,7 +1562,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1977-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-283-75.yaml"
   },
@@ -1623,7 +1623,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1987-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-8220-85.yaml"
   },
@@ -1638,7 +1638,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1987-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-7415-86.yaml"
   },
@@ -1653,7 +1653,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1983-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-23469.0-81.yaml"
   },
@@ -1668,7 +1668,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1992-06-04",
     "superseded_by": null,
     "path": "catalog/kz/gost-3226-93.yaml"
   },
@@ -1731,7 +1731,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1982-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-9109-81.yaml"
   },
@@ -1747,7 +1747,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2004-09-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-gost-r-51693-2003.yaml"
   },
@@ -1762,7 +1762,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1978-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-12707-77.yaml"
   },
@@ -1777,7 +1777,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1989-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-6629-88.yaml"
   },
@@ -1792,7 +1792,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1993-02-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-943-92.yaml"
   },
@@ -1807,7 +1807,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1987-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-8050-85.yaml"
   },
@@ -1822,7 +1822,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1986-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-26020-83.yaml"
   },
@@ -1837,7 +1837,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1981-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-24137-80.yaml"
   },
@@ -1853,7 +1853,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1989-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-8242-88.yaml"
   },
@@ -1868,7 +1868,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2001-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-17380-2001.yaml"
   },
@@ -1883,7 +1883,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2004-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-17375-2001.yaml"
   },
@@ -1898,7 +1898,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2001-11-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-17378-2001.yaml"
   },
@@ -1913,7 +1913,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2001-11-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-17376-2001.yaml"
   },
@@ -1944,7 +1944,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2012-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-2066-2010.yaml"
   },
@@ -1959,7 +1959,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2017-02-06",
     "superseded_by": null,
     "path": "catalog/kz/gost-32955-2014.yaml"
   },
@@ -1974,7 +1974,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2018-02-22",
     "superseded_by": null,
     "path": "catalog/kz/gost-32948-2014.yaml"
   },
@@ -1989,7 +1989,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2017-04-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-33387-2015.yaml"
   },
@@ -2036,7 +2036,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1994-10-21",
     "superseded_by": null,
     "path": "catalog/kz/gost-9620-94.yaml"
   },
@@ -2051,7 +2051,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1990-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-3243-88.yaml"
   },
@@ -2066,7 +2066,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2017-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-9.602-2016.yaml"
   },
@@ -2221,7 +2221,7 @@
       "elektro"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2023-11-27",
     "superseded_by": null,
     "path": "catalog/kz/gost-22483-2021.yaml"
   },
@@ -2236,7 +2236,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1993-10-21",
     "superseded_by": null,
     "path": "catalog/kz/gost-3706-93.yaml"
   },
@@ -2267,7 +2267,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2014-10-03",
     "superseded_by": null,
     "path": "catalog/kz/gost-5089-2011.yaml"
   },
@@ -2282,7 +2282,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2014-10-13",
     "superseded_by": null,
     "path": "catalog/kz/gost-32496-2013.yaml"
   },
@@ -2373,7 +2373,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2022-12-19",
     "superseded_by": null,
     "path": "catalog/kz/gost-24547-2016.yaml"
   },
@@ -2452,7 +2452,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2021-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-9179-2018.yaml"
   },
@@ -2467,7 +2467,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1987-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-1692-85.yaml"
   },
@@ -2512,7 +2512,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2014-01-21",
     "superseded_by": null,
     "path": "catalog/kz/gost-23342-2012.yaml"
   },
@@ -2527,7 +2527,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2013-10-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-13015-2012.yaml"
   },
@@ -2543,7 +2543,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-10-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-32313-2011.yaml"
   },
@@ -2559,7 +2559,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2021-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-3619-2020.yaml"
   },
@@ -2574,7 +2574,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2009-07-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-gost-r-52132-2008.yaml"
   },
@@ -2590,7 +2590,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2023-12-15",
     "superseded_by": null,
     "path": "catalog/kz/gost-32310-2020.yaml"
   },
@@ -2605,7 +2605,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2019-04-15",
     "superseded_by": null,
     "path": "catalog/kz/gost-iso-8992-2015.yaml"
   },
@@ -2620,7 +2620,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1996-10-06",
     "superseded_by": null,
     "path": "catalog/kz/gost-1598-96.yaml"
   },
@@ -2635,7 +2635,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2024-06-20",
     "superseded_by": null,
     "path": "catalog/kz/gost-862.3-2020.yaml"
   },
@@ -2650,7 +2650,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1986-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-862.2-85.yaml"
   },
@@ -2680,7 +2680,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1979-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-2694-78.yaml"
   },
@@ -2695,7 +2695,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2003-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-19111-2001.yaml"
   },
@@ -2710,7 +2710,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1998-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-30493-96.yaml"
   },
@@ -2725,7 +2725,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2024-06-20",
     "superseded_by": null,
     "path": "catalog/kz/gost-5090-2016.yaml"
   },
@@ -2817,7 +2817,7 @@
       "special"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2020-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-30284-2017.yaml"
   },
@@ -2832,7 +2832,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1980-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-5862-79.yaml"
   },
@@ -2847,7 +2847,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1980-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-13871-78.yaml"
   },
@@ -2862,7 +2862,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1987-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-19797-85.yaml"
   },
@@ -2877,7 +2877,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1983-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-25073-81.yaml"
   },
@@ -2892,7 +2892,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1987-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-20454-85.yaml"
   },
@@ -2907,7 +2907,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1992-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-28856-90.yaml"
   },
@@ -2922,7 +2922,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1993-02-18",
     "superseded_by": null,
     "path": "catalog/kz/gost-1232-93.yaml"
   },
@@ -2937,7 +2937,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1997-11-22",
     "superseded_by": null,
     "path": "catalog/kz/gost-30531-97.yaml"
   },
@@ -2952,7 +2952,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1996-10-06",
     "superseded_by": null,
     "path": "catalog/kz/gost-8608-96.yaml"
   },
@@ -3122,7 +3122,7 @@
       "elektro"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2014-07-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-2338-2013.yaml"
   },
@@ -3138,7 +3138,7 @@
       "elektro"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2022-12-19",
     "superseded_by": null,
     "path": "catalog/kz/gost-24334-2020.yaml"
   },
@@ -3154,7 +3154,7 @@
       "elektro"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1973-02-08",
     "superseded_by": null,
     "path": "catalog/kz/gost-18410-73.yaml"
   },
@@ -3184,7 +3184,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1993-02-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-945-92.yaml"
   },
@@ -3199,7 +3199,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2015-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-4001-2013.yaml"
   },
@@ -3214,7 +3214,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1992-06-04",
     "superseded_by": null,
     "path": "catalog/kz/gost-30055-93.yaml"
   },
@@ -3229,7 +3229,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1969-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-13840-68.yaml"
   },
@@ -3244,7 +3244,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2011-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-r-53772-2010.yaml"
   },
@@ -3259,7 +3259,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1993-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-3241-91.yaml"
   },
@@ -3274,7 +3274,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1992-03-13",
     "superseded_by": null,
     "path": "catalog/kz/gost-6254-85.yaml"
   },
@@ -3289,7 +3289,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1995-04-27",
     "superseded_by": null,
     "path": "catalog/kz/gost-2850-95.yaml"
   },
@@ -3304,7 +3304,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1995-10-12",
     "superseded_by": null,
     "path": "catalog/kz/gost-30136-95.yaml"
   },
@@ -3319,7 +3319,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1983-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-9077-82.yaml"
   },
@@ -3334,7 +3334,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2014-01-21",
     "superseded_by": null,
     "path": "catalog/kz/gost-530-2012.yaml"
   },
@@ -3349,7 +3349,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1992-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-474-90.yaml"
   },
@@ -3364,7 +3364,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2020-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-3370-2019.yaml"
   },
@@ -3379,7 +3379,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-379-2015.yaml"
   },
@@ -3394,7 +3394,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1980-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-5583-78.yaml"
   },
@@ -3409,7 +3409,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2009-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-5761-2005.yaml"
   },
@@ -3439,7 +3439,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2010-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-31294-2005.yaml"
   },
@@ -3455,7 +3455,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2021-10-22",
     "superseded_by": null,
     "path": "catalog/kz/gost-34288-2017.yaml"
   },
@@ -3470,7 +3470,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2010-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-12893-2005.yaml"
   },
@@ -3485,7 +3485,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1979-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-2199-78.yaml"
   },
@@ -3500,7 +3500,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-33186-2014.yaml"
   },
@@ -3515,7 +3515,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-22343-2014.yaml"
   },
@@ -3530,7 +3530,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2022-12-19",
     "superseded_by": null,
     "path": "catalog/kz/gost-32972-2014.yaml"
   },
@@ -3545,7 +3545,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-18979-2014.yaml"
   },
@@ -3560,7 +3560,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2017-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-25628.1-2016.yaml"
   },
@@ -3575,7 +3575,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1981-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-23899-79.yaml"
   },
@@ -3590,7 +3590,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1988-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-27036-86.yaml"
   },
@@ -3605,7 +3605,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2019-06-28",
     "superseded_by": null,
     "path": "catalog/kz/gost-r-50671-94.yaml"
   },
@@ -3620,7 +3620,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1981-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-15581-80.yaml"
   },
@@ -3635,7 +3635,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2019-09-27",
     "superseded_by": null,
     "path": "catalog/kz/gost-8020-2016.yaml"
   },
@@ -3710,7 +3710,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2015-09-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-2598-2015.yaml"
   },
@@ -3725,7 +3725,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2022-09-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-23118-2019.yaml"
   },
@@ -3756,7 +3756,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2021-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-3445-2019.yaml"
   },
@@ -3771,7 +3771,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2006-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-31231-2004.yaml"
   },
@@ -3786,7 +3786,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1985-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-4682-84.yaml"
   },
@@ -3801,7 +3801,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-5812-2014.yaml"
   },
@@ -3846,7 +3846,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2004-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-30735-2001.yaml"
   },
@@ -3861,7 +3861,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1992-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-28343-89.yaml"
   },
@@ -3891,7 +3891,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1972-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-10503-71.yaml"
   },
@@ -3906,7 +3906,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2019-04-15",
     "superseded_by": null,
     "path": "catalog/kz/gost-31559-2012.yaml"
   },
@@ -3968,7 +3968,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1980-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-5631-79.yaml"
   },
@@ -3983,7 +3983,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1976-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-1709-75.yaml"
   },
@@ -3999,7 +3999,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2015-06-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-32304-2013.yaml"
   },
@@ -4014,7 +4014,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1975-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-3560-73.yaml"
   },
@@ -4029,7 +4029,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2020-08-15",
     "superseded_by": null,
     "path": "catalog/kz/gost-9462-2016.yaml"
   },
@@ -4044,7 +4044,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2024-06-20",
     "superseded_by": null,
     "path": "catalog/kz/gost-9463-2016.yaml"
   },
@@ -4075,7 +4075,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1980-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-14632-79.yaml"
   },
@@ -4091,7 +4091,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2024-06-20",
     "superseded_by": null,
     "path": "catalog/kz/gost-7251-2016.yaml"
   },
@@ -4121,7 +4121,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2017-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-2616-2015.yaml"
   },
@@ -4136,7 +4136,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1991-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-9559-89.yaml"
   },
@@ -4151,7 +4151,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1978-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-8568-77.yaml"
   },
@@ -4181,7 +4181,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2014-01-21",
     "superseded_by": null,
     "path": "catalog/kz/gost-18124-2012.yaml"
   },
@@ -4196,7 +4196,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1977-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-21509-76.yaml"
   },
@@ -4211,7 +4211,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2015-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-2384-2013.yaml"
   },
@@ -4226,7 +4226,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2024-06-20",
     "superseded_by": null,
     "path": "catalog/kz/gost-3634-2019.yaml"
   },
@@ -4256,7 +4256,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1975-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-7759-73.yaml"
   },
@@ -4271,7 +4271,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2017-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-9818-2015.yaml"
   },
@@ -4286,7 +4286,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1990-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-20799-88.yaml"
   },
@@ -4301,7 +4301,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2018-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-17479.1-2015.yaml"
   },
@@ -4316,7 +4316,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1976-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-2770-74.yaml"
   },
@@ -4331,7 +4331,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1982-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-2889-80.yaml"
   },
@@ -4346,7 +4346,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1979-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-15836-79.yaml"
   },
@@ -4362,7 +4362,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2000-05-17",
     "superseded_by": null,
     "path": "catalog/kz/gost-30693-2000.yaml"
   },
@@ -4377,7 +4377,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1996-04-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-30307-95.yaml"
   },
@@ -4392,7 +4392,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2017-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-2790-2015.yaml"
   },
@@ -4407,7 +4407,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1981-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-16297-80.yaml"
   },
@@ -4437,7 +4437,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2024-06-20",
     "superseded_by": null,
     "path": "catalog/kz/gost-25621-2023.yaml"
   },
@@ -4469,7 +4469,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2020-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-3262-2018.yaml"
   },
@@ -4485,7 +4485,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2008-07-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-gost-r-52020-2007.yaml"
   },
@@ -4531,7 +4531,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1999-09-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-30547-97.yaml"
   },
@@ -4546,7 +4546,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2011-04-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-31424-2010.yaml"
   },
@@ -4562,7 +4562,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2005-10-13",
     "superseded_by": null,
     "path": "catalog/kz/gost-31309-2005.yaml"
   },
@@ -4578,7 +4578,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2024-06-20",
     "superseded_by": null,
     "path": "catalog/kz/gost-21880-2022.yaml"
   },
@@ -4593,7 +4593,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1973-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-17498-72.yaml"
   },
@@ -4608,7 +4608,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1994-04-15",
     "superseded_by": null,
     "path": "catalog/kz/gost-30090-93.yaml"
   },
@@ -4671,7 +4671,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1989-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-13781.0-86.yaml"
   },
@@ -4702,7 +4702,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1975-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-19127-73.yaml"
   },
@@ -4717,7 +4717,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-33185-2014.yaml"
   },
@@ -4732,7 +4732,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2015-11-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-33184-2014.yaml"
   },
@@ -4747,7 +4747,7 @@
       "elektro"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1983-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-23981-80.yaml"
   },
@@ -4824,7 +4824,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1990-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-10392-89.yaml"
   },
@@ -4839,7 +4839,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1989-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-10272-87.yaml"
   },
@@ -4854,7 +4854,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1981-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-2263-79.yaml"
   },
@@ -5007,7 +5007,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2004-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-6810-2002.yaml"
   },
@@ -5022,7 +5022,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1991-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-28535-90.yaml"
   },
@@ -5148,7 +5148,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2013-09-30",
     "superseded_by": null,
     "path": "catalog/kz/gost-26804-2012.yaml"
   },
@@ -5178,7 +5178,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2015-08-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-32389-2013.yaml"
   },
@@ -5193,7 +5193,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1977-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-860-75.yaml"
   },
@@ -5208,7 +5208,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2019-04-15",
     "superseded_by": null,
     "path": "catalog/kz/gost-34329-2017.yaml"
   },
@@ -5223,7 +5223,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2017-08-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-22131-2016.yaml"
   },
@@ -5302,7 +5302,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1990-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-977-88.yaml"
   },
@@ -5347,7 +5347,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2015-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-2385-2013.yaml"
   },
@@ -5362,7 +5362,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2017-03-27",
     "superseded_by": null,
     "path": "catalog/kz/gost-12504-2015.yaml"
   },
@@ -5377,7 +5377,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2013-10-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-11024-2012.yaml"
   },
@@ -5392,7 +5392,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2017-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-31310-2015.yaml"
   },
@@ -5407,7 +5407,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2024-06-20",
     "superseded_by": null,
     "path": "catalog/kz/gost-32603-2021.yaml"
   },
@@ -5422,7 +5422,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1981-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-481-80.yaml"
   },
@@ -5437,7 +5437,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1985-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-2697-83.yaml"
   },
@@ -5452,7 +5452,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1986-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-948-84.yaml"
   },
@@ -5467,7 +5467,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2015-11-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-8736-2014.yaml"
   },
@@ -5482,7 +5482,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2010-09-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-10832-2009.yaml"
   },
@@ -5497,7 +5497,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2005-10-13",
     "superseded_by": null,
     "path": "catalog/kz/gost-5088-2005.yaml"
   },
@@ -5512,7 +5512,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1984-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-2695-83.yaml"
   },
@@ -5527,7 +5527,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1988-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-8486-86.yaml"
   },
@@ -5542,7 +5542,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1991-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-7338-90.yaml"
   },
@@ -5557,7 +5557,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1990-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-8728-88.yaml"
   },
@@ -5572,7 +5572,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2019-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-2960-2017.yaml"
   },
@@ -5587,7 +5587,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2010-07-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-gost-r-51630-2009.yaml"
   },
@@ -5602,7 +5602,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1982-06-02",
     "superseded_by": null,
     "path": "catalog/kz/gost-10354-82.yaml"
   },
@@ -5617,7 +5617,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2024-01-12",
     "superseded_by": null,
     "path": "catalog/kz/gost-13996-2019.yaml"
   },
@@ -5632,7 +5632,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2019-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-1954-2017.yaml"
   },
@@ -5647,7 +5647,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2021-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-25697-2018.yaml"
   },
@@ -5677,7 +5677,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2018-08-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-17608-2017.yaml"
   },
@@ -5692,7 +5692,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1994-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-958-93.yaml"
   },
@@ -5707,7 +5707,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2022-06-10",
     "superseded_by": null,
     "path": "catalog/kz/gost-6428-2018.yaml"
   },
@@ -5767,7 +5767,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1984-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-21924.0-84.yaml"
   },
@@ -5782,7 +5782,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-09-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-25912-2015.yaml"
   },
@@ -5814,7 +5814,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1993-07-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-956-93.yaml"
   },
@@ -5829,7 +5829,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2023-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-3829-2022.yaml"
   },
@@ -5844,7 +5844,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2017-03-27",
     "superseded_by": null,
     "path": "catalog/kz/gost-15588-2014.yaml"
   },
@@ -5859,7 +5859,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2021-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-9561-2016.yaml"
   },
@@ -5874,7 +5874,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2024-06-20",
     "superseded_by": null,
     "path": "catalog/kz/gost-12767-2016.yaml"
   },
@@ -5904,7 +5904,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-32694-2014.yaml"
   },
@@ -5919,7 +5919,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2017-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-16277-2016.yaml"
   },
@@ -5934,7 +5934,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2008-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-27590-2005.yaml"
   },
@@ -5949,7 +5949,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1992-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-28679-90.yaml"
   },
@@ -6031,7 +6031,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2021-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-3443-2019.yaml"
   },
@@ -6046,7 +6046,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2009-07-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-1797-2008.yaml"
   },
@@ -6061,7 +6061,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2009-07-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-gost-r-51263-2008.yaml"
   },
@@ -6076,7 +6076,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1987-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-16338-85.yaml"
   },
@@ -6091,7 +6091,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2003-07-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-1160-2002.yaml"
   },
@@ -6106,7 +6106,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2014-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-2257-2012.yaml"
   },
@@ -6121,7 +6121,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1988-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-1216-87.yaml"
   },
@@ -6136,7 +6136,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1990-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-965-89.yaml"
   },
@@ -6260,7 +6260,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2020-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-3149-2018.yaml"
   },
@@ -6417,7 +6417,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2004-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-30012.1-2002.yaml"
   },
@@ -6432,7 +6432,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2019-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-3055-2017.yaml"
   },
@@ -6447,7 +6447,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2018-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-2942-2016.yaml"
   },
@@ -6462,7 +6462,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2008-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-31311-2005.yaml"
   },
@@ -6477,7 +6477,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1995-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-23695-94.yaml"
   },
@@ -6555,7 +6555,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2015-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-2386-2013.yaml"
   },
@@ -6570,7 +6570,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1997-04-25",
     "superseded_by": null,
     "path": "catalog/kz/gost-7399-97.yaml"
   },
@@ -6585,7 +6585,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1988-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-2584-86.yaml"
   },
@@ -6600,7 +6600,7 @@
       "elektro"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2023-03-10",
     "superseded_by": null,
     "path": "catalog/kz/gost-839-2019.yaml"
   },
@@ -6615,7 +6615,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2017-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-2794-2015.yaml"
   },
@@ -6631,7 +6631,7 @@
       "elektro"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1987-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-26445-85.yaml"
   },
@@ -6646,7 +6646,7 @@
       "elektro"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1992-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-16130-90.yaml"
   },
@@ -6661,7 +6661,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1983-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-6727-80.yaml"
   },
@@ -6676,7 +6676,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1987-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-26271-84.yaml"
   },
@@ -6691,7 +6691,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1975-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-3282-74.yaml"
   },
@@ -6706,7 +6706,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1974-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-9850-72.yaml"
   },
@@ -6721,7 +6721,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1973-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-2246-70.yaml"
   },
@@ -6736,7 +6736,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1977-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-9389-75.yaml"
   },
@@ -7389,7 +7389,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-2591-2014.yaml"
   },
@@ -7404,7 +7404,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2018-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-34028-2016.yaml"
   },
@@ -7419,7 +7419,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2013-10-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-r-55374-2012.yaml"
   },
@@ -7434,7 +7434,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1991-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-19904-90.yaml"
   },
@@ -7449,7 +7449,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-19281-2014.yaml"
   },
@@ -7464,7 +7464,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2008-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-535-2005.yaml"
   },
@@ -7479,7 +7479,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2019-02-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-34180-2017.yaml"
   },
@@ -7494,7 +7494,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1977-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-5582-75.yaml"
   },
@@ -7509,7 +7509,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1988-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-15180-86.yaml"
   },
@@ -7524,7 +7524,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2018-05-04",
     "superseded_by": null,
     "path": "catalog/kz/gost-34078-2017.yaml"
   },
@@ -7539,7 +7539,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1991-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-10174-90.yaml"
   },
@@ -7585,7 +7585,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2024-06-20",
     "superseded_by": null,
     "path": "catalog/kz/gost-22233-2018.yaml"
   },
@@ -7600,7 +7600,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1983-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-8617-81.yaml"
   },
@@ -7615,7 +7615,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1978-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-11474-76.yaml"
   },
@@ -7630,7 +7630,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1986-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-4781-85.yaml"
   },
@@ -7645,7 +7645,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1975-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-7511-73.yaml"
   },
@@ -7660,7 +7660,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2017-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-2621-2015.yaml"
   },
@@ -7675,7 +7675,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1991-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-3057-90.yaml"
   },
@@ -7690,7 +7690,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1995-04-27",
     "superseded_by": null,
     "path": "catalog/kz/gost-5494-95.yaml"
   },
@@ -7735,7 +7735,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1975-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-7827-74.yaml"
   },
@@ -7750,7 +7750,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2024-06-20",
     "superseded_by": null,
     "path": "catalog/kz/gost-28013-2023.yaml"
   },
@@ -7780,7 +7780,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1982-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-12678-80.yaml"
   },
@@ -7812,7 +7812,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2023-11-21",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-2432-2023.yaml"
   },
@@ -7827,7 +7827,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2017-06-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-30516-97.yaml"
   },
@@ -7857,7 +7857,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2017-03-27",
     "superseded_by": null,
     "path": "catalog/kz/gost-18980-2015.yaml"
   },
@@ -7887,7 +7887,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1993-11-10",
     "superseded_by": null,
     "path": "catalog/kz/gost-10923-93.yaml"
   },
@@ -7902,7 +7902,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1979-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-5398-76.yaml"
   },
@@ -7964,7 +7964,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2024-06-20",
     "superseded_by": null,
     "path": "catalog/kz/gost-19804-2021.yaml"
   },
@@ -7995,7 +7995,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-2595-2014.yaml"
   },
@@ -8010,7 +8010,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1983-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-17677-82.yaml"
   },
@@ -8025,7 +8025,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1998-11-12",
     "superseded_by": null,
     "path": "catalog/kz/gost-3778-98.yaml"
   },
@@ -8055,7 +8055,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2014-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-2433-2013.yaml"
   },
@@ -8070,7 +8070,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1984-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-3826-82.yaml"
   },
@@ -8085,7 +8085,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1982-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-5336-80.yaml"
   },
@@ -8100,7 +8100,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1984-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-15062-83.yaml"
   },
@@ -8130,7 +8130,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2008-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-12.2.007.4-96.yaml"
   },
@@ -8145,7 +8145,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1981-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-18633-80.yaml"
   },
@@ -8160,7 +8160,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2014-10-13",
     "superseded_by": null,
     "path": "catalog/kz/gost-31433-2011.yaml"
   },
@@ -8175,7 +8175,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-06-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-31432-2011.yaml"
   },
@@ -8267,7 +8267,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-iso4437-1-2014.yaml"
   },
@@ -8297,7 +8297,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1983-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-1571-82.yaml"
   },
@@ -8312,7 +8312,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-32698-2014.yaml"
   },
@@ -8327,7 +8327,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1981-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-3333-80.yaml"
   },
@@ -8342,7 +8342,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1981-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-1033-79.yaml"
   },
@@ -8357,7 +8357,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2021-07-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-1225-2019.yaml"
   },
@@ -8372,7 +8372,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2003-08-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-31015-2002.yaml"
   },
@@ -8387,7 +8387,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2011-06-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-7473-2010.yaml"
   },
@@ -8402,7 +8402,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2015-11-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-23735-2014.yaml"
   },
@@ -8418,7 +8418,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2006-10-05",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-1168-2006.yaml"
   },
@@ -8434,7 +8434,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2025-03-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-34669-2020.yaml"
   },
@@ -8465,7 +8465,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2020-07-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-2373-2019.yaml"
   },
@@ -8495,7 +8495,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1986-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-5100-85.yaml"
   },
@@ -8510,7 +8510,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2017-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-iso3447-2015.yaml"
   },
@@ -8525,7 +8525,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1977-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-8962-75.yaml"
   },
@@ -8540,7 +8540,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1977-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-8961-75.yaml"
   },
@@ -8555,7 +8555,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1977-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-8944-75.yaml"
   },
@@ -8570,7 +8570,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1977-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-8948-75.yaml"
   },
@@ -8602,7 +8602,7 @@
       "pozh"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2013-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-615-1-2011.yaml"
   },
@@ -8619,7 +8619,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2013-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-615-2-2011.yaml"
   },
@@ -8650,7 +8650,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2019-02-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-34347-2017.yaml"
   },
@@ -8665,7 +8665,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1988-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-18300-87.yaml"
   },
@@ -8680,7 +8680,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1993-10-21",
     "superseded_by": null,
     "path": "catalog/kz/gost-1583-93.yaml"
   },
@@ -8740,7 +8740,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1979-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-7350-77.yaml"
   },
@@ -8755,7 +8755,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2019-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-33891-2016.yaml"
   },
@@ -8770,7 +8770,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-09-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-30698-2014.yaml"
   },
@@ -8785,7 +8785,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-10-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-111-2014.yaml"
   },
@@ -8800,7 +8800,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-10-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-30826-2014.yaml"
   },
@@ -8815,7 +8815,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1982-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-13078-81.yaml"
   },
@@ -8830,7 +8830,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1973-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-17622-72.yaml"
   },
@@ -8846,7 +8846,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2003-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-19170-2001.yaml"
   },
@@ -8861,7 +8861,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2017-03-27",
     "superseded_by": null,
     "path": "catalog/kz/gost-24866-2014.yaml"
   },
@@ -8876,7 +8876,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1971-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-15879-70.yaml"
   },
@@ -8891,7 +8891,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2015-04-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-19330-2013.yaml"
   },
@@ -8906,7 +8906,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2015-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-2387-2013.yaml"
   },
@@ -9001,7 +9001,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2018-02-22",
     "superseded_by": null,
     "path": "catalog/kz/gost-8717-2016.yaml"
   },
@@ -9016,7 +9016,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1975-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-8135-74.yaml"
   },
@@ -9046,7 +9046,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2014-07-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-2.13-2013.yaml"
   },
@@ -9154,7 +9154,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1991-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-28498-90.yaml"
   },
@@ -9170,7 +9170,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1978-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-9871-75.yaml"
   },
@@ -9200,7 +9200,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2022-03-04",
     "superseded_by": null,
     "path": "catalog/kz/gost-53961-2010.yaml"
   },
@@ -9216,7 +9216,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2022-03-04",
     "superseded_by": null,
     "path": "catalog/kz/gost-r-53961-2010.yaml"
   },
@@ -9231,7 +9231,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2009-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-1714-2007.yaml"
   },
@@ -9246,7 +9246,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2009-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-1711-2007.yaml"
   },
@@ -9261,7 +9261,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2011-07-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-1979-2010.yaml"
   },
@@ -9276,7 +9276,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2009-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-1718-2007.yaml"
   },
@@ -9291,7 +9291,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2022-07-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-1125-2021.yaml"
   },
@@ -9306,7 +9306,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2018-02-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-1412-2017.yaml"
   },
@@ -9398,7 +9398,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1985-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-19294-84.yaml"
   },
@@ -9413,7 +9413,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2017-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-1983-2015.yaml"
   },
@@ -9428,7 +9428,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1993-02-18",
     "superseded_by": null,
     "path": "catalog/kz/gost-12965-93.yaml"
   },
@@ -9443,7 +9443,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1993-02-18",
     "superseded_by": null,
     "path": "catalog/kz/gost-11920-93.yaml"
   },
@@ -9458,7 +9458,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1977-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-16555-75.yaml"
   },
@@ -9473,7 +9473,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1986-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-11677-85.yaml"
   },
@@ -9488,7 +9488,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2022-03-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-7746-2015.yaml"
   },
@@ -9519,7 +9519,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2001-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-30564-98.yaml"
   },
@@ -9549,7 +9549,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2017-08-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-20054-2016.yaml"
   },
@@ -9564,7 +9564,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1957-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-7909-56.yaml"
   },
@@ -9579,7 +9579,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1977-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-631-75.yaml"
   },
@@ -9595,7 +9595,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2022-03-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-33229-2015.yaml"
   },
@@ -9610,7 +9610,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2014-10-13",
     "superseded_by": null,
     "path": "catalog/kz/gost-6482-2011.yaml"
   },
@@ -9625,7 +9625,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2011-06-14",
     "superseded_by": null,
     "path": "catalog/kz/gost-31416-2009.yaml"
   },
@@ -9640,7 +9640,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2020-07-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-3371-2019.yaml"
   },
@@ -9655,7 +9655,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2022-12-19",
     "superseded_by": null,
     "path": "catalog/kz/gost-30732-2020.yaml"
   },
@@ -9700,7 +9700,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2019-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-3127-2017.yaml"
   },
@@ -9715,7 +9715,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2012-07-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-gost-r-50838-2011.yaml"
   },
@@ -9730,7 +9730,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2008-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-617-2006.yaml"
   },
@@ -9745,7 +9745,7 @@
       "vk"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2003-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-18599-2001.yaml"
   },
@@ -9776,7 +9776,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2010-07-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-1893-2009.yaml"
   },
@@ -9791,7 +9791,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1983-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-632-80.yaml"
   },
@@ -9806,7 +9806,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2004-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-1128-2002.yaml"
   },
@@ -9821,7 +9821,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2004-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-1129-2002.yaml"
   },
@@ -9837,7 +9837,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2020-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-3156-2018.yaml"
   },
@@ -9853,7 +9853,7 @@
       "naruzh"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2023-07-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-3813-2022.yaml"
   },
@@ -9868,7 +9868,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2012-05-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-54475-2011.yaml"
   },
@@ -9883,7 +9883,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1979-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-8732-78.yaml"
   },
@@ -9898,7 +9898,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1976-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-8731-74.yaml"
   },
@@ -9913,7 +9913,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1976-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-8733-74.yaml"
   },
@@ -9928,7 +9928,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1977-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-8734-75.yaml"
   },
@@ -9944,7 +9944,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2015-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-31445-2012.yaml"
   },
@@ -9959,7 +9959,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1988-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-13663-86.yaml"
   },
@@ -9975,7 +9975,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2015-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-31448-2012.yaml"
   },
@@ -9990,7 +9990,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1987-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-20295-85.yaml"
   },
@@ -10005,7 +10005,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2015-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-31447-2012.yaml"
   },
@@ -10021,7 +10021,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1978-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-10706-76.yaml"
   },
@@ -10036,7 +10036,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1976-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-8696-74.yaml"
   },
@@ -10051,7 +10051,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1982-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-10707-80.yaml"
   },
@@ -10066,7 +10066,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1982-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-10705-80.yaml"
   },
@@ -10081,7 +10081,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2014-07-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-2307-2013.yaml"
   },
@@ -10111,7 +10111,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1983-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-11068-81.yaml"
   },
@@ -10126,7 +10126,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2024-06-20",
     "superseded_by": null,
     "path": "catalog/kz/gost-iso-2531-2022.yaml"
   },
@@ -10141,7 +10141,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1979-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-3134-78.yaml"
   },
@@ -10156,7 +10156,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1987-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-8510-86.yaml"
   },
@@ -10171,7 +10171,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1993-02-18",
     "superseded_by": null,
     "path": "catalog/kz/gost-8509-93.yaml"
   },
@@ -10186,7 +10186,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2017-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-24741-2016.yaml"
   },
@@ -10201,7 +10201,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-06-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-1677-2015.yaml"
   },
@@ -10216,7 +10216,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2011-07-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-gost-r-51321.1-2010.yaml"
   },
@@ -10231,7 +10231,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1991-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-14693-90.yaml"
   },
@@ -10262,7 +10262,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1996-10-06",
     "superseded_by": null,
     "path": "catalog/kz/gost-3916.1-96.yaml"
   },
@@ -10277,7 +10277,7 @@
       "konstrukcii"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2015-06-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-32585-2013.yaml"
   },
@@ -10292,7 +10292,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2009-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-2208-2007.yaml"
   },
@@ -10307,7 +10307,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2008-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-1173-2006.yaml"
   },
@@ -10322,7 +10322,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1985-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-20429-84.yaml"
   },
@@ -10337,7 +10337,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2015-11-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-12871-2013.yaml"
   },
@@ -10352,7 +10352,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1976-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-11052-74.yaml"
   },
@@ -10382,7 +10382,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2022-07-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-3716-2021.yaml"
   },
@@ -10397,7 +10397,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2014-10-13",
     "superseded_by": null,
     "path": "catalog/kz/gost-22266-2013.yaml"
   },
@@ -10427,7 +10427,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1977-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-8968-75.yaml"
   },
@@ -10442,7 +10442,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1977-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-8966-75.yaml"
   },
@@ -10457,7 +10457,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1977-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-8965-75.yaml"
   },
@@ -10472,7 +10472,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1990-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-5525-88.yaml"
   },
@@ -10487,7 +10487,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1987-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-1412-85.yaml"
   },
@@ -10502,7 +10502,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1987-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-7293-85.yaml"
   },
@@ -10532,7 +10532,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-21797-2014.yaml"
   },
@@ -10547,7 +10547,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1992-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-19115-91.yaml"
   },
@@ -10562,7 +10562,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1979-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-11371-78.yaml"
   },
@@ -10577,7 +10577,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1981-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-8281-80.yaml"
   },
@@ -10592,7 +10592,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1984-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-8278-83.yaml"
   },
@@ -10607,7 +10607,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1997-04-25",
     "superseded_by": null,
     "path": "catalog/kz/gost-8240-97.yaml"
   },
@@ -10622,7 +10622,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1981-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-13344-79.yaml"
   },
@@ -10637,7 +10637,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1985-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-1779-83.yaml"
   },
@@ -10652,7 +10652,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1997-04-25",
     "superseded_by": null,
     "path": "catalog/kz/gost-30454-97.yaml"
   },
@@ -10682,7 +10682,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2017-03-27",
     "superseded_by": null,
     "path": "catalog/kz/gost-33320-2015.yaml"
   },
@@ -10697,7 +10697,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1991-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-28379-89.yaml"
   },
@@ -10712,7 +10712,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1991-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-10277-90.yaml"
   },
@@ -10742,7 +10742,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1982-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-1147-80.yaml"
   },
@@ -10757,7 +10757,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2005-07-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-1284-2004.yaml"
   },
@@ -10772,7 +10772,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1990-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-22856-89.yaml"
   },
@@ -10787,7 +10787,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1985-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-3344-83.yaml"
   },
@@ -10802,7 +10802,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2016-11-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-7392-2014.yaml"
   },
@@ -10817,7 +10817,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "2005-01-01",
     "superseded_by": null,
     "path": "catalog/kz/st-rk-1215-2003.yaml"
   },
@@ -10832,7 +10832,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1986-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-7402-84.yaml"
   },
@@ -10847,7 +10847,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1977-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-9467-75.yaml"
   },
@@ -10862,7 +10862,7 @@
       "obshchie"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1986-01-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-20763-85.yaml"
   },
@@ -10972,7 +10972,7 @@
       "teplo"
     ],
     "edition": null,
-    "introduced": null,
+    "introduced": "1975-07-01",
     "superseded_by": null,
     "path": "catalog/kz/gost-6631-74.yaml"
   },
