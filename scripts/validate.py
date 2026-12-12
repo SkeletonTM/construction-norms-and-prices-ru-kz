@@ -24,7 +24,7 @@ SCOPES = {
     "gaz", "naruzh", "osnovaniya", "konstrukcii", "inzashchita",
     "organizaciya", "dostupnost", "grafo", "special", "gochs",
 }
-SOURCE_KINDS = {"текст", "статус", "магазин", "приказ"}
+SOURCE_KINDS = {"текст", "статус", "магазин", "приказ", "архив"}
 JURISDICTIONS = {"ru", "kz", "both"}
 SOFT_LINK_HOSTS = {"docs.cntd.ru"}
 

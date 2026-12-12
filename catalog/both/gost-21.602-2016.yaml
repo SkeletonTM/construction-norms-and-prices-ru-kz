@@ -10,11 +10,14 @@ scope:
 - obshchie
 introduced: '2017-07-01'
 applies_in_kz: true
-notes: 'Оформление рабочих чертежей ОВ: планы, схемы, спецификации. Действует в РФ и в РК.'
+notes: 'Оформление рабочих чертежей ОВ: планы, схемы, спецификации. Действует в РФ
+  и в РК.'
 updated: '2026-11-25'
 sources:
 - url: https://docs.cntd.ru/document/1200142447
   kind: текст
+- url: https://web.archive.org/web/20170427171856id_/https://docs.cntd.ru/document/1200142447
+  kind: архив
 - url: https://prg.kz/document/?doc_id=35474283
   kind: статус
 - url: https://files.stroyinf.ru/cgi-bin/ecat/ecat.fcgi

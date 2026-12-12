@@ -17,6 +17,8 @@ updated: '2026-11-25'
 sources:
 - url: https://docs.cntd.ru/document/1200174013
   kind: текст
+- url: https://web.archive.org/web/20210413162501id_/https://docs.cntd.ru/document/1200174013
+  kind: архив
 - url: https://new-shop.ksm.kz/catalog/document/71975/
   kind: статус
 - url: https://prg.kz/document/?doc_id=37554400

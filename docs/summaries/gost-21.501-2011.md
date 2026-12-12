@@ -95,3 +95,7 @@
 
 - [статус](https://protect.gost.ru/gost/details/a241e289-aac3-4ee2-ad44-3259f9774799)
 - [статус](https://prg.kz/document?doc_id=31464815)
+
+## Архивная копия
+
+- [архив Wayback](https://web.archive.org/web/20260518220119id_/https://prg.kz/document?doc_id=31464815)

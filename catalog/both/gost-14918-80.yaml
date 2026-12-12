@@ -11,11 +11,14 @@ edition: с Изменениями № 1, 2
 introduced: '1981-07-01'
 superseded_by: gost-14918-2020
 applies_in_kz: true
-notes: Заменён на ГОСТ 14918-2020 в РФ и в РК. Встречается в спецификациях воздуховодов старых проектов.
+notes: Заменён на ГОСТ 14918-2020 в РФ и в РК. Встречается в спецификациях воздуховодов
+  старых проектов.
 updated: '2026-11-25'
 sources:
 - url: https://docs.cntd.ru/document/1200005124
   kind: текст
+- url: https://web.archive.org/web/20150418161903id_/https://docs.cntd.ru/document/1200005124
+  kind: архив
 - url: https://new-shop.ksm.kz/catalog/document/32645/
   kind: статус
 - url: https://files.stroyinf.ru/cgi-bin/ecat/ecat.fcgi

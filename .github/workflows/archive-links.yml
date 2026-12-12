@@ -1,0 +1,53 @@
+name: archive-links
+
+# Adds independent Wayback snapshots next to primary sources.
+# Runs weekly: CDX rate-limits bursts (429), so this is a slow background
+# job, not a per-push gate. The validate workflow stays the merge gate.
+on:
+  schedule:
+    - cron: "37 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: archive-links
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Add Wayback snapshot links (slow, rate-limited by CDX)
+        run: python3 scripts/add_archive_links.py --delay 1.2
+      - name: Rebuild generated indexes
+        run: |
+          python3 scripts/build_index.py
+          python3 scripts/build_guides.py
+          python3 scripts/build_price_index.py
+      - name: Validate
+        run: |
+          python3 -m unittest discover -s tests
+          python3 scripts/validate.py --strict
+          python3 scripts/validate_prices.py --strict
+      - name: Commit archive links
+        run: |
+          if git diff --quiet; then
+            echo "No new archive links."
+            exit 0
+          fi
+          git config user.name "Kurumi"
+          git config user.email "kurumi@hermes.local"
+          git add -A
+          git commit -m "catalog: refresh Wayback archive links"
+          git push

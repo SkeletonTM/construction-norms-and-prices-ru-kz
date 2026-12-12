@@ -21,6 +21,8 @@ sources:
   kind: статус
 - url: https://files.stroyinf.ru/Index/60/60429.htm
   kind: статус
+- url: https://web.archive.org/web/20160910045504id_/https://files.stroyinf.ru/Index/60/60429.htm
+  kind: архив
 - url: https://prg.kz/Document/?doc_id=38955838
   kind: текст
 source_checked: '2026-12-12'

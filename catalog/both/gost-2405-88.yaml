@@ -21,7 +21,11 @@ sources:
   kind: статус
 - url: https://files.stroyinf.ru/Index/38/38756.htm
   kind: статус
+- url: https://web.archive.org/web/20170701051546id_/https://files.stroyinf.ru/Index/38/38756.htm
+  kind: архив
 - url: https://prg.kz/Document/?doc_id=30483985
   kind: текст
+- url: https://web.archive.org/web/20260123104723id_/https://prg.kz/Document/?doc_id=30483985
+  kind: архив
 source_checked: '2026-12-12'
 checked_by: OpenHands automation

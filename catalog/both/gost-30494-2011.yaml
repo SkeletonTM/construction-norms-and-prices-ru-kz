@@ -15,8 +15,12 @@ updated: '2026-11-28'
 sources:
 - url: https://docs.cntd.ru/document/1200095053
   kind: текст
+- url: https://web.archive.org/web/20150613002607id_/https://docs.cntd.ru/document/1200095053
+  kind: архив
 - url: https://prg.kz/document/?doc_id=31335849
   kind: статус
+- url: https://web.archive.org/web/20260415163023id_/https://prg.kz/document/?doc_id=31335849
+  kind: архив
 - url: https://files.stroyinf.ru/cgi-bin/ecat/ecat.fcgi
   kind: статус
 checked_by: automation

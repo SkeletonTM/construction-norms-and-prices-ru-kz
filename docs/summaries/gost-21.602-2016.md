@@ -24,3 +24,7 @@
 - [текст](https://docs.cntd.ru/document/1200142447)
 - [статус](https://prg.kz/document/?doc_id=35474283)
 - [статус](https://files.stroyinf.ru/cgi-bin/ecat/ecat.fcgi)
+
+## Архивная копия
+
+- [архив Wayback](https://web.archive.org/web/20170427171856id_/https://docs.cntd.ru/document/1200142447)

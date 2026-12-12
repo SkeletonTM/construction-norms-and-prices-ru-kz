@@ -2,7 +2,8 @@ id: gost-26342-84
 summary: docs/summaries/gost-26342-84.md
 kind: ГОСТ
 number: 26342-84
-title: Средства охранной, пожарной и охранно-пожарной сигнализации. Типы, основные параметры и размеры
+title: Средства охранной, пожарной и охранно-пожарной сигнализации. Типы, основные
+  параметры и размеры
 jurisdiction: both
 status: действует
 scope:
@@ -15,5 +16,9 @@ updated: '2026-11-25'
 sources:
 - url: https://docs.cntd.ru/document/1200031059
   kind: текст
+- url: https://web.archive.org/web/20160505140206id_/https://docs.cntd.ru/document/1200031059
+  kind: архив
 - url: https://prg.kz/document/?doc_id=30040204
   kind: статус
+- url: https://web.archive.org/web/20260412001019id_/https://prg.kz/document/?doc_id=30040204
+  kind: архив

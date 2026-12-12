@@ -1,7 +1,7 @@
 id: gost-21485-2016
 summary: docs/summaries/gost-21485-2016.md
 kind: ГОСТ
-number: "21485-2016"
+number: 21485-2016
 title: Бачки смывные и арматура к ним. Общие технические условия
 jurisdiction: kz
 status: не_введён
@@ -16,5 +16,7 @@ sources:
   kind: статус
 - url: https://files.stroyinf.ru/Index/63/63970.htm
   kind: статус
+- url: https://web.archive.org/web/20190315020745id_/https://files.stroyinf.ru/Index/63/63970.htm
+  kind: архив
 source_checked: '2026-12-01'
 checked_by: OpenHands automation

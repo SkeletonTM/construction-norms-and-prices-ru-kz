@@ -21,5 +21,7 @@ sources:
   kind: статус
 - url: https://files.stroyinf.ru/Index/51/51332.htm
   kind: статус
+- url: https://web.archive.org/web/20180328105426id_/https://files.stroyinf.ru/Index/51/51332.htm
+  kind: архив
 source_checked: '2026-12-09'
 checked_by: OpenHands automation
