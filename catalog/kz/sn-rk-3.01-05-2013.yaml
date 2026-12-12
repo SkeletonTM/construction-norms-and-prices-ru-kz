@@ -17,7 +17,5 @@ source_checked: '2026-12-12'
 sources:
 - url: https://prg.kz/document/?doc_id=35998562
   kind: статус
-- url: https://arai.build/ru/norms/kz/sn-rk-3.01-05-2013
-  kind: текст
 - url: https://new-shop.ksm.kz/media/egfntd/ntdgo/3_01_05_2013.pdf
   kind: текст

@@ -129,6 +129,15 @@ def check_card(card, cards):
     elif len(set(card["scope"])) != len(card["scope"]):
         errs.append(f"{rel}: дубликаты в scope")
 
+    # Aggregator corpora (ARAI class) are pointer indexes only: they must
+    # never appear as a text source in any card, working or not.
+    _AGGREGATOR_HOSTS = {"arai.build"}
+    for _s in card.get("sources") or []:
+        if isinstance(_s, dict) and _s.get("kind") == "текст":
+            _h = soft_host(str(_s.get("url") or ""))
+            if _h in _AGGREGATOR_HOSTS:
+                errs.append(f"{rel}: агрегатор {_h} нельзя ставить kind=текст (только первоисточник)")
+
     # Step 1 (ARAI parity): every working card needs a full-text source or an
     # explicit paid/unreachable note. Rule is by class (status), not by id.
     if status in ("действует", "частично_действует"):

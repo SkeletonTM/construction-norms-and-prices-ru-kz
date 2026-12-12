@@ -79,6 +79,15 @@ class WorkingCardTextCoverage(unittest.TestCase):
                 f"статус {status} не должен требовать kind=текст: {errs}",
             )
 
+    def test_no_aggregator_text_sources(self):
+        # ARAI and similar corpora are pointer indexes, never kind=текст
+        # sources (global constraint of the parity plan). Class rule by
+        # host, not by card id.
+        for bad_host in ("arai.build",):
+            card = make_card(sources=[{"url": f"https://{bad_host}/x", "kind": "текст"}])
+            errs = self.check(card)
+            self.assertTrue(any("агрегатор" in e.lower() for e in errs), errs)
+
     def test_live_catalog_satisfies_coverage_rule(self):
         cards, load_errors = validate.load_cards()
         self.assertEqual(load_errors, [])
