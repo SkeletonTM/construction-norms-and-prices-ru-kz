@@ -33,6 +33,16 @@ class LinkCheck(unittest.TestCase):
     def test_healthy_link_is_ok(self):
         self.assertEqual(validate.link_verdict("https://prg.kz/document/?doc_id=1", 200), "ok")
 
+    def test_wayback_snapshot_is_soft_host(self):
+        # Wayback serves id_ snapshots inconsistently per egress (GET 404 in
+        # CI while HEAD answers 200 elsewhere). Archive links are fallbacks,
+        # never primaries, so a transient Wayback 404 must not fail CI;
+        # primary dead links on other hosts still hard-fail.
+        url = "https://web.archive.org/web/20260412001019id_/https://prg.kz/document/?doc_id=30040204"
+        self.assertEqual(validate.link_verdict(url, 404), "warning")
+        self.assertEqual(validate.link_verdict(url, 200), "warning")
+        self.assertIn("web.archive.org", validate.SOFT_LINK_HOSTS)
+
     def test_check_links_skips_soft_host_once_and_keeps_dead_error(self):
         cards = {"a": {"_path": Path("catalog/ru/a.yaml"), "sources": [
             {"url": "https://docs.cntd.ru/document/1"},

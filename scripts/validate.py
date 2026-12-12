@@ -26,7 +26,10 @@ SCOPES = {
 }
 SOURCE_KINDS = {"текст", "статус", "магазин", "приказ", "архив"}
 JURISDICTIONS = {"ru", "kz", "both"}
-SOFT_LINK_HOSTS = {"docs.cntd.ru"}
+# web.archive.org joins the soft set: id_ snapshot URLs answer inconsistently
+# per egress (CI GET 404 while HEAD elsewhere returns 200), and kind=архив
+# links are fallbacks, never primaries. Dead primaries still hard-fail.
+SOFT_LINK_HOSTS = {"docs.cntd.ru", "web.archive.org"}
 
 
 def soft_host(url):
