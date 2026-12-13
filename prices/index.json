@@ -3164,6 +3164,46 @@
     "path": "prices/kz/pl-storage.kz.prom.st-2026-10-19-4277a.yaml"
   },
   {
+    "id": "pl-karnerud-undated-eadee",
+    "supplier": "Karnerud",
+    "title": "Прайс-лист Karnerud",
+    "category": "Стройматериалы",
+    "format": "doc",
+    "date": "2026-06-01",
+    "status": "актуален",
+    "access": "free",
+    "url": "https://karnerud.kz/files/price_karagandanerud.doc",
+    "source_page": "https://karnerud.kz/index.php?mod=price",
+    "summary": "prices/summaries/pl-karnerud-undated-eadee.md",
+    "groups": [
+      "Щебень и гравий",
+      "Щебень для балласта",
+      "Песок",
+      "Песчано-гравийная смесь"
+    ],
+    "path": "prices/kz/pl-karnerud-undated-eadee.yaml"
+  },
+  {
+    "id": "pl-stroykam-undated-4cc7d",
+    "supplier": "Стройкам",
+    "title": "Прайс-лист на продукцию ТОО \"Стройкам\"",
+    "category": "Стройматериалы",
+    "format": "doc",
+    "date": "2026-06-01",
+    "status": "актуален",
+    "access": "free",
+    "url": "https://stroykam.kz/files/price_stroykam.doc",
+    "source_page": "https://stroykam.kz/",
+    "summary": "prices/summaries/pl-stroykam-undated-4cc7d.md",
+    "groups": [
+      "Щебень и гравий фракционированный, ГОСТ 8267-93",
+      "Щебень для балластного слоя железнодорожного пути, ГОСТ 7392-2014",
+      "Песок из отсевов дробления, ГОСТ 31424-2010",
+      "Смесь щебеночно-гравийно-песчаная, ГОСТ 25607-2009"
+    ],
+    "path": "prices/kz/pl-stroykam-undated-4cc7d.yaml"
+  },
+  {
     "id": "pl-storage.kz.prom.st-2026-05-13-d9256",
     "supplier": "KZ.prom.st",
     "title": "Прайс-лист Гидролиса Казахстан (водоотводные лотки)",
@@ -3535,26 +3575,6 @@
     "path": "prices/kz/pl-storage.kz.prom.st-undated-ea001.yaml"
   },
   {
-    "id": "pl-karnerud-undated-eadee",
-    "supplier": "Karnerud",
-    "title": "Прайс-лист Karnerud",
-    "category": "Стройматериалы",
-    "format": "doc",
-    "date": null,
-    "status": "актуален",
-    "access": "free",
-    "url": "https://karnerud.kz/files/price_karagandanerud.doc",
-    "source_page": "https://karnerud.kz/index.php?mod=price",
-    "summary": "prices/summaries/pl-karnerud-undated-eadee.md",
-    "groups": [
-      "Щебень и гравий",
-      "Щебень для балласта",
-      "Песок",
-      "Песчано-гравийная смесь"
-    ],
-    "path": "prices/kz/pl-karnerud-undated-eadee.yaml"
-  },
-  {
     "id": "pl-mansurov-html-a57a8",
     "supplier": "Mansurov",
     "title": "Прайс-лист TDM",
@@ -3614,26 +3634,6 @@
       "Трубы"
     ],
     "path": "prices/kz/pl-spk-undated-81881.yaml"
-  },
-  {
-    "id": "pl-stroykam-undated-4cc7d",
-    "supplier": "Стройкам",
-    "title": "Прайс-лист на продукцию ТОО \"Стройкам\"",
-    "category": "Стройматериалы",
-    "format": "doc",
-    "date": null,
-    "status": "актуален",
-    "access": "free",
-    "url": "https://stroykam.kz/files/price_stroykam.doc",
-    "source_page": "https://stroykam.kz/",
-    "summary": "prices/summaries/pl-stroykam-undated-4cc7d.md",
-    "groups": [
-      "Щебень и гравий фракционированный, ГОСТ 8267-93",
-      "Щебень для балластного слоя железнодорожного пути, ГОСТ 7392-2014",
-      "Песок из отсевов дробления, ГОСТ 31424-2010",
-      "Смесь щебеночно-гравийно-песчаная, ГОСТ 25607-2009"
-    ],
-    "path": "prices/kz/pl-stroykam-undated-4cc7d.yaml"
   },
   {
     "id": "pl-too-zolotye-vorota-html-38696",

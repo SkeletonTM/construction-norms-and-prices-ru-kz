@@ -2,10 +2,10 @@
 
 - Поставщик: Стройкам
 - Категория: Стройматериалы
-- Дата: не указана
+- Дата: 2026-06-01
 - Формат: DOC
 - Источник: [https://stroykam.kz/files/price_stroykam.doc](https://stroykam.kz/files/price_stroykam.doc)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-13
 - Карточка: [pl-stroykam-undated-4cc7d](../kz/pl-stroykam-undated-4cc7d.yaml)
 
 ## Группы

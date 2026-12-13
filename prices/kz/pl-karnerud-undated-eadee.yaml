@@ -3,14 +3,15 @@ supplier: Karnerud
 title: Прайс-лист Karnerud
 category: Стройматериалы
 format: doc
-date: null
+date: '2026-06-01'
 status: актуален
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
+checked: '2026-12-13'
 url: https://karnerud.kz/files/price_karagandanerud.doc
 source_page: https://karnerud.kz/index.php?mod=price
-notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
+notes: Дата в теле первоисточника (DOC, «цены действительны на 01 июня 2026 г.», перепроверена
+  2026-12-13). Ссылка перепроверена 2026-12-13 (HTTP 200).
 groups:
 - Щебень и гравий
 - Щебень для балласта

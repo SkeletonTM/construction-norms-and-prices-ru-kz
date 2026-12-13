@@ -2,10 +2,10 @@
 
 - Поставщик: Karnerud
 - Категория: Стройматериалы
-- Дата: не указана
+- Дата: 2026-06-01
 - Формат: DOC
 - Источник: [https://karnerud.kz/files/price_karagandanerud.doc](https://karnerud.kz/files/price_karagandanerud.doc)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-13
 - Карточка: [pl-karnerud-undated-eadee](../kz/pl-karnerud-undated-eadee.yaml)
 
 ## Группы
