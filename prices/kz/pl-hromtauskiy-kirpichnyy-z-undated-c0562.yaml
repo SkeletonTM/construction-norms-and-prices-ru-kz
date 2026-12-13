@@ -3,14 +3,16 @@ supplier: Хромтауский кирпичный завод
 title: Прайс-лист Хромтауский кирпичный завод
 category: Кирпич и стеновые
 format: pdf
-date: null
-status: актуален
+date: '2023-07-01'
+status: архив
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
+checked: '2026-12-13'
 url: https://storage.kz.prom.st/346111_prajs_list_g.karaganda.pdf
 source_page: https://hkz.satu.kz/price_lists
-notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
+notes: Дата в теле первоисточника («Цены действительны c 01 июля 2023г. по г.Караганда»,
+  перепроверена по содержимому PDF 2026-12-13). Ссылка перепроверена 2026-12-13 (HTTP
+  200). Дата раньше 2024 года, поэтому статус «архив».
 groups:
 - Кирпич
 summary: prices/summaries/pl-hromtauskiy-kirpichnyy-z-undated-c0562.md

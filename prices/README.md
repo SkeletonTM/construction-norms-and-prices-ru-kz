@@ -2,7 +2,7 @@
 
 Сгенерировано из YAML-карточек командой `python3 scripts/build_price_index.py`. Правьте карточки, а не этот файл.
 
-Всего: **191** - актуальных: **154**, архивных: **37**; с ограниченным доступом: **4**.
+Всего: **191** - актуальных: **153**, архивных: **38**; с ограниченным доступом: **4**.
 
 Ссылки ведут на первоисточники. PDF и таблицы в репозитории не хранятся. Архивные прайсы и сметы помечены отдельно и не предназначены для текущих расчётов. Выжимки по группам - в `prices/summaries/`.
 
@@ -66,8 +66,8 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | Хромтауский кирпичный завод | [Прайс-лист «Актуальный прайс »](<https://storage.kz.prom.st/490859_prajs_hkz_01.02.2026g_.pdf>) | Кирпич | 2026-02-01 | PDF | свободно | [карточка](kz/pl-hromtauskiy-kirpichnyy-z-2026-02-01-85bfc.yaml) · [выжимка](summaries/pl-hromtauskiy-kirpichnyy-z-2026-02-01-85bfc.md) |
 | Хромтауский кирпичный завод | [Прайс-лист Хромтауский кирпичный завод](<https://hkz.kz/price.pdf>) | Кирпич | 2026-02-01 | PDF | свободно | [карточка](kz/pl-hromtauskiy-kirpichnyy-z-undated-386e8.yaml) · [выжимка](summaries/pl-hromtauskiy-kirpichnyy-z-undated-386e8.md) |
+| Хромтауский кирпичный завод | [Прайс-лист Хромтауский кирпичный завод](<https://storage.kz.prom.st/346111_prajs_list_g.karaganda.pdf>) (архив) | Кирпич | 2023-07-01 | PDF | свободно | [карточка](kz/pl-hromtauskiy-kirpichnyy-z-undated-c0562.yaml) · [выжимка](summaries/pl-hromtauskiy-kirpichnyy-z-undated-c0562.md) |
 | SG Holding | [Прайс-лист SG Holding](<https://sgholding.kz/wp-content/uploads/2025/04/price-list-sg-brick.pdf>) | Кирпич керамический | - | PDF | свободно | [карточка](kz/pl-sg-holding-undated-25d90.yaml) · [выжимка](summaries/pl-sg-holding-undated-25d90.md) |
-| Хромтауский кирпичный завод | [Прайс-лист Хромтауский кирпичный завод](<https://storage.kz.prom.st/346111_prajs_list_g.karaganda.pdf>) | Кирпич | - | PDF | свободно | [карточка](kz/pl-hromtauskiy-kirpichnyy-z-undated-c0562.yaml) · [выжимка](summaries/pl-hromtauskiy-kirpichnyy-z-undated-c0562.md) |
 | Хромтауский кирпичный завод | [Прайс-листы кирпичного завода](<https://hkz.satu.kz/price_lists>) | Керамический кирпич; Одинарный кирпич; Утолщённый кирпич | - | HTML | свободно | [карточка](kz/pl-hromtauskiy-kirpichnyy-z-html-aec17.yaml) · [выжимка](summaries/pl-hromtauskiy-kirpichnyy-z-html-aec17.md) |
 
 ## Кровля и фасад (35)

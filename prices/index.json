@@ -760,6 +760,23 @@
     "path": "prices/kz/pl-hromtauskiy-kirpichnyy-z-undated-386e8.yaml"
   },
   {
+    "id": "pl-hromtauskiy-kirpichnyy-z-undated-c0562",
+    "supplier": "Хромтауский кирпичный завод",
+    "title": "Прайс-лист Хромтауский кирпичный завод",
+    "category": "Кирпич и стеновые",
+    "format": "pdf",
+    "date": "2023-07-01",
+    "status": "архив",
+    "access": "free",
+    "url": "https://storage.kz.prom.st/346111_prajs_list_g.karaganda.pdf",
+    "source_page": "https://hkz.satu.kz/price_lists",
+    "summary": "prices/summaries/pl-hromtauskiy-kirpichnyy-z-undated-c0562.md",
+    "groups": [
+      "Кирпич"
+    ],
+    "path": "prices/kz/pl-hromtauskiy-kirpichnyy-z-undated-c0562.yaml"
+  },
+  {
     "id": "pl-sg-holding-undated-25d90",
     "supplier": "SG Holding",
     "title": "Прайс-лист SG Holding",
@@ -775,23 +792,6 @@
       "Кирпич керамический"
     ],
     "path": "prices/kz/pl-sg-holding-undated-25d90.yaml"
-  },
-  {
-    "id": "pl-hromtauskiy-kirpichnyy-z-undated-c0562",
-    "supplier": "Хромтауский кирпичный завод",
-    "title": "Прайс-лист Хромтауский кирпичный завод",
-    "category": "Кирпич и стеновые",
-    "format": "pdf",
-    "date": null,
-    "status": "актуален",
-    "access": "free",
-    "url": "https://storage.kz.prom.st/346111_prajs_list_g.karaganda.pdf",
-    "source_page": "https://hkz.satu.kz/price_lists",
-    "summary": "prices/summaries/pl-hromtauskiy-kirpichnyy-z-undated-c0562.md",
-    "groups": [
-      "Кирпич"
-    ],
-    "path": "prices/kz/pl-hromtauskiy-kirpichnyy-z-undated-c0562.yaml"
   },
   {
     "id": "pl-hromtauskiy-kirpichnyy-z-html-aec17",
