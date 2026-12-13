@@ -141,14 +141,27 @@ def is_archive_src(src):
 
 
 def rebuild_card(card, dry):
-    """Return (changed, added) for one card dict in memory."""
+    """Return (changed, added) for one card dict in memory.
+
+    Existing ``архив`` entries are kept unless a *verified* replacement
+    snapshot is found for the same primary URL. A CDX outage or a failed
+    HEAD is never a reason to drop a stored snapshot - otherwise a
+    transient network problem silently erases verified links.
+    """
     sources = card.get("sources") or []
     if not sources:
-        return False, []
-    # drop existing archive entries; they are recomputed deterministically
+        return False, [], []
+    existing = {}
+    for s in sources:
+        if not is_archive_src(s):
+            continue
+        m = re.match(r"^https?://web\.archive\.org/web/\d+[a-z_]*/(.+)$", s.get("url") or "")
+        if m:
+            existing[m.group(1)] = s["url"]
     base = [s for s in sources if not is_archive_src(s)]
     out = []
     added = []
+    kept = []
     for src in base:
         out.append(src)
         url = src.get("url") or ""
@@ -158,9 +171,12 @@ def rebuild_card(card, dry):
         if snap:
             out.append({"url": snap, "kind": "архив"})
             added.append(snap)
+        elif url in existing:
+            out.append({"url": existing[url], "kind": "архив"})
+            kept.append(existing[url])
     card["sources"] = out
     changed = out != sources
-    return changed, added
+    return changed, added, kept
 
 
 def summary_block(card_id, snap_urls):
@@ -216,7 +232,7 @@ def main(argv=None):
         if args.limit and n_cards > args.limit:
             break
         before = list(card.get("sources") or [])
-        changed, added = rebuild_card(card, args.dry_run)
+        changed, added, kept = rebuild_card(card, args.dry_run)
         time.sleep(args.delay)
         if added:
             n_links += len(added)
@@ -229,7 +245,8 @@ def main(argv=None):
                     encoding="utf-8",
                 )
                 if added or any(is_archive_src(s) for s in before):
-                    update_summary(card, added)
+                    # summaries list new snapshots first, then kept ones
+                    update_summary(card, added + kept)
     print(f"карточек проверено: {n_cards}, изменено: {n_changed}, добавлено архивн. ссылок: {n_links}")
     if args.dry_run:
         print("dry-run: файлы не записаны")
