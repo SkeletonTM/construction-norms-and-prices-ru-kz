@@ -14,6 +14,8 @@
 | Нужны цены поставщиков Казахстана | [Прайс-листы и сметы Казахстана](prices/README.md) |
 | Нужен полный список всех карточек, включая заменённые | [Каталог нормативных документов](catalog/README.md) |
 
+Прямые ссылки на разделы справочника: [Общие требования](docs/guides.md#guide-obshchie) · [Архитектура](docs/guides.md#guide-ar) · [Конструкции](docs/guides.md#guide-konstrukcii) · [Основания и фундаменты](docs/guides.md#guide-osnovaniya) · [Градостроительство](docs/guides.md#guide-grafo) · [Организация строительства](docs/guides.md#guide-organizaciya) · [Отопление и вентиляция](docs/guides.md#guide-ov) · [Теплоснабжение](docs/guides.md#guide-teplo) · [Водоснабжение и канализация](docs/guides.md#guide-vk) · [Газоснабжение](docs/guides.md#guide-gaz) · [Электроснабжение](docs/guides.md#guide-elektro) · [Слаботочные системы](docs/guides.md#guide-ss) · [Пожарная безопасность](docs/guides.md#guide-pozh) · [Охранные системы](docs/guides.md#guide-os) · [СКУД](docs/guides.md#guide-skud) · [Пожарная сигнализация](docs/guides.md#guide-ps) · [Автоматика](docs/guides.md#guide-avtomatika) · [Инженерная защита](docs/guides.md#guide-inzashchita) · [Доступность](docs/guides.md#guide-dostupnost) · [Наружные сети](docs/guides.md#guide-naruzh) · [Специальные разделы](docs/guides.md#guide-special) · [ГО и ЧС](docs/guides.md#guide-gochs)
+
 В справочнике по разделам показываются только документы со статусами «действует» и «частично действует». Заменённые и непроверенные карточки остаются в полном каталоге — по ним видно историю замен.
 
 ## Частые вопросы
