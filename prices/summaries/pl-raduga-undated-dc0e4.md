@@ -2,10 +2,10 @@
 
 - Поставщик: Радуга
 - Категория: Отделка
-- Дата: не указана
+- Дата: 2026-05-01
 - Формат: PDF
 - Источник: [https://raduga.kz/upload/prais/price_arcobaleno.pdf](https://raduga.kz/upload/prais/price_arcobaleno.pdf)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-13
 - Карточка: [pl-raduga-undated-dc0e4](../kz/pl-raduga-undated-dc0e4.yaml)
 
 ## Группы

@@ -2,10 +2,10 @@
 
 - Поставщик: Tandaw
 - Категория: Разное
-- Дата: не указана
+- Дата: 2026-05-01
 - Формат: PDF
 - Источник: [https://tandaw.kz/upload/iblock/c10/usdqywkmj22u5txotrpkqah7e6zh6tfe.pdf](https://tandaw.kz/upload/iblock/c10/usdqywkmj22u5txotrpkqah7e6zh6tfe.pdf)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-13
 - Карточка: [pl-tandaw-undated-d0cb7](../kz/pl-tandaw-undated-d0cb7.yaml)
 
 ## Группы

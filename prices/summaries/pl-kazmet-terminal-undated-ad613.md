@@ -2,10 +2,10 @@
 
 - Поставщик: КазМет-Терминал
 - Категория: Металлопрокат
-- Дата: не указана
+- Дата: 2026-11-30
 - Формат: PDF
 - Источник: [https://kazterminal.kz/price.pdf](https://kazterminal.kz/price.pdf)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-13
 - Карточка: [pl-kazmet-terminal-undated-ad613](../kz/pl-kazmet-terminal-undated-ad613.yaml)
 
 ## Группы

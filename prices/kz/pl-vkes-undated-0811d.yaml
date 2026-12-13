@@ -3,14 +3,15 @@ supplier: VKES
 title: Прайс-лист VKES
 category: Разное
 format: xlsx
-date: null
-status: актуален
+date: '2017-06-23'
+status: архив
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
+checked: '2026-12-13'
 url: https://vkes.kz/news/5b93fe38844f6748b93afff06d1c956d.xlsx
 source_page: https://vkes.kz/products/ventilyatsiya-i-konditsionirovanie/sistemy-konditsionirovaniya/prays/prays-list-na-konditsionery-gree-i-ditreex/
-notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
+notes: Дата в теле первоисточника (перепроверена по содержимому 2026-12-13). Ссылка
+  перепроверена 2026-12-13 (HTTP 200). Дата раньше 2024 года, поэтому статус «архив».
 groups:
 - Кондиционеры
 summary: prices/summaries/pl-vkes-undated-0811d.md

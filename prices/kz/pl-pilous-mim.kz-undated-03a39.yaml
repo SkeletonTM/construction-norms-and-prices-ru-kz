@@ -3,14 +3,15 @@ supplier: pilous-mim.kz
 title: Прайс-лист на Инструмент
 category: Инструмент и крепёж
 format: pdf
-date: null
-status: актуален
+date: '2023-03-01'
+status: архив
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
+checked: '2026-12-13'
 url: https://pilous-mim.kz/images/PRC_202403010239.pdf
 source_page: null
-notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
+notes: Дата в теле первоисточника (перепроверена по содержимому 2026-12-13). Ссылка
+  перепроверена 2026-12-13 (HTTP 200). Дата раньше 2024 года, поэтому статус «архив».
 groups:
 - Железнодорожный инструмент
 - Садовый инструмент

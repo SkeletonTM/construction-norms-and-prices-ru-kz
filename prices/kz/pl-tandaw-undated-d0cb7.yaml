@@ -3,14 +3,15 @@ supplier: Tandaw
 title: Прайс-лист Tandaw
 category: Разное
 format: pdf
-date: null
+date: '2026-05-01'
 status: актуален
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
+checked: '2026-12-13'
 url: https://tandaw.kz/upload/iblock/c10/usdqywkmj22u5txotrpkqah7e6zh6tfe.pdf
 source_page: null
-notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
+notes: Дата в теле первоисточника (перепроверена по содержимому 2026-12-13). Ссылка
+  перепроверена 2026-12-13 (HTTP 200).
 groups:
 - Тротуарная плитка
 - Коллекции плитки

@@ -2,10 +2,10 @@
 
 - Поставщик: УТПК
 - Категория: Кровля и фасад
-- Дата: не указана
+- Дата: 2026-06-18
 - Формат: PDF
 - Источник: [https://www.utpk.kz/prices/new/%D0%94%D0%BE%D0%B1%D0%BE%D1%80%D0%BD%D1%8B%D0%B5%20%D1%8D%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82%D1%8B.pdf](https://www.utpk.kz/prices/new/%D0%94%D0%BE%D0%B1%D0%BE%D1%80%D0%BD%D1%8B%D0%B5%20%D1%8D%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82%D1%8B.pdf)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-13
 - Карточка: [pl-utpk-undated-447e5](../kz/pl-utpk-undated-447e5.yaml)
 
 ## Группы

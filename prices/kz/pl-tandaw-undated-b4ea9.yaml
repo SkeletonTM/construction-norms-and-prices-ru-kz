@@ -3,14 +3,15 @@ supplier: Tandaw
 title: Прайс-лист Tandaw (Астана)
 category: Разное
 format: pdf
-date: null
+date: '2024-05-01'
 status: актуален
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
+checked: '2026-12-13'
 url: https://tandaw.kz/shares/price_astana.pdf
 source_page: https://tandaw.kz/
-notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
+notes: Дата в теле первоисточника (перепроверена по содержимому 2026-12-13). Ссылка
+  перепроверена 2026-12-13 (HTTP 200).
 groups:
 - Тротуарная плитка
 - Коллекции плитки

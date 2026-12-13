@@ -2,10 +2,10 @@
 
 - Поставщик: STYNERGY
 - Категория: Кровля и фасад
-- Дата: не указана
+- Дата: 2021-04-19
 - Формат: PDF
 - Источник: [https://stynergy.kz/upload/price/krovlya/profnastil.pdf](https://stynergy.kz/upload/price/krovlya/profnastil.pdf)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-13
 - Карточка: [pl-stynergy-undated-cd442](../kz/pl-stynergy-undated-cd442.yaml)
 
 ## Группы

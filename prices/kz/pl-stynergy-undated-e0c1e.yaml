@@ -3,14 +3,15 @@ supplier: STYNERGY
 title: Прайс-лист STYNERGY (фасадные системы)
 category: Кровля и фасад
 format: pdf
-date: null
-status: актуален
+date: '2021-03-15'
+status: архив
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
+checked: '2026-12-13'
 url: https://stynergy.kz/upload/price/fasadnie_kasseti/fasad-system.pdf
 source_page: null
-notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
+notes: Дата в теле первоисточника (перепроверена по содержимому 2026-12-13). Ссылка
+  перепроверена 2026-12-13 (HTTP 200). Дата раньше 2024 года, поэтому статус «архив».
 groups:
 - Металлосайдинг
 - Фасадная панель

@@ -2,10 +2,10 @@
 
 - Поставщик: Tandaw
 - Категория: Разное
-- Дата: не указана
+- Дата: 2024-05-01
 - Формат: PDF
 - Источник: [https://tandaw.kz/shares/price_astana.pdf](https://tandaw.kz/shares/price_astana.pdf)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-13
 - Карточка: [pl-tandaw-undated-b4ea9](../kz/pl-tandaw-undated-b4ea9.yaml)
 
 ## Группы

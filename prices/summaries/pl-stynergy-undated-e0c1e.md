@@ -2,10 +2,10 @@
 
 - Поставщик: STYNERGY
 - Категория: Кровля и фасад
-- Дата: не указана
+- Дата: 2021-03-15
 - Формат: PDF
 - Источник: [https://stynergy.kz/upload/price/fasadnie_kasseti/fasad-system.pdf](https://stynergy.kz/upload/price/fasadnie_kasseti/fasad-system.pdf)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-13
 - Карточка: [pl-stynergy-undated-e0c1e](../kz/pl-stynergy-undated-e0c1e.yaml)
 
 ## Группы

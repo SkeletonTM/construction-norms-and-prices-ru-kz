@@ -3,14 +3,15 @@ supplier: KZ.prom.st
 title: Прайс-лист KZ.prom.st
 category: Стройматериалы
 format: pdf
-date: null
-status: актуален
+date: '2021-02-24'
+status: архив
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
+checked: '2026-12-13'
 url: https://storage.kz.prom.st/216388_prajs_list_asfour.pdf
 source_page: null
-notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
+notes: Дата в теле первоисточника (перепроверена по содержимому 2026-12-13). Ссылка
+  перепроверена 2026-12-13 (HTTP 200). Дата раньше 2024 года, поэтому статус «архив».
 groups:
 - Светильники и люстры
 summary: prices/summaries/pl-storage.kz.prom.st-undated-31720.md

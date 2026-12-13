@@ -2,10 +2,10 @@
 
 - Поставщик: Радуга
 - Категория: Отделка
-- Дата: не указана
+- Дата: 2026-09-24
 - Формат: PDF
 - Источник: [https://raduga.kz/upload/prais/price_eko.pdf](https://raduga.kz/upload/prais/price_eko.pdf)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-13
 - Карточка: [pl-raduga-undated-c844c](../kz/pl-raduga-undated-c844c.yaml)
 
 ## Группы

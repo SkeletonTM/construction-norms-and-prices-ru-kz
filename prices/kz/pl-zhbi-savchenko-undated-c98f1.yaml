@@ -3,14 +3,15 @@ supplier: ЖБИ Савченко
 title: Прайс-лист ЖБИ Савченко
 category: ЖБИ и бетон
 format: xlsx
-date: null
+date: '2026-07-03'
 status: актуален
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
+checked: '2026-12-13'
 url: https://savchenko.kz/price.xlsx
 source_page: https://savchenko.kz/prices.html
-notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
+notes: Дата в теле первоисточника (перепроверена по содержимому 2026-12-13). Ссылка
+  перепроверена 2026-12-13 (HTTP 200).
 groups:
 - Перемычки рядовые
 - Перемычки усиленные

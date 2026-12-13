@@ -2,10 +2,10 @@
 
 - Поставщик: ЖБИ Савченко
 - Категория: ЖБИ и бетон
-- Дата: не указана
+- Дата: 2026-07-03
 - Формат: XLSX
 - Источник: [https://savchenko.kz/price.xlsx](https://savchenko.kz/price.xlsx)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-13
 - Карточка: [pl-zhbi-savchenko-undated-c98f1](../kz/pl-zhbi-savchenko-undated-c98f1.yaml)
 
 ## Группы

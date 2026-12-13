@@ -2,10 +2,10 @@
 
 - Поставщик: Pilomaterial.kz
 - Категория: Пиломатериалы
-- Дата: не указана
+- Дата: 2025-10-10
 - Формат: XLSX
 - Источник: [https://pilomaterial.kz/wp-content/uploads/2025/12/prajs-na-pilomaterial-ip-ogorodnikova-i.a.-31.xlsx](https://pilomaterial.kz/wp-content/uploads/2025/12/prajs-na-pilomaterial-ip-ogorodnikova-i.a.-31.xlsx)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-13
 - Карточка: [pl-pilomaterial.kz-undated-6cd65](../kz/pl-pilomaterial.kz-undated-6cd65.yaml)
 
 ## Группы

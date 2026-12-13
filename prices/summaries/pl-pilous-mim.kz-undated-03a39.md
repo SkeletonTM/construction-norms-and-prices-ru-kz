@@ -2,10 +2,10 @@
 
 - Поставщик: pilous-mim.kz
 - Категория: Инструмент и крепёж
-- Дата: не указана
+- Дата: 2023-03-01
 - Формат: PDF
 - Источник: [https://pilous-mim.kz/images/PRC_202403010239.pdf](https://pilous-mim.kz/images/PRC_202403010239.pdf)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-13
 - Карточка: [pl-pilous-mim.kz-undated-03a39](../kz/pl-pilous-mim.kz-undated-03a39.yaml)
 
 ## Группы

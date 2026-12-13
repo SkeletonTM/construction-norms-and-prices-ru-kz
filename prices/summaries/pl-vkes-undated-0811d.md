@@ -2,10 +2,10 @@
 
 - Поставщик: VKES
 - Категория: Разное
-- Дата: не указана
+- Дата: 2017-06-23
 - Формат: XLSX
 - Источник: [https://vkes.kz/news/5b93fe38844f6748b93afff06d1c956d.xlsx](https://vkes.kz/news/5b93fe38844f6748b93afff06d1c956d.xlsx)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-13
 - Карточка: [pl-vkes-undated-0811d](../kz/pl-vkes-undated-0811d.yaml)
 
 ## Группы

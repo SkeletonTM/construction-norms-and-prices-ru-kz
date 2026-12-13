@@ -2,10 +2,10 @@
 
 - Поставщик: Радуга
 - Категория: Отделка
-- Дата: не указана
+- Дата: 2026-05-01
 - Формат: PDF
 - Источник: [https://raduga.kz/upload/prais/price_alantex.pdf](https://raduga.kz/upload/prais/price_alantex.pdf)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-13
 - Карточка: [pl-raduga-undated-cd9e5](../kz/pl-raduga-undated-cd9e5.yaml)
 
 ## Группы

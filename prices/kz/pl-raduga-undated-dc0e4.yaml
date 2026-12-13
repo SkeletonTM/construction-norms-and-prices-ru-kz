@@ -3,14 +3,15 @@ supplier: Радуга
 title: Прайс-лист Радуга (Arcobaleno)
 category: Отделка
 format: pdf
-date: null
+date: '2026-05-01'
 status: актуален
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
+checked: '2026-12-13'
 url: https://raduga.kz/upload/prais/price_arcobaleno.pdf
 source_page: https://raduga.kz/price/
-notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
+notes: Дата в теле первоисточника (перепроверена по содержимому 2026-12-13). Ссылка
+  перепроверена 2026-12-13 (HTTP 200).
 groups:
 - Краски Arcobaleno
 summary: prices/summaries/pl-raduga-undated-dc0e4.md

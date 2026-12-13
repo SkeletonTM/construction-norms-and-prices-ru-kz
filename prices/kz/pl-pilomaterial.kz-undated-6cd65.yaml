@@ -3,14 +3,15 @@ supplier: Pilomaterial.kz
 title: Прайс-лист Pilomaterial.kz
 category: Пиломатериалы
 format: xlsx
-date: null
+date: '2025-10-10'
 status: актуален
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
+checked: '2026-12-13'
 url: https://pilomaterial.kz/wp-content/uploads/2025/12/prajs-na-pilomaterial-ip-ogorodnikova-i.a.-31.xlsx
 source_page: https://pilomaterial.kz/
-notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
+notes: Дата в теле первоисточника (перепроверена по содержимому 2026-12-13). Ссылка
+  перепроверена 2026-12-13 (HTTP 200).
 groups:
 - Доска обрезная из сосны 2-3 сорт, влажность естественная
 - Доска обрезная из сосны 1-2 сорт

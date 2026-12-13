@@ -2,10 +2,10 @@
 
 - Поставщик: KZ.prom.st
 - Категория: Стройматериалы
-- Дата: не указана
+- Дата: 2021-02-24
 - Формат: PDF
 - Источник: [https://storage.kz.prom.st/216388_prajs_list_asfour.pdf](https://storage.kz.prom.st/216388_prajs_list_asfour.pdf)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-13
 - Карточка: [pl-storage.kz.prom.st-undated-31720](../kz/pl-storage.kz.prom.st-undated-31720.yaml)
 
 ## Группы
