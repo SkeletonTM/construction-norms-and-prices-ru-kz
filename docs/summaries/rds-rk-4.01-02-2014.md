@@ -30,3 +30,5 @@
 
 - [статус](https://prg.kz/Document/?doc_id=32442718)
 - [приказ](https://prg.kz/Document/?doc_id=31681220)
+
+- Полный текст (страница PRG, тело документа сверено 2026-12-13): https://prg.kz/Document/?doc_id=32442718

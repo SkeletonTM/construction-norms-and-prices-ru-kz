@@ -31,3 +31,5 @@
 
 - [статус](https://prg.kz/Document/?doc_id=39977032)
 - [приказ](https://old.adilet.zan.kz/rus/docs/W14156123AD)
+
+- Полный текст (страница PRG, тело документа сверено 2026-12-13): https://prg.kz/Document/?doc_id=39977032

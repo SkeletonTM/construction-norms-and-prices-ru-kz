@@ -36,3 +36,5 @@
 
 - [статус](https://prg.kz/Document/?doc_id=33491178)
 - [магазин](https://new-shop.ksm.kz/egfntd/ntdgo/kds/)
+
+- Полный текст (страница PRG, тело документа сверено 2026-12-13): https://prg.kz/Document/?doc_id=33491178
