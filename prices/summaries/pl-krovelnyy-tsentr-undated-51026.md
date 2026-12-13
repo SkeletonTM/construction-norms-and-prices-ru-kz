@@ -2,10 +2,10 @@
 
 - Поставщик: Кровельный центр
 - Категория: Кровля и фасад
-- Дата: не указана
+- Дата: 2026-11-19
 - Формат: PDF
 - Источник: [https://krovelnycenter.kz/wp-content/uploads/2026/11/astana1_prajs-list_-krovelnyj-czentr.pdf](https://krovelnycenter.kz/wp-content/uploads/2026/11/astana1_prajs-list_-krovelnyj-czentr.pdf)
-- Проверено: 2026-12-07
+- Проверено: 2026-12-13
 - Карточка: [pl-krovelnyy-tsentr-undated-51026](../kz/pl-krovelnyy-tsentr-undated-51026.yaml)
 
 ## Группы

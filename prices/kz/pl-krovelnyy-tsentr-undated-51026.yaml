@@ -3,14 +3,15 @@ supplier: Кровельный центр
 title: Прайс лист - Астана
 category: Кровля и фасад
 format: pdf
-date: null
+date: '2026-11-19'
 status: актуален
 access: free
 jurisdiction: kz
-checked: '2026-12-07'
+checked: '2026-12-13'
 url: https://krovelnycenter.kz/wp-content/uploads/2026/11/astana1_prajs-list_-krovelnyj-czentr.pdf
 source_page: https://krovelnycenter.kz/documents/
-notes: Дата в источнике не указана. Ссылка проверена 2026-12-07 (HTTP 200).
+notes: Дата в теле первоисточника («Цены действительны с 19.11.2026», перепроверена
+  по содержимому PDF 2026-12-13). Ссылка перепроверена 2026-12-13 (HTTP 200).
 groups:
 - Металлочерепица
 - Металлосайдинг
