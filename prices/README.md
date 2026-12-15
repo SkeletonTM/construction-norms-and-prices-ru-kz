@@ -2,7 +2,7 @@
 
 Сгенерировано из YAML-карточек командой `python3 scripts/build_price_index.py`. Правьте карточки, а не этот файл.
 
-Всего: **191** - актуальных: **153**, архивных: **38**; с ограниченным доступом: **4**.
+Всего: **191** - актуальных: **152**, архивных: **39**; с ограниченным доступом: **4**.
 
 Ссылки ведут на первоисточники. PDF и таблицы в репозитории не хранятся. Архивные прайсы и сметы помечены отдельно и не предназначены для текущих расчётов. Выжимки по группам - в `prices/summaries/`.
 
@@ -120,7 +120,7 @@
 
 | Поставщик | Прайс-лист | Группы | Дата | Формат | Доступ | Карточка |
 | --- | --- | --- | --- | --- | --- | --- |
-| Iron Group | [Прайс от 10 ноября 2026 года](<https://iron-group.kz/uploads/public/price/price-list-e70cf3ee280d77dedeaa9388cb5cf6fd.pdf>) | Трубы стальные | 2026 | PDF | свободно | [карточка](kz/pl-iron-group-2026-e140e.yaml) · [выжимка](summaries/pl-iron-group-2026-e140e.md) |
+| Iron Group | [Прайс от 10 ноября 2026 года](<https://iron-group.kz/uploads/public/price/price-list-e70cf3ee280d77dedeaa9388cb5cf6fd.pdf>) (архив) | Трубы стальные | 2026 | PDF | свободно | [карточка](kz/pl-iron-group-2026-e140e.yaml) · [выжимка](summaries/pl-iron-group-2026-e140e.md) |
 | ТОО «Траст-Караганда» | [ТОО "Траст-Караганда"16/10/2026](<https://trast.kz/sites/default/files/prays_2026-16-10.pdf>) | Уголок; Швеллер; Арматура | 2026 | PDF | свободно | [карточка](kz/pl-too-trast-karaganda-2026-9ab15.yaml) · [выжимка](summaries/pl-too-trast-karaganda-2026-9ab15.md) |
 | Metall Service | [ПРАЙС АКТАУ](<https://metall-service.kz/filial-v-g-aktau/>) | Арматура; Катанка; Круг; +5 | 2026-12-09 | HTML | свободно | [карточка](kz/pl-metall-service.kz-2026-12-02-0365a.yaml) · [выжимка](summaries/pl-metall-service.kz-2026-12-02-0365a.md) |
 | Metall Service | [ПРАЙС АКТОБЕ](<https://metall-service.kz/filial-v-g-aktobe/>) | Арматура; Катанка; Круг; +5 | 2026-12-09 | HTML | свободно | [карточка](kz/pl-metall-service.kz-2026-12-02-d243a.yaml) · [выжимка](summaries/pl-metall-service.kz-2026-12-02-d243a.md) |
