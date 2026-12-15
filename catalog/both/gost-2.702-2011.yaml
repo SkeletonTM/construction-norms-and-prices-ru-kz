@@ -18,3 +18,4 @@ source_checked: '2026-12-15'
 sources:
 - url: https://protect.gost.ru/gost/details/d9c1c334-2a90-45cb-ac00-c31da92d706b
   kind: статус
+summary: docs/summaries/gost-2.702-2011.md

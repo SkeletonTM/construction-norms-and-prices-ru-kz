@@ -55,6 +55,21 @@ class LinkCheck(unittest.TestCase):
         self.assertEqual(len(errs), 1)
         self.assertEqual(probe.call_count, 1)
 
+    def test_check_links_skips_historical_cards(self):
+        # Replaced/cancelled cards are history: their URLs may die
+        # legitimately and must not fail CI. Working cards are probed.
+        cards = {
+            "old": {"_path": Path("catalog/ru/old.yaml"), "status": "заменён",
+                    "sources": [{"url": "https://example.org/dead"}]},
+            "new": {"_path": Path("catalog/ru/new.yaml"), "status": "действует",
+                    "sources": [{"url": "https://example.org/alive"}]},
+        }
+        with patch.object(validate, "probe", return_value=404) as probe:
+            errs, skipped, probed = validate.check_links(cards)
+        self.assertEqual(probed, 1)
+        self.assertEqual(len(errs), 1)
+        self.assertEqual(probe.call_count, 1)
+
     def test_check_links_treats_server_error_as_warning(self):
         cards = {"a": {"_path": Path("catalog/ru/a.yaml"), "sources": [{"url": "https://example.org/down"}]}}
         with patch.object(validate, "probe", return_value=503):

@@ -147,8 +147,17 @@ def link_status(url: str) -> tuple[int | None, str]:
 
 
 def probe_links(cards: dict) -> tuple[int, list[str], list[str]]:
+    """Probe links of active cards only.
+
+    Archival cards are history: their URLs may legitimately die, and a
+    dead historical link must not fail CI. Active cards keep the strict
+    rules (404/410 are errors). A URL shared by an archival and an
+    active card is probed once, for the active one.
+    """
     urls = []
     for card in cards.values():
+        if card.get("status") == "архив":
+            continue
         for field in ("url", "source_page"):
             if card.get(field):
                 urls.append((card["id"], field, card[field]))

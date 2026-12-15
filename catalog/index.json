@@ -31,6 +31,150 @@
     "path": "catalog/both/gost-30674-2023.yaml"
   },
   {
+    "id": "gost-2.304-81",
+    "kind": "ГОСТ",
+    "number": "2.304-81",
+    "title": "ГОСТ 2.304-81 Единая система конструкторской документации. Шрифты чертежные",
+    "jurisdiction": "both",
+    "status": "действует",
+    "scope": [
+      "elektro",
+      "avtomatika"
+    ],
+    "edition": null,
+    "introduced": "1982-01-01",
+    "superseded_by": null,
+    "path": "catalog/both/gost-2.304-81.yaml"
+  },
+  {
+    "id": "gost-2.701-2008",
+    "kind": "ГОСТ",
+    "number": "2.701-2008",
+    "title": "ГОСТ 2.701-2008 Единая система конструкторской документации. Схемы. Виды и типы. Общие требования к выполнению",
+    "jurisdiction": "both",
+    "status": "действует",
+    "scope": [
+      "elektro",
+      "avtomatika"
+    ],
+    "edition": null,
+    "introduced": "2009-07-01",
+    "superseded_by": null,
+    "path": "catalog/both/gost-2.701-2008.yaml"
+  },
+  {
+    "id": "gost-2.702-2011",
+    "kind": "ГОСТ",
+    "number": "2.702-2011",
+    "title": "ГОСТ 2.702-2011 Единая система конструкторской документации. Правила выполнения электрических схем",
+    "jurisdiction": "both",
+    "status": "действует",
+    "scope": [
+      "elektro",
+      "avtomatika"
+    ],
+    "edition": null,
+    "introduced": "2012-01-01",
+    "superseded_by": null,
+    "path": "catalog/both/gost-2.702-2011.yaml"
+  },
+  {
+    "id": "gost-2.709-89",
+    "kind": "ГОСТ",
+    "number": "2.709-89",
+    "title": "ГОСТ 2.709-89 Единая система конструкторской документации. Обозначения условные проводов и контактных соединений электрических элементов, оборудования и участков цепей в электрических схемах",
+    "jurisdiction": "both",
+    "status": "действует",
+    "scope": [
+      "elektro",
+      "avtomatika"
+    ],
+    "edition": null,
+    "introduced": "1990-01-01",
+    "superseded_by": null,
+    "path": "catalog/both/gost-2.709-89.yaml"
+  },
+  {
+    "id": "gost-2.710-81",
+    "kind": "ГОСТ",
+    "number": "2.710-81",
+    "title": "ГОСТ 2.710-81 Единая система конструкторской документации. Обозначения буквенно-цифровые в электрических схемах",
+    "jurisdiction": "both",
+    "status": "действует",
+    "scope": [
+      "elektro",
+      "avtomatika"
+    ],
+    "edition": null,
+    "introduced": "1981-07-01",
+    "superseded_by": null,
+    "path": "catalog/both/gost-2.710-81.yaml"
+  },
+  {
+    "id": "gost-2.721-74",
+    "kind": "ГОСТ",
+    "number": "2.721-74",
+    "title": "ГОСТ 2.721-74 Единая система конструкторской документации. Обозначения условные графические в схемах. Обозначения общего применения",
+    "jurisdiction": "both",
+    "status": "действует",
+    "scope": [
+      "elektro",
+      "avtomatika"
+    ],
+    "edition": null,
+    "introduced": "1975-07-01",
+    "superseded_by": null,
+    "path": "catalog/both/gost-2.721-74.yaml"
+  },
+  {
+    "id": "gost-2.728-74",
+    "kind": "ГОСТ",
+    "number": "2.728-74",
+    "title": "ГОСТ 2.728-74 Единая система конструкторской документации. Обозначения условные графические в схемах. Резисторы, конденсаторы",
+    "jurisdiction": "both",
+    "status": "действует",
+    "scope": [
+      "elektro",
+      "avtomatika"
+    ],
+    "edition": null,
+    "introduced": "1975-07-01",
+    "superseded_by": null,
+    "path": "catalog/both/gost-2.728-74.yaml"
+  },
+  {
+    "id": "gost-2.730-73",
+    "kind": "ГОСТ",
+    "number": "2.730-73",
+    "title": "ГОСТ 2.730-73 Единая система конструкторской документации. Обозначения условные графические в схемах. Приборы полупроводниковые",
+    "jurisdiction": "both",
+    "status": "действует",
+    "scope": [
+      "elektro",
+      "avtomatika"
+    ],
+    "edition": null,
+    "introduced": "1974-07-01",
+    "superseded_by": null,
+    "path": "catalog/both/gost-2.730-73.yaml"
+  },
+  {
+    "id": "gost-2.755-87",
+    "kind": "ГОСТ",
+    "number": "2.755-87",
+    "title": "ГОСТ 2.755-87 Единая система конструкторской документации. Обозначения условные графические в схемах. Устройства коммутационные и контактные соединения",
+    "jurisdiction": "both",
+    "status": "действует",
+    "scope": [
+      "elektro",
+      "avtomatika"
+    ],
+    "edition": null,
+    "introduced": "1988-01-01",
+    "superseded_by": null,
+    "path": "catalog/both/gost-2.755-87.yaml"
+  },
+  {
     "id": "gost-30494-2011",
     "kind": "ГОСТ",
     "number": "30494-2011",
@@ -231,6 +375,22 @@
     "introduced": null,
     "superseded_by": "gost-30674-2023",
     "path": "catalog/both/gost-30674-99.yaml"
+  },
+  {
+    "id": "gost-2.104-2006",
+    "kind": "ГОСТ",
+    "number": "2.104-2006",
+    "title": "ГОСТ 2.104-2006 Единая система конструкторской документации. Основные надписи",
+    "jurisdiction": "both",
+    "status": "заменён",
+    "scope": [
+      "elektro",
+      "avtomatika"
+    ],
+    "edition": null,
+    "introduced": "2006-09-01",
+    "superseded_by": "gost-r-2.104-2023",
+    "path": "catalog/both/gost-2.104-2006.yaml"
   },
   {
     "id": "gost-21.501-2011",
@@ -11589,6 +11749,22 @@
     "path": "catalog/ru/sp-154.13130.2013.yaml"
   },
   {
+    "id": "gost-r-2.104-2023",
+    "kind": "ГОСТ Р",
+    "number": "2.104-2023",
+    "title": "ГОСТ Р 2.104-2023 Единая система конструкторской документации. Основные надписи",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "elektro",
+      "avtomatika"
+    ],
+    "edition": null,
+    "introduced": "2024-03-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-r-2.104-2023.yaml"
+  },
+  {
     "id": "sp-62.13330.2011",
     "kind": "СП",
     "number": "62.13330.2011",
@@ -13715,5 +13891,21 @@
     "introduced": null,
     "superseded_by": null,
     "path": "catalog/ru/r-78.36.008-99.yaml"
+  },
+  {
+    "id": "gost-r-2.304-2026",
+    "kind": "ГОСТ Р",
+    "number": "2.304-2026",
+    "title": "ГОСТ Р 2.304-2026 Единая система конструкторской документации. Шрифты",
+    "jurisdiction": "ru",
+    "status": "не_введён",
+    "scope": [
+      "elektro",
+      "avtomatika"
+    ],
+    "edition": null,
+    "introduced": "2027-10-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-r-2.304-2026.yaml"
   }
 ]

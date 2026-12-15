@@ -16,3 +16,4 @@ sources:
 - url: https://protect.gost.ru/gost/details/53cdd9bb-5de1-4f45-a6e9-17cd681e4abd
   kind: статус
 superseded_by: gost-r-2.104-2023
+summary: docs/summaries/gost-2.104-2006.md

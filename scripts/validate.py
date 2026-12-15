@@ -218,17 +218,25 @@ def check_card(card, cards):
     return errs, warns
 
 
+HISTORICAL_LINK_STATUSES = {"заменён", "отменён"}
+
+
 def check_links(cards, timeout=20):
     """Return (hard_errors, skipped_count, probed_count).
 
     docs.cntd.ru blocks automated requests, so its links are reported as
-    skipped instead of failing CI. Dead links on other hosts stay hard errors.
+    skipped instead of failing CI. Dead links on other hosts stay hard
+    errors - except on historical cards (заменён/отменён), whose URLs may
+    legitimately die and are not probed at all. A URL shared with a
+    working card is still probed once, for that card.
     """
     errs = []
     seen = set()
     skipped = set()
     probed = 0
     for card in cards.values():
+        if card.get("status") in HISTORICAL_LINK_STATUSES:
+            continue
         for src in card.get("sources") or []:
             url = src.get("url")
             if url is None or url == "":
