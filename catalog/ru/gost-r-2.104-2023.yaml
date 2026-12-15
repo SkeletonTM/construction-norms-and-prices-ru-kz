@@ -1,0 +1,20 @@
+id: gost-r-2.104-2023
+kind: ГОСТ Р
+number: 2.104-2023
+title: ГОСТ Р 2.104-2023 Единая система конструкторской документации. Основные надписи
+jurisdiction: ru
+status: действует
+scope:
+- elektro
+- avtomatika
+introduced: '2024-03-01'
+supersedes:
+- gost-2.104-2006
+notes: Введён взамен ГОСТ 2.104-2006 на территории РФ (protect.gost.ru, поле «На территории
+  РФ пользоваться»). Полный текст — платное официальное издание; проверялся только
+  статус на protect.gost.ru. Статус в РК отдельно не сверялся.
+updated: '2026-12-15'
+source_checked: '2026-12-15'
+sources:
+- url: https://protect.gost.ru/gost/details/69d422a2-3c0e-4561-a521-0c99f9cf4417
+  kind: статус

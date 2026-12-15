@@ -1,0 +1,18 @@
+id: gost-2.104-2006
+kind: ГОСТ
+number: 2.104-2006
+title: ГОСТ 2.104-2006 Единая система конструкторской документации. Основные надписи
+jurisdiction: both
+status: заменён
+scope:
+- elektro
+- avtomatika
+introduced: '2006-09-01'
+notes: Статус «Утратил силу в РФ», на территории РФ пользоваться ГОСТ Р 2.104-2023
+  (protect.gost.ru). Карточка 2.104-2023 при появлении — отдельным документом.
+updated: '2026-12-15'
+source_checked: '2026-12-15'
+sources:
+- url: https://protect.gost.ru/gost/details/53cdd9bb-5de1-4f45-a6e9-17cd681e4abd
+  kind: статус
+superseded_by: gost-r-2.104-2023
