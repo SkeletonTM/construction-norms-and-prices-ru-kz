@@ -215,6 +215,21 @@ def check_card(card, cards):
     if status == "действует" and card.get("superseded_by"):
         errs.append(f"{rel}: действующий документ не может быть заменён")
 
+    # Notes are catalog content, not work logs: internal provenance
+    # codes (project/task ids, pipeline/agent names, batch provenance)
+    # must never be written into a card. Class rule over marker words.
+    _notes = str(card.get("notes") or "")
+    if _notes:
+        _INTERNAL_NOTES_MARKERS = (
+            "цикл ", "wiring-schemes", "добавлена из цикла", "добавлено агентом",
+            "добавлена агентом", "по задаче ", "в задаче ", "из батча", "batch",
+        )
+        _INTERNAL_CODE_RE = r"[А-ЯA-Z]{2,}-\d+-\d{4}-[А-ЯA-ZА-яa-z0-9]+|TICKET-\d+"
+        if any(m in _notes.lower() for m in _INTERNAL_NOTES_MARKERS) or re.search(
+            _INTERNAL_CODE_RE, _notes
+        ):
+            errs.append(f"{rel}: notes содержит внутренний код/провенанс — в карточку пишутся только назначение документа и провенанс реестра")
+
     return errs, warns
 
 

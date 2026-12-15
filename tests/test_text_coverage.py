@@ -88,6 +88,22 @@ class WorkingCardTextCoverage(unittest.TestCase):
             errs = self.check(card)
             self.assertTrue(any("агрегатор" in e.lower() for e in errs), errs)
 
+    def test_no_internal_provenance_codes_in_notes(self):
+        # Internal work codes (project/task ids, pipeline names) are not
+        # catalog content: notes state document purpose and registry
+        # provenance only. Class rule over the notes text, not by card id.
+        for junk in ("Запись добавлена из цикла wiring-schemes (СИ-31-2026-СС5): статус Действует",
+                     "добавлено агентом в задаче TICKET-123"):
+            card = make_card(notes=junk)
+            errs = self.check(card)
+            self.assertTrue(any("notes" in e.lower() and "внутренн" in e.lower() for e in errs), errs)
+
+    def test_clean_notes_pass(self):
+        card = make_card(notes="Статус Действует подтверждён бейджем protect.gost.ru 2026-12-15; "
+                               "полный текст — платное официальное издание.")
+        errs = self.check(card)
+        self.assertFalse(any("notes" in e.lower() and "внутренн" in e.lower() for e in errs), errs)
+
     def test_live_catalog_satisfies_coverage_rule(self):
         cards, load_errors = validate.load_cards()
         self.assertEqual(load_errors, [])
