@@ -8,6 +8,8 @@ status: действует
 scope:
 - obshchie
 introduced: '2015-01-01'
+supersedes:
+- gost-21.110-95
 notes: Правила заполнения спецификации оборудования, изделий и материалов.
 updated: '2026-11-25'
 sources:
