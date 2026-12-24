@@ -1,0 +1,19 @@
+id: gost-6323-79
+summary: docs/summaries/gost-6323-79.md
+kind: ГОСТ
+number: 6323-79
+title: Провода с поливинилхлоридной изоляцией для электрических установок. Технические условия
+jurisdiction: ru
+status: действует
+scope:
+- elektro
+introduced: '1980-01-01'
+enacted_by: постановление Госстандарта СССР от 24.07.1979 № 2716
+notes: 'Провода с ПВХ изоляцией для стационарной прокладки и монтажа электрооборудования: АПВ, ПВ1, ПВ2, ПВ3, ПВ4, АППВ, ППВ; до 450/750 В переменного тока 400 Гц или 1000 В постоянного тока. Действует (protect.gost.ru).'
+updated: '2026-12-24'
+source_checked: '2026-12-24'
+sources:
+- url: https://protect.gost.ru/gost/details/d1a248a8-40dd-462c-8bc1-1592b42863f0
+  kind: статус
+- url: https://files.stroyinf.ru/Data/239/23943.pdf
+  kind: текст

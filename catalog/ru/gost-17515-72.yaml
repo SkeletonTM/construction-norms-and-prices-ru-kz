@@ -1,0 +1,19 @@
+id: gost-17515-72
+summary: docs/summaries/gost-17515-72.md
+kind: ГОСТ
+number: 17515-72
+title: Провода монтажные с пластмассовой изоляцией. Технические условия
+jurisdiction: ru
+status: действует
+scope:
+- elektro
+introduced: '1975-01-01'
+enacted_by: постановление Госстандарта СССР от 15.01.1972 № 272
+notes: 'Монтажные провода с медными или медными лужёными жилами, ПВХ или полиэтиленовой изоляцией: НВ, НВМ, НВК, НВЭ, НВКЭ, НВМЭ, НП, НПК, НПЭ, НПКЭ; 1-3 жилы, 0,08-2,5 мм²; 600 и 1000 В переменного тока до 10 кГц. Действует (protect.gost.ru).'
+updated: '2026-12-24'
+source_checked: '2026-12-24'
+sources:
+- url: https://protect.gost.ru/gost/details/6acfdc5e-405d-45af-80a3-14b9979a9b73
+  kind: статус
+- url: https://files.stroyinf.ru/Data2/1/4294835/4294835255.htm
+  kind: текст

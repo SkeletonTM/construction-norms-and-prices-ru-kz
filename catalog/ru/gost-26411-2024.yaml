@@ -1,0 +1,19 @@
+id: gost-26411-2024
+summary: docs/summaries/gost-26411-2024.md
+kind: ГОСТ
+number: 26411-2024
+title: Кабели контрольные. Общие технические условия
+jurisdiction: ru
+status: не_введён
+scope:
+- elektro
+introduced: '2027-07-01'
+enacted_by: приказ Росстандарта от 23.08.2024 № 1110-ст
+notes: 'Новые общие ТУ на контрольные кабели (КВВГ, КВВГЭ, КВВГнг, КВВГЭнг и др.): 660 В переменного тока до 100 Гц или 1000 В постоянного тока. Реестр: «Принят», введение 01.07.2027; до этой даты действует ГОСТ 26411-85.'
+updated: '2026-12-24'
+source_checked: '2026-12-24'
+sources:
+- url: https://protect.gost.ru/gost/details/c1a62899-b77a-49ad-8921-fdb8b9d57e64
+  kind: статус
+- url: https://files.stroyinf.ru/Data/833/83326.pdf
+  kind: текст
