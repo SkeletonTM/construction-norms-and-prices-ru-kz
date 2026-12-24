@@ -1,0 +1,19 @@
+id: gost-10348-80
+summary: docs/summaries/gost-10348-80.md
+kind: ГОСТ
+number: 10348-80
+title: Кабели монтажные многожильные с пластмассовой изоляцией. Технические условия
+jurisdiction: ru
+status: действует
+scope:
+- elektro
+introduced: '1982-01-01'
+enacted_by: постановление Госстандарта СССР от 07.05.1980 № 2039
+notes: 'Монтажные многожильные кабели с ПВХ изоляцией и оболочкой: МКШ, МКЭШ (экранированный) и МКШМ; 2-14 жил, 0,35-0,75 мм²; до 500 В переменного тока 400 Гц или 750 В постоянного тока. Действует (protect.gost.ru).'
+updated: '2026-12-24'
+source_checked: '2026-12-24'
+sources:
+- url: https://protect.gost.ru/gost/details/16e32c1b-c136-4c6a-8c48-8e286417db7e
+  kind: статус
+- url: https://files.stroyinf.ru/Data2/1/4294848/4294848697.pdf
+  kind: текст

@@ -12500,6 +12500,36 @@
     "path": "catalog/ru/gost-r-53246-2025.yaml"
   },
   {
+    "id": "gost-31995-2012",
+    "kind": "ГОСТ",
+    "number": "31995-2012",
+    "title": "Кабели для сигнализации и блокировки с полиэтиленовой изоляцией в пластмассовой оболочке. Технические условия",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "ss"
+    ],
+    "edition": null,
+    "introduced": "2014-01-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-31995-2012.yaml"
+  },
+  {
+    "id": "gost-34679-2020",
+    "kind": "ГОСТ",
+    "number": "34679-2020",
+    "title": "Кабели для сигнализации и блокировки. Общие технические условия",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "ss"
+    ],
+    "edition": null,
+    "introduced": "2021-01-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-34679-2020.yaml"
+  },
+  {
     "id": "gost-1508-78",
     "kind": "ГОСТ",
     "number": "1508-78",
@@ -12530,6 +12560,21 @@
     "path": "catalog/ru/gost-26411-85.yaml"
   },
   {
+    "id": "gost-10348-80",
+    "kind": "ГОСТ",
+    "number": "10348-80",
+    "title": "Кабели монтажные многожильные с пластмассовой изоляцией. Технические условия",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "elektro"
+    ],
+    "edition": null,
+    "introduced": "1982-01-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-10348-80.yaml"
+  },
+  {
     "id": "gost-r-52266-2020",
     "kind": "ГОСТ Р",
     "number": "52266-2020",
@@ -12558,6 +12603,51 @@
     "introduced": "2014-01-01",
     "superseded_by": null,
     "path": "catalog/ru/gost-31996-2012.yaml"
+  },
+  {
+    "id": "gost-16442-80",
+    "kind": "ГОСТ",
+    "number": "16442-80",
+    "title": "Кабели силовые с пластмассовой изоляцией. Технические условия",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "elektro"
+    ],
+    "edition": null,
+    "introduced": "1982-01-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-16442-80.yaml"
+  },
+  {
+    "id": "gost-433-73",
+    "kind": "ГОСТ",
+    "number": "433-73",
+    "title": "Кабели силовые с резиновой изоляцией. Технические условия",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "elektro"
+    ],
+    "edition": null,
+    "introduced": "1975-01-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-433-73.yaml"
+  },
+  {
+    "id": "gost-34834-2022",
+    "kind": "ГОСТ",
+    "number": "34834-2022",
+    "title": "Кабели силовые с экструдированной изоляцией на номинальное напряжение от 6 до 35 кВ включительно. Общие технические условия",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "elektro"
+    ],
+    "edition": null,
+    "introduced": "2023-07-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-34834-2022.yaml"
   },
   {
     "id": "gost-11326-8-79",
@@ -12866,6 +12956,51 @@
     "introduced": "2017-04-10",
     "superseded_by": null,
     "path": "catalog/ru/sp-94.13330.2016.yaml"
+  },
+  {
+    "id": "gost-31947-2012",
+    "kind": "ГОСТ",
+    "number": "31947-2012",
+    "title": "Провода и кабели для электрических установок на номинальное напряжение до 450/750 В включительно. Общие технические условия",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "elektro"
+    ],
+    "edition": null,
+    "introduced": "2014-01-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-31947-2012.yaml"
+  },
+  {
+    "id": "gost-17515-72",
+    "kind": "ГОСТ",
+    "number": "17515-72",
+    "title": "Провода монтажные с пластмассовой изоляцией. Технические условия",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "elektro"
+    ],
+    "edition": null,
+    "introduced": "1975-01-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-17515-72.yaml"
+  },
+  {
+    "id": "gost-6323-79",
+    "kind": "ГОСТ",
+    "number": "6323-79",
+    "title": "Провода с поливинилхлоридной изоляцией для электрических установок. Технические условия",
+    "jurisdiction": "ru",
+    "status": "действует",
+    "scope": [
+      "elektro"
+    ],
+    "edition": null,
+    "introduced": "1980-01-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-6323-79.yaml"
   },
   {
     "id": "sp-56.13330.2011",
@@ -13952,5 +14087,20 @@
     "introduced": "2027-10-01",
     "superseded_by": null,
     "path": "catalog/ru/gost-r-2.304-2026.yaml"
+  },
+  {
+    "id": "gost-26411-2024",
+    "kind": "ГОСТ",
+    "number": "26411-2024",
+    "title": "Кабели контрольные. Общие технические условия",
+    "jurisdiction": "ru",
+    "status": "не_введён",
+    "scope": [
+      "elektro"
+    ],
+    "edition": null,
+    "introduced": "2027-07-01",
+    "superseded_by": null,
+    "path": "catalog/ru/gost-26411-2024.yaml"
   }
 ]
