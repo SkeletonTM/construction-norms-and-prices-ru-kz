@@ -1,0 +1,24 @@
+id: gost-21.110-95
+summary: docs/summaries/gost-21.110-95.md
+kind: ГОСТ
+number: 21.110-95
+title: Система проектной документации для строительства. Правила выполнения спецификации оборудования, изделий и материалов
+jurisdiction: ru
+status: заменён
+scope:
+- obshchie
+introduced: '1995-06-01'
+enacted_by: постановление Минстроя России от 05.06.1995 № 18-55
+superseded_by: gost-21.110-2013
+supersedes:
+- gost-21.111-84
+notes: 'Спецификация оборудования, изделий и материалов по форме 1 (9 граф) к основным
+  комплектам рабочих чертежей. Заменил ГОСТ 21.109-80, ГОСТ 21.110-82 и ГОСТ 21.111-84;
+  заменён ГОСТ 21.110-2013 (protect.gost.ru).'
+updated: '2026-12-24'
+source_checked: '2026-12-24'
+sources:
+- url: https://protect.gost.ru/gost/details/0bf66bbd-f82c-4383-b4a7-dadf78401848
+  kind: статус
+- url: https://files.stroyinf.ru/Data2/1/4294853/4294853615.htm
+  kind: текст

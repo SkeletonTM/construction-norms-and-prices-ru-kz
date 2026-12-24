@@ -1,0 +1,21 @@
+id: gost-21.111-84
+summary: docs/summaries/gost-21.111-84.md
+kind: ГОСТ
+number: 21.111-84
+title: Система проектной документации для строительства. Ведомости объемов строительных и монтажных работ
+jurisdiction: ru
+status: заменён
+scope:
+- obshchie
+introduced: '1985-01-01'
+superseded_by: gost-21.110-95
+notes: 'Формы 1 и 1а ведомости объемов строительных и монтажных работ (ВР) и правила
+  их заполнения; входила в рабочую документацию. По protect.gost.ru статус «заменён»
+  (заменяющий ГОСТ 21.110-95), введён 01.01.1985; применение в РФ прекращено с 01.06.1995.'
+updated: '2026-12-24'
+source_checked: '2026-12-24'
+sources:
+- url: https://protect.gost.ru/gost/details/8e1a20a1-49bd-43de-b6e6-4bdf545e0b63
+  kind: статус
+- url: https://files.stroyinf.ru/Data1/24/24096
+  kind: текст
